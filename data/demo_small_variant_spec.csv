@@ -1,0 +1,32 @@
+kit,group,pricing_track,item,unit,spec_G4,qty_G4,mass_G4_kg,spec_GF6,qty_GF6,mass_GF6_kg,changed_from_handover,prior_aud_low,prior_aud_high
+Trailer,Solar,Solar power,PV module,pc,"200 W mono 12 V class, glass, about 1480 x 670 x 30 mm, about 10 kg",4.0,40.4,"Sunman eArc SMF175M-4X09U (or -4X09DW, junction box underneath) 175 W frameless, 1504 x 673 x 2 mm, 3.0 kg",6.0,18.0,True,599.8,1320.0
+Trailer,Frame,Frame chassis,"Panel frames, slotted L-angle",m,25x25x3 Al equal angle: 8 x 3.0 m or 4 x 6.5 m (incl. top-box bars),19.92,7.58,25x25x3 Al equal angle incl. 18 support ribs: 15 x 3.0 m or 7 x 6.5 m (incl. top-box bars),42.12,16.04,True,303.9,303.9
+Trailer,Frame,Frame chassis,"Hinges, corner pieces, fasteners",set,"2 hinge lines (1.49 m each), 16 corner joints, stainless fixings",1.0,2.0,"3 hinge lines (1.49 m each), 24 corner joints, 18 rib joints, stainless fixings",1.0,3.0,True,80.0,160.0
+Trailer,Chassis,Frame chassis,Spine + drawbar,m,50x50x3 Al box,2.33,3.5,50x50x3 Al box,2.33,3.5,False,48.07,60.77
+Trailer,Chassis,Frame chassis,Axle beam,m,50x50x3 Al box,0.85,1.3,50x50x3 Al box,0.85,1.3,False,17.53,22.17
+Trailer,Chassis,Frame chassis,Cross-bearers + brackets,m,2 x 40x40x4 Al angle (priced as 30x30x3 angle),1.4,1.6,2 x 40x40x4 Al angle (priced as 30x30x3 angle),1.4,1.6,False,29.77,29.77
+Trailer,Chassis,Frame chassis,Wheels + stub axles,pair,"pair, 20 x 3.0 in, about 100 kg each",1.0,8.0,"pair, 20 x 3.0 in, about 100 kg each",1.0,8.0,False,116.0,247.82
+Trailer,Chassis,Frame chassis,"Hitch, safety chain",set,"swivel drawbar coupling (free in roll, pitch, yaw) + adapter for UBCO 2x2 rear carrier + two-sided rear-axle yoke for e-MTB + safety chain",1.0,6.0,same,1.0,6.0,True,30.85,109.95
+Trailer,Chassis,Frame chassis,Deck board,pc,"9 mm ply, 1.49 x 0.68 m",1.0,3.6,"9 mm ply, 1.49 x 0.68 m",1.0,3.6,False,30.0,60.0
+Trailer,Canopy,Frame chassis,"Telescopic legs, outer",m,"50 x 2 Al round tube, 4 x 1.45 m: 1 x 6.5 m",5.8,4.72,"50 x 2 Al round tube, 6 x 1.45 m: 2 x 6.5 m",8.7,7.08,True,51.39,56.44
+Trailer,Canopy,Frame chassis,"Telescopic legs, inner",m,"44.45 x 3.25 Al round tube, 4 x 1.10 m: 1 x 6.4 m",4.4,6.6,"44.45 x 3.25 Al round tube, 6 x 1.05 m: 1 x 6.4 m",6.3,9.56,True,38.99,42.82
+Trailer,Canopy,Frame chassis,Eave beams,m,"50x50x2 Al box, 4 x 1.38 m: 1 x 6.5 m; 2 moment-carrying spigots to sleeve inside 46 mm bore",5.52,6.32,"50x50x2 Al box, 6 x 1.38 m: 2 x 6.5 m; 4 moment-carrying spigots",8.28,9.48,True,74.88,78.61
+Trailer,Canopy,Frame chassis,Ground anchors,pc,screw-in,4.0,1.6,screw-in,6.0,2.4,True,71.96,260.0
+Trailer,Canopy,Frame chassis,Guy lines,pc,rope or ratchet strap,4.0,1.4,rope or ratchet strap,6.0,2.1,True,32.12,69.04
+Water kit,Water,Water tools,"Gutter, downpipe",set,"PVC or folded Al, 2.8 m",1.0,0.7,"PVC or folded Al, 4.2 m",1.0,1.05,True,30.0,100.0
+Water kit,Water,Water tools,Collapsible water container,pc,50-100 L,1.0,0.8,50-100 L,1.0,0.8,False,174.0,225.0
+Water kit,Water,Water tools,Gravity water filter,pc,ceramic or hollow fibre,1.0,2.0,ceramic or hollow fibre,1.0,2.0,False,194.97,324.95
+Trailer,Cargo,Water tools,Top box,pc,100 L lidded crate,1.0,4.0,100 L lidded crate,1.0,4.0,False,19.5,74.98
+Trailer,Cargo,Water tools,Top-box cross bars + straps,m,2 x 0.70 m 25x25x3 angle,1.4,1.1,2 x 0.70 m 25x25x3 angle,1.4,1.1,False,21.49,21.49
+Power box,Power,Solar power,Battery,pc,"LiFePO4 51.2 V 30 Ah (1.54 kWh), 40 A BMS",1.0,12.5,"LiFePO4 51.2 V 30 Ah (1.54 kWh), 40 A BMS",1.0,12.5,False,482.42,618.1
+Power box,Power,Solar power,Charge controller,pc,MPPT 150 V / 35 A (Victron SmartSolar 150/35 class),1.0,1.3,"MPPT with PV input of 200 V or more and 21 A or more at 48 V (Victron SmartSolar 250/60 class, or a 200 V unit)",1.0,3.0,True,251.83,335.0
+Power box,Power,Solar power,Inverter,pc,pure sine 48 V 1200 VA,1.0,7.4,pure sine 48 V 1200 VA,1.0,7.4,False,449.79,504.16
+Power box,Power,Solar power,Enclosure,pc,weatherproof case,1.0,2.0,weatherproof case,1.0,2.0,False,150.0,319.0
+Power box,Power,Solar power,"Cable, MC4 leads, isolator, fuse",set,"4-module series string, 150 V DC class isolator and fuse",1.0,1.5,"6-module series string, isolator and fuse rated 200 V DC or more",1.0,1.8,True,195.95,317.6
+Tools,Tools,Water tools,Cordless chainsaw kit,kit,"18 V platform, with battery and charger",1.0,3.6,"18 V platform, with battery and charger",1.0,3.6,False,128.0,224.0
+Tools,Tools,Water tools,Spare tool batteries,pc,18 V 4.0 Ah (72 Wh),3.0,1.9,18 V 4.0 Ah (72 Wh),3.0,1.9,False,207.0,207.0
+Tools,Tools,Water tools,Extra fast charger,pc,same platform,1.0,0.3,same platform,1.0,0.3,False,39.98,74.98
+Tools,Tools,Water tools,Submersible pump,pc,350 W dirty-water,1.0,4.2,350 W dirty-water,1.0,4.2,False,84.88,84.88
+Tools,Tools,Water tools,Induction cooktop,pc,single zone,1.0,2.5,single zone,1.0,2.5,False,42.49,197.99
+Tools,Tools,Water tools,Hand cable puller,pc,1-2 t,1.0,4.0,1-2 t,1.0,4.0,False,50.0,120.0
+Trailer,Frame,Frame chassis,Structural adhesive for frameless laminates,cartridge,not needed,0.0,0.0,structural silicone or MS polymer named in the module install guide; 38 m of 10 x 5 mm bead,7.0,1.8,True,,

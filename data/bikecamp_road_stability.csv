@@ -1,0 +1,6 @@
+config,mass_kg,cg_height_m,top_height_m,static_rollover_g,static_tip_crosswind_kmh
+"Small, flat stack, no box",120,0.37,0.54,1.11,262
+"Small, flat stack + 50 kg top box",174,0.49,0.98,0.83,140
+"Large, flat stack",401,0.46,0.72,1.4,331
+"Large, A-frame (upper pair as tent)",401,0.54,1.63,1.21,125
+"Large, inverted T (upper pair on edge)",401,0.55,1.76,1.18,115

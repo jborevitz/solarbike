@@ -1,0 +1,7 @@
+component,selection,mass_kg,key_numbers,basis
+PV array,"4 x 550 W glass modules, 2.278 x 1.134 m, wired 2 in series x 2 in parallel",114.0,"about 76 V at max power and about 98 V cold open-circuit per string (earlier design note); array current about 29 A (2200 W / 76 V, derived)",module data from the earlier 2-panel design; confirm against the chosen datasheet
+Charge controller,MPPT 150 V / 45 A (Victron SmartSolar 150/45 class); 150/60 for headroom,3.0,"nominal PV 2600 W at 48 V (3440 W for 150/60); PV short-circuit limit 50 A; charge current up to 43 A (2200 W / 51.2 V, derived)",sourced
+Battery,"2 x LiFePO4 51.2 V 30 Ah in parallel (3.07 kWh), each BMS 40 A continuous",25.0,3 kVA inverter at 2400 W draws about 50 A; PV charge at 43 A is 0.72 C,pack data from the 4-panel note
+Inverter,Pure sine 48 V 3 kVA (Victron Phoenix Smart 48/3000 class),19.0,"2400 W at 25 C, 2200 W at 40 C, 6000 W peak, 15 W zero-load",sourced
+Winch supply,12 V buffer battery + 48-to-12 V DC-DC,7.5,winch draws 132 A at full load; 5% duty cycle,winch sourced; buffer battery and converter are estimates
+Wiring and protection,"isolators, string fuses, battery fuse, enclosure",5.0,,estimate

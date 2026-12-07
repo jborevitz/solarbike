@@ -1,0 +1,49 @@
+variant,section,stock_length_m,bar,cuts,used_m,left_m
+G4,25x25x3 equal angle,3.0,1,2 x frame long rail 1.49 m,2.983,0.017
+G4,25x25x3 equal angle,3.0,2,2 x frame long rail 1.49 m,2.983,0.017
+G4,25x25x3 equal angle,3.0,3,2 x frame long rail 1.49 m,2.983,0.017
+G4,25x25x3 equal angle,3.0,4,2 x frame long rail 1.49 m,2.983,0.017
+G4,25x25x3 equal angle,3.0,5,2 x top-box cross bar 0.70 m; 2 x frame short rail 0.68 m; 1 x frame corner piece 0.16 m,2.932,0.068
+G4,25x25x3 equal angle,3.0,6,4 x frame short rail 0.68 m; 1 x frame corner piece 0.16 m,2.892,0.108
+G4,25x25x3 equal angle,3.0,7,2 x frame short rail 0.68 m; 10 x frame corner piece 0.16 m,2.993,0.007
+G4,25x25x3 equal angle,3.0,8,4 x frame corner piece 0.16 m,0.649,2.351
+G4,25x25x3 equal angle,6.5,1,4 x frame long rail 1.49 m; 3 x frame corner piece 0.16 m,6.458,0.042
+G4,25x25x3 equal angle,6.5,2,4 x frame long rail 1.49 m; 3 x frame corner piece 0.16 m,6.458,0.042
+G4,25x25x3 equal angle,6.5,3,2 x top-box cross bar 0.70 m; 7 x frame short rail 0.68 m; 1 x frame corner piece 0.16 m,6.347,0.153
+G4,25x25x3 equal angle,6.5,4,1 x frame short rail 0.68 m; 9 x frame corner piece 0.16 m,2.147,4.353
+G4,40x40x4 equal angle (30x30x3 minimum),3.0,1,2 x cross-bearer 0.70 m,1.403,1.597
+G4,40x40x4 equal angle (30x30x3 minimum),6.5,1,2 x cross-bearer 0.70 m,1.403,5.097
+G4,50x50x3 square box,6.5,1,1 x spine + drawbar 2.33 m; 1 x axle beam 0.85 m,3.183,3.317
+G4,50x50x2 square box,6.5,1,4 x eave beam section 1.38 m,5.529,0.971
+G4,50x2 round tube (leg outer),6.5,1,4 x leg outer 1.45 m,5.809,0.691
+G4,44.45x3.25 round tube (leg inner),6.4,1,4 x leg inner 1.10 m,4.409,1.991
+GF6,25x25x3 equal angle,3.0,1,2 x frame long rail 1.49 m,2.983,0.017
+GF6,25x25x3 equal angle,3.0,2,2 x frame long rail 1.49 m,2.983,0.017
+GF6,25x25x3 equal angle,3.0,3,2 x frame long rail 1.49 m,2.983,0.017
+GF6,25x25x3 equal angle,3.0,4,2 x frame long rail 1.49 m,2.983,0.017
+GF6,25x25x3 equal angle,3.0,5,2 x frame long rail 1.49 m,2.983,0.017
+GF6,25x25x3 equal angle,3.0,6,2 x frame long rail 1.49 m,2.983,0.017
+GF6,25x25x3 equal angle,3.0,7,2 x top-box cross bar 0.70 m; 2 x frame short rail 0.68 m; 1 x frame corner piece 0.16 m,2.932,0.068
+GF6,25x25x3 equal angle,3.0,8,4 x frame short rail 0.68 m; 1 x frame corner piece 0.16 m,2.892,0.108
+GF6,25x25x3 equal angle,3.0,9,4 x frame short rail 0.68 m; 1 x frame corner piece 0.16 m,2.892,0.108
+GF6,25x25x3 equal angle,3.0,10,2 x frame short rail 0.68 m; 2 x laminate support rib 0.68 m; 1 x frame corner piece 0.16 m,2.892,0.108
+GF6,25x25x3 equal angle,3.0,11,4 x laminate support rib 0.68 m; 1 x frame corner piece 0.16 m,2.892,0.108
+GF6,25x25x3 equal angle,3.0,12,4 x laminate support rib 0.68 m; 1 x frame corner piece 0.16 m,2.892,0.108
+GF6,25x25x3 equal angle,3.0,13,4 x laminate support rib 0.68 m; 1 x frame corner piece 0.16 m,2.892,0.108
+GF6,25x25x3 equal angle,3.0,14,4 x laminate support rib 0.68 m; 1 x frame corner piece 0.16 m,2.892,0.108
+GF6,25x25x3 equal angle,3.0,15,16 x frame corner piece 0.16 m,2.605,0.395
+GF6,25x25x3 equal angle,6.5,1,4 x frame long rail 1.49 m; 3 x frame corner piece 0.16 m,6.458,0.042
+GF6,25x25x3 equal angle,6.5,2,4 x frame long rail 1.49 m; 3 x frame corner piece 0.16 m,6.458,0.042
+GF6,25x25x3 equal angle,6.5,3,4 x frame long rail 1.49 m; 3 x frame corner piece 0.16 m,6.458,0.042
+GF6,25x25x3 equal angle,6.5,4,2 x top-box cross bar 0.70 m; 7 x frame short rail 0.68 m; 1 x frame corner piece 0.16 m,6.347,0.153
+GF6,25x25x3 equal angle,6.5,5,5 x frame short rail 0.68 m; 4 x laminate support rib 0.68 m; 2 x frame corner piece 0.16 m,6.47,0.03
+GF6,25x25x3 equal angle,6.5,6,9 x laminate support rib 0.68 m; 2 x frame corner piece 0.16 m,6.47,0.03
+GF6,25x25x3 equal angle,6.5,7,5 x laminate support rib 0.68 m; 10 x frame corner piece 0.16 m,5.042,1.458
+GF6,40x40x4 equal angle (30x30x3 minimum),3.0,1,2 x cross-bearer 0.70 m,1.403,1.597
+GF6,40x40x4 equal angle (30x30x3 minimum),6.5,1,2 x cross-bearer 0.70 m,1.403,5.097
+GF6,50x50x3 square box,6.5,1,1 x spine + drawbar 2.33 m; 1 x axle beam 0.85 m,3.183,3.317
+GF6,50x50x2 square box,6.5,1,4 x eave beam section 1.38 m,5.529,0.971
+GF6,50x50x2 square box,6.5,2,2 x eave beam section 1.38 m,2.763,3.737
+GF6,50x2 round tube (leg outer),6.5,1,4 x leg outer 1.45 m,5.809,0.691
+GF6,50x2 round tube (leg outer),6.5,2,2 x leg outer 1.45 m,2.903,3.597
+GF6,44.45x3.25 round tube (leg inner),6.4,1,6 x leg inner 1.05 m,6.315,0.085

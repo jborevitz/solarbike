@@ -1,0 +1,68 @@
+design,group,item,spec,qty,unit,mass_kg,price_key,price_qty,mass_basis,unit_aud_low,unit_aud_high,cost_aud_low,cost_aud_high,price_unit,price_basis
+Small,Solar,PV module,"200 W mono, 12 V class, 1480 x 670 x 30 mm, glass",4.0,pc,44.0,pv200,4.0,sourced,149.95,330.0,599.8,1320.0,each,AU listings
+Small,Frame,"Panel frames, slotted L-angle",25x25x3 Al angle; 4 frames,19.8,m,9.5,al_angle_25,19.8,computed,15.35,15.35,303.9,303.9,per m,"AU listing, pro-rata + 10% offcuts"
+Small,Frame,"Hinges, corner pieces, fasteners","2 hinge lines, 16 corners, stainless fixings",1.0,set,0.0,ALLOW_frame_small,1.0,included in frame mass,80.0,160.0,80.0,160.0,set,"allowance, not sourced"
+Small,Chassis,Spine + drawbar,50x50x3 Al box,2.33,m,3.5,al_shs_50_3,2.33,computed,20.63,26.08,48.07,60.77,per m,"AU listings (low is ~4 years old), pro-rata + 10% offcuts"
+Small,Chassis,Axle beam,50x50x3 Al box,0.85,m,1.3,al_shs_50_3,0.85,computed,20.63,26.08,17.53,22.17,per m,"AU listings (low is ~4 years old), pro-rata + 10% offcuts"
+Small,Chassis,Cross-bearers + brackets,2 x 40x40x4 Al angle (priced as 30x30x3 angle),1.4,m,1.6,al_angle_30,1.4,computed,21.26,21.26,29.77,29.77,per m,"AU listing, pro-rata + 10% offcuts"
+Small,Chassis,Wheels + stub axles,"pair, 20 x 3.0 in, about 100 kg each",1.0,pair,8.0,wheel_small,1.0,est.,116.0,247.82,116.0,247.82,pair,"AU 16 in wheelbarrow-type wheels; axle not found, A$40-80 allowance"
+Small,Chassis,"Hitch, safety chain",pivot hitch to bike rack or frame,1.0,set,6.0,hitch_small,1.0,est.,30.85,109.95,30.85,109.95,set,bicycle-trailer hitch only (no moped coupling found) + chain allowance A$20-40
+Small,Chassis,Deck board,"9 mm ply, 1.49 x 0.68 m",1.0,pc,3.6,ALLOW_deck_small,1.0,est.,30.0,60.0,30.0,60.0,pc,"allowance, not sourced"
+Small,Canopy,"Telescopic legs, outer","40 x 2 Al tube, 4 x 1.45 m",5.8,m,4.9,al_tube_40,5.8,computed,8.86,9.73,51.39,56.44,per m,"AU listings, pro-rata + 10% offcuts"
+Small,Canopy,"Telescopic legs, inner","35 x 2 Al tube, 4 x 1.10 m",4.4,m,2.5,al_tube_35,4.4,computed,8.86,9.73,38.99,42.82,per m,not found; 40 x 2 tube price used
+Small,Canopy,Eave beams,"50x50x2 Al box, 4 halves",5.52,m,6.1,al_shs_50_2,5.52,computed,13.56,14.24,74.88,78.61,per m,"AU listings (~4 years old), pro-rata + 10% offcuts"
+Small,Canopy,Ground anchors,screw-in,4.0,pc,1.6,anchor,4.0,est.,17.99,65.0,71.96,260.0,each,AU listings
+Small,Canopy,Guy lines,rope or ratchet strap,4.0,pc,1.4,anchor_rope,4.0,est.,8.03,17.26,32.12,69.04,each,AU ratchet tie-downs
+Small,Water,"Gutter, downpipe","PVC or folded Al, 2.8 m",1.0,set,0.7,ALLOW_gutter,1.0,est.,30.0,100.0,30.0,100.0,set,"allowance, not sourced"
+Small,Water,Collapsible water container,50-100 L,1.0,pc,0.8,water_bag,1.0,est.,174.0,225.0,174.0,225.0,each,AU marine bladder
+Small,Water,Gravity water filter,ceramic or hollow fibre,1.0,pc,2.0,filter,1.0,est.,194.97,324.95,194.97,324.95,each,AU listings
+Small,Cargo,Top box,100 L lidded crate,1.0,pc,4.0,crate_100,1.0,est.,19.5,74.98,19.5,74.98,each,AU listings
+Small,Cargo,Top-box cross bars + straps,2 x 0.70 m 25x25x3 angle,1.4,m,1.1,al_angle_25,1.4,computed,15.35,15.35,21.49,21.49,per m,"AU listing, pro-rata + 10% offcuts"
+Small,Power,Battery,"LiFePO4 51.2 V 30 Ah (1.54 kWh), 40 A BMS",1.0,pc,12.5,batt_48v30,1.0,sourced,482.42,618.1,482.42,618.1,each,US listing converted; no AU 30 Ah pack found (AU 100 Ah pack pro-rata gives a similar figure)
+Small,Power,Charge controller,MPPT 150 V / 35 A,1.0,pc,1.3,mppt_150_35,1.0,est.,251.83,335.0,251.83,335.0,each,AU listings
+Small,Power,Inverter,pure sine 48 V 1200 VA,1.0,pc,7.4,inv_48_1200,1.0,sourced,449.79,504.16,449.79,504.16,each,low: US 120 V variant converted; high: AU bracketing models; no AU 230 V 48/1200 price found
+Small,Power,Enclosure,weatherproof case,1.0,pc,2.0,enclosure,1.0,est.,150.0,319.0,150.0,319.0,each,AU listings
+Small,Power,"Cable, MC4 leads, isolator, fuse",,1.0,set,1.5,mc4_misc,1.0,est.,195.95,317.6,195.95,317.6,set,"AU leads, isolator, fuse + cable allowance A$50-100"
+Small,Tools,Cordless chainsaw kit,"18 V platform, with battery and charger",1.0,kit,3.6,tool_chainsaw,1.0,sourced,128.0,224.0,128.0,224.0,kit,AU; deal report and 2023 RRP
+Small,Tools,Spare tool batteries,18 V 4.0 Ah (72 Wh),3.0,pc,1.9,tool_battery,3.0,sourced,69.0,69.0,207.0,207.0,each,AU listing
+Small,Tools,Extra fast charger,same platform,1.0,pc,0.3,tool_charger,1.0,sourced,39.98,74.98,39.98,74.98,each,low: battery + charger pack; high: multi-charger; single charger not listed alone
+Small,Tools,Submersible pump,350 W dirty-water,1.0,pc,4.2,pump_350,1.0,sourced,84.88,84.88,84.88,84.88,each,AU listing
+Small,Tools,Induction cooktop,single zone,1.0,pc,2.5,hob,1.0,est.,42.49,197.99,42.49,197.99,each,AU; low is a member deal
+Small,Tools,Hand cable puller,1-2 t,1.0,pc,4.0,ALLOW_puller,1.0,est.,50.0,120.0,50.0,120.0,pc,"allowance, not sourced"
+Large,Solar,PV module,"550 W class, 2278 x 1134 mm, glass",4.0,pc,114.0,pv550,4.0,sourced,306.8,399.0,1227.19,1596.0,each,low: US 550 W listing converted (10-unit minimum); high: AU 510 W proxy; the one AU 550 W listing (A$331) is low-confidence
+Large,Frame,"Panel frames, slotted L-angle",30x30x3 Al angle; 4 frames,31.4,m,16.5,al_angle_30,31.4,computed,21.26,21.26,667.66,667.66,per m,"AU listing, pro-rata + 10% offcuts"
+Large,Frame,"Hinges, corner pieces, fasteners","2 hinge lines, 16 corners, stainless fixings",1.0,set,0.0,ALLOW_frame_large,1.0,included in frame mass,120.0,240.0,120.0,240.0,set,"allowance, not sourced"
+Large,Chassis,Ladder rails + A-frame drawbar,60x60x3 Al box,7.18,m,13.3,al_shs_60_3,7.18,computed,30.32,30.32,217.71,217.71,per m,"AU listing for 65x65x3, pro-rata + 10% offcuts"
+Large,Chassis,Axle beam,60x60x4 Al box (priced as 60x60x3),1.32,m,3.2,al_shs_60_3,1.32,computed,30.32,30.32,40.02,40.02,per m,"AU listing for 65x65x3, pro-rata + 10% offcuts"
+Large,Chassis,Cross-bearers + brackets,4 x 50x50x3 Al box,4.56,m,8.4,al_shs_50_3,4.56,computed,20.63,26.08,94.07,118.93,per m,"AU listings (low is ~4 years old), pro-rata + 10% offcuts"
+Large,Chassis,"Wheels, hubs, stub axles","pair, at least 250 kg each",1.0,pair,20.0,wheel_large,1.0,est.,349.0,514.9,349.0,514.9,pair,AU 13 in trailer wheels + hub and stub-axle pair
+Large,Chassis,Coupling + safety chain,50 mm ball,1.0,set,9.0,hitch_large,1.0,est.,106.99,273.99,106.99,273.99,set,AU override coupling + chain kit; wheel brakes not priced
+Large,Cargo,"Under-box, floor + walls","2.0 mm Al sheet, 3.28 m2",3.28,m2,17.7,al_sheet_2,3.28,computed,63.78,84.3,209.21,276.51,per m2,"AU listings per 2.4 x 1.2 m sheet, pro-rata + 10% offcuts"
+Large,Cargo,"Under-box, top skin","1.0 mm Al sheet, 2.48 m2",2.48,m2,6.7,al_sheet_1,2.48,computed,41.88,41.88,103.87,103.87,per m2,"AU listing per 2.4 x 1.2 m sheet, pro-rata + 10% offcuts"
+Large,Cargo,"Under-box rim, stiffeners, tail-door hardware",,1.0,set,2.5,ALLOW_box_large,1.0,est.,80.0,160.0,80.0,160.0,set,"allowance, not sourced"
+Large,Canopy,"Telescopic legs, outer","50 x 2 Al tube, 6 x 1.45 m",8.7,m,9.5,al_tube_50,8.7,computed,11.19,23.1,97.33,200.97,per m,"AU listings, pro-rata + 10% offcuts"
+Large,Canopy,"Telescopic legs, inner","45 x 2 Al tube, 6 x 1.35 m",8.1,m,5.9,al_tube_45,8.1,computed,26.36,26.36,213.52,213.52,per m,"AU listing for 44.45 x 3.25 mm, pro-rata + 10% offcuts"
+Large,Canopy,Eave beams,"50x50x2 Al box, 4 halves",9.2,m,10.1,al_shs_50_2,9.2,computed,13.56,14.24,124.8,131.02,per m,"AU listings (~4 years old), pro-rata + 10% offcuts"
+Large,Canopy,Ground anchors,screw-in,6.0,pc,2.6,anchor,6.0,est.,17.99,65.0,107.94,390.0,each,AU listings
+Large,Canopy,Guy lines,rope or ratchet strap,6.0,pc,2.4,anchor_rope,6.0,est.,8.03,17.26,48.18,103.56,each,AU ratchet tie-downs
+Large,Water,"Gutter, downpipe","PVC or folded Al, 4.6 m",1.0,set,1.2,ALLOW_gutter,1.0,est.,30.0,100.0,30.0,100.0,set,"allowance, not sourced"
+Large,Water,Collapsible water container,50-100 L,1.0,pc,1.3,water_bag,1.0,est.,174.0,225.0,174.0,225.0,each,AU marine bladder
+Large,Water,Gravity water filter,ceramic or hollow fibre,1.0,pc,3.0,filter,1.0,est.,194.97,324.95,194.97,324.95,each,AU listings
+Large,Power,Battery,2 x LiFePO4 51.2 V 30 Ah (3.07 kWh),2.0,pc,25.0,batt_48v30,2.0,sourced,482.42,618.1,964.83,1236.2,each,US listing converted; no AU 30 Ah pack found (AU 100 Ah pack pro-rata gives a similar figure)
+Large,Power,Charge controller,MPPT 150 V / 45 A,1.0,pc,3.0,mppt_150_45,1.0,sourced,320.9,411.4,320.9,411.4,each,AU listings
+Large,Power,Inverter,pure sine 48 V 3 kVA,1.0,pc,19.0,inv_48_3000,1.0,sourced,1205.97,1498.0,1205.97,1498.0,each,AU listings
+Large,Power,Enclosure,weatherproof case,1.0,pc,3.0,enclosure,1.0,est.,150.0,319.0,150.0,319.0,each,AU listings
+Large,Power,"Cable, MC4 leads, isolator, fuse",two strings,1.0,set,2.0,mc4_misc,1.0,est.,234.9,396.6,234.9,396.6,set,"AU leads, isolator, fuse + cable allowance A$50-100"
+Large,Winch,12 V winch,"1134 kg line pull, synthetic rope",1.0,pc,6.7,winch_2500,1.0,sourced,139.0,429.95,139.0,429.95,each,AU listings
+Large,Winch,12 V buffer battery,LiFePO4 20-30 Ah,1.0,pc,4.0,batt_12v,1.0,est.,99.99,238.95,99.99,238.95,each,AU listings
+Large,Winch,DC-DC converter,"48 V to 12 V, 30 A",1.0,pc,3.5,dcdc_48_12,1.0,est.,259.33,328.9,259.33,328.9,each,AU listings
+Large,Winch,Snatch block,at least 2 t,1.0,pc,2.0,snatch_block,1.0,est.,47.99,59.99,47.99,59.99,each,AU listings
+Large,Winch,Tree-trunk strap,,1.0,pc,1.0,snatch_block_strap,1.0,est.,19.0,48.0,19.0,48.0,each,AU listings
+Large,Tools,Cordless chainsaw kit,"18 V platform, with battery and charger",1.0,kit,3.6,tool_chainsaw,1.0,sourced,128.0,224.0,128.0,224.0,kit,AU; deal report and 2023 RRP
+Large,Tools,Spare tool batteries,18 V 4.0 Ah (72 Wh),7.0,pc,4.5,tool_battery,7.0,sourced,69.0,69.0,483.0,483.0,each,AU listing
+Large,Tools,Extra fast chargers,same platform,3.0,pc,1.1,tool_charger,3.0,sourced,39.98,74.98,119.94,224.94,each,low: battery + charger pack; high: multi-charger; single charger not listed alone
+Large,Tools,Drill/driver + hand tools,same platform,1.0,set,6.0,tool_drill,1.0,est.,149.98,249.98,149.98,249.98,set,drill skin sourced; hand tools A$100-200 allowance
+Large,Tools,Submersible pump,350 W dirty-water,1.0,pc,4.2,pump_350,1.0,sourced,84.88,84.88,84.88,84.88,each,AU listing
+Large,Tools,Induction cooktop,single zone,1.0,pc,2.5,hob,1.0,est.,42.49,197.99,42.49,197.99,each,AU; low is a member deal
+Large,Tools,12 V transfer pump for filter,,1.0,pc,1.0,ALLOW_pump12,1.0,est.,40.0,90.0,40.0,90.0,pc,"allowance, not sourced"
+Large,Tools,Tine + drag scoop,fabricated steel,1.0,set,12.0,ALLOW_tine,1.0,est.,200.0,400.0,200.0,400.0,set,"allowance, not sourced"

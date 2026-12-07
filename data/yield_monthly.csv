@@ -1,0 +1,421 @@
+site,config,month,kwh_day
+Delhi,Flat on bed (0°),1,2.2441319088286216
+Delhi,Flat on bed (0°),2,3.7833867598069264
+Delhi,Flat on bed (0°),3,4.33576978138089
+Delhi,Flat on bed (0°),4,5.065470354392438
+Delhi,Flat on bed (0°),5,4.823281177019853
+Delhi,Flat on bed (0°),6,4.635252477646291
+Delhi,Flat on bed (0°),7,3.7333933673304576
+Delhi,Flat on bed (0°),8,3.86289066027991
+Delhi,Flat on bed (0°),9,3.6843391405646453
+Delhi,Flat on bed (0°),10,3.718906763790377
+Delhi,Flat on bed (0°),11,2.8181819931276877
+Delhi,Flat on bed (0°),12,2.602413276728957
+Delhi,Tilt 20° south,1,2.666433488446522
+Delhi,Tilt 20° south,2,4.327955638608324
+Delhi,Tilt 20° south,3,4.732351661695343
+Delhi,Tilt 20° south,4,5.127236763545859
+Delhi,Tilt 20° south,5,4.614528393442719
+Delhi,Tilt 20° south,6,4.382575246317824
+Delhi,Tilt 20° south,7,3.5693357708911977
+Delhi,Tilt 20° south,8,3.7957894006637454
+Delhi,Tilt 20° south,9,3.8507835237825847
+Delhi,Tilt 20° south,10,4.301713564311633
+Delhi,Tilt 20° south,11,3.3876938780428425
+Delhi,Tilt 20° south,12,3.1217515462015077
+Delhi,Tilt = latitude south,1,2.764970952606326
+Delhi,Tilt = latitude south,2,4.4100575128273185
+Delhi,Tilt = latitude south,3,4.724185172845331
+Delhi,Tilt = latitude south,4,4.937359493223945
+Delhi,Tilt = latitude south,5,4.328021611397239
+Delhi,Tilt = latitude south,6,4.093739975004079
+Delhi,Tilt = latitude south,7,3.370881512443467
+Delhi,Tilt = latitude south,8,3.6281253119393484
+Delhi,Tilt = latitude south,9,3.783878106767592
+Delhi,Tilt = latitude south,10,4.393618036683354
+Delhi,Tilt = latitude south,11,3.5180530854639738
+Delhi,Tilt = latitude south,12,3.243505199020085
+Delhi,Seasonal 2-position,1,2.843447068044003
+Delhi,Seasonal 2-position,2,4.411195003195561
+Delhi,Seasonal 2-position,3,4.724185172845331
+Delhi,Seasonal 2-position,4,5.222842647122234
+Delhi,Seasonal 2-position,5,4.786608900043512
+Delhi,Seasonal 2-position,6,4.55911412326799
+Delhi,Seasonal 2-position,7,3.688170171996832
+Delhi,Seasonal 2-position,8,3.8886350154290366
+Delhi,Seasonal 2-position,9,3.783878106767592
+Delhi,Seasonal 2-position,10,4.393618036683354
+Delhi,Seasonal 2-position,11,3.621552074386635
+Delhi,Seasonal 2-position,12,3.3435758983041186
+Delhi,A-frame 45° east+west,1,2.3526116961790664
+Delhi,A-frame 45° east+west,2,3.6901081854295525
+Delhi,A-frame 45° east+west,3,4.452539065687589
+Delhi,A-frame 45° east+west,4,5.068359855718607
+Delhi,A-frame 45° east+west,5,4.684963894013958
+Delhi,A-frame 45° east+west,6,4.389599922290151
+Delhi,A-frame 45° east+west,7,3.544557436179069
+Delhi,A-frame 45° east+west,8,3.8281045578580497
+Delhi,A-frame 45° east+west,9,3.732447614369505
+Delhi,A-frame 45° east+west,10,3.799792133315619
+Delhi,A-frame 45° east+west,11,2.95334907484369
+Delhi,A-frame 45° east+west,12,2.610121261475277
+Delhi,A-frame 30° east+west,1,2.3504301618875423
+Delhi,A-frame 30° east+west,2,3.7637538161997113
+Delhi,A-frame 30° east+west,3,4.54706528896327
+Delhi,A-frame 30° east+west,4,5.194563686076201
+Delhi,A-frame 30° east+west,5,4.812616680033223
+Delhi,A-frame 30° east+west,6,4.543073681472139
+Delhi,A-frame 30° east+west,7,3.662036674668766
+Delhi,A-frame 30° east+west,8,3.903161542529019
+Delhi,A-frame 30° east+west,9,3.7981999879454413
+Delhi,A-frame 30° east+west,10,3.833010759929901
+Delhi,A-frame 30° east+west,11,2.958975541992228
+Delhi,A-frame 30° east+west,12,2.645515577883517
+Delhi,Vertical 90° south,1,2.3833323895376672
+Delhi,Vertical 90° south,2,3.364139837922447
+Delhi,Vertical 90° south,3,2.982505126771535
+Delhi,Vertical 90° south,4,2.399234484966835
+Delhi,Vertical 90° south,5,2.0215395313030684
+Delhi,Vertical 90° south,6,1.9238748677228845
+Delhi,Vertical 90° south,7,1.68324155449549
+Delhi,Vertical 90° south,8,1.7720152732536139
+Delhi,Vertical 90° south,9,2.148843031679247
+Delhi,Vertical 90° south,10,3.3208623169808313
+Delhi,Vertical 90° south,11,3.0164981167236715
+Delhi,Vertical 90° south,12,2.8121663262611154
+Jaipur,Flat on bed (0°),1,3.1281178945535495
+Jaipur,Flat on bed (0°),2,4.325299804006748
+Jaipur,Flat on bed (0°),3,4.613677773444198
+Jaipur,Flat on bed (0°),4,5.205368891354541
+Jaipur,Flat on bed (0°),5,5.10663450329811
+Jaipur,Flat on bed (0°),6,4.839296408931543
+Jaipur,Flat on bed (0°),7,3.964430838512124
+Jaipur,Flat on bed (0°),8,3.909949969566437
+Jaipur,Flat on bed (0°),9,3.9274241360266906
+Jaipur,Flat on bed (0°),10,4.047785520582361
+Jaipur,Flat on bed (0°),11,3.2336304773000886
+Jaipur,Flat on bed (0°),12,3.074262722794343
+Jaipur,Tilt 20° south,1,3.7715025665108195
+Jaipur,Tilt 20° south,2,4.974697942914802
+Jaipur,Tilt 20° south,3,5.107773856206712
+Jaipur,Tilt 20° south,4,5.272088076275402
+Jaipur,Tilt 20° south,5,4.896381342251058
+Jaipur,Tilt 20° south,6,4.5734269633219204
+Jaipur,Tilt 20° south,7,3.785490991852479
+Jaipur,Tilt 20° south,8,3.841694249461149
+Jaipur,Tilt 20° south,9,4.101785310694298
+Jaipur,Tilt 20° south,10,4.622713738226054
+Jaipur,Tilt 20° south,11,4.077492211367038
+Jaipur,Tilt 20° south,12,4.027863588948169
+Jaipur,Tilt = latitude south,1,3.8912107053250757
+Jaipur,Tilt = latitude south,2,5.055067748756766
+Jaipur,Tilt = latitude south,3,5.120269991655953
+Jaipur,Tilt = latitude south,4,5.1177787396668935
+Jaipur,Tilt = latitude south,5,4.6589655038276385
+Jaipur,Tilt = latitude south,6,4.3342771427421605
+Jaipur,Tilt = latitude south,7,3.615722082575631
+Jaipur,Tilt = latitude south,8,3.7109691721988356
+Jaipur,Tilt = latitude south,9,4.045215749152368
+Jaipur,Tilt = latitude south,10,4.686531623300771
+Jaipur,Tilt = latitude south,11,4.248292768268209
+Jaipur,Tilt = latitude south,12,4.235185262662093
+Jaipur,Seasonal 2-position,1,4.0238991375094555
+Jaipur,Seasonal 2-position,2,5.075857252681638
+Jaipur,Seasonal 2-position,3,5.120269991655953
+Jaipur,Seasonal 2-position,4,5.393004127731311
+Jaipur,Seasonal 2-position,5,5.118703598351953
+Jaipur,Seasonal 2-position,6,4.8023982747151654
+Jaipur,Seasonal 2-position,7,3.9449097455072217
+Jaipur,Seasonal 2-position,8,3.9548408141602835
+Jaipur,Seasonal 2-position,9,4.045215749152368
+Jaipur,Seasonal 2-position,10,4.686531623300771
+Jaipur,Seasonal 2-position,11,4.465148544673029
+Jaipur,Seasonal 2-position,12,4.521671277484765
+Jaipur,A-frame 45° east+west,1,3.16609574304939
+Jaipur,A-frame 45° east+west,2,4.170378189558712
+Jaipur,A-frame 45° east+west,3,4.7760746585415
+Jaipur,A-frame 45° east+west,4,5.143459705986666
+Jaipur,A-frame 45° east+west,5,4.908156738615603
+Jaipur,A-frame 45° east+west,6,4.546312525298999
+Jaipur,A-frame 45° east+west,7,3.7346962020744296
+Jaipur,A-frame 45° east+west,8,3.839496747572181
+Jaipur,A-frame 45° east+west,9,4.029171111568905
+Jaipur,A-frame 45° east+west,10,4.03059786897718
+Jaipur,A-frame 45° east+west,11,3.545637637146961
+Jaipur,A-frame 45° east+west,12,3.386928615892054
+Jaipur,A-frame 30° east+west,1,3.1935160239163105
+Jaipur,A-frame 30° east+west,2,4.298188563435763
+Jaipur,A-frame 30° east+west,3,4.877843296209869
+Jaipur,A-frame 30° east+west,4,5.2835801230018316
+Jaipur,A-frame 30° east+west,5,5.061535340238332
+Jaipur,A-frame 30° east+west,6,4.719231676977139
+Jaipur,A-frame 30° east+west,7,3.8698401426843803
+Jaipur,A-frame 30° east+west,8,3.923491259626943
+Jaipur,A-frame 30° east+west,9,4.082328894054183
+Jaipur,A-frame 30° east+west,10,4.098152203956501
+Jaipur,A-frame 30° east+west,11,3.515695545313809
+Jaipur,A-frame 30° east+west,12,3.3494161462779375
+Jaipur,Vertical 90° south,1,3.3515138171172363
+Jaipur,Vertical 90° south,2,3.832404753696095
+Jaipur,Vertical 90° south,3,3.2637790954605586
+Jaipur,Vertical 90° south,4,2.3789895351692616
+Jaipur,Vertical 90° south,5,2.069716406213739
+Jaipur,Vertical 90° south,6,1.9589101006225873
+Jaipur,Vertical 90° south,7,1.7309096501199448
+Jaipur,Vertical 90° south,8,1.7994068787021564
+Jaipur,Vertical 90° south,9,2.211702335081549
+Jaipur,Vertical 90° south,10,3.4398517311527907
+Jaipur,Vertical 90° south,11,3.8615609652455136
+Jaipur,Vertical 90° south,12,4.076703794950784
+Bengaluru,Flat on bed (0°),1,4.106747370416968
+Bengaluru,Flat on bed (0°),2,4.940804266208973
+Bengaluru,Flat on bed (0°),3,5.0861327552161155
+Bengaluru,Flat on bed (0°),4,4.988300166906885
+Bengaluru,Flat on bed (0°),5,4.577104997884354
+Bengaluru,Flat on bed (0°),6,4.557595577493464
+Bengaluru,Flat on bed (0°),7,3.6822251020931307
+Bengaluru,Flat on bed (0°),8,4.102009724593077
+Bengaluru,Flat on bed (0°),9,4.130964021927474
+Bengaluru,Flat on bed (0°),10,3.896757890529961
+Bengaluru,Flat on bed (0°),11,3.2384598241128844
+Bengaluru,Flat on bed (0°),12,3.5465647890703105
+Bengaluru,Tilt 20° south,1,4.661182721235831
+Bengaluru,Tilt 20° south,2,5.651458925604675
+Bengaluru,Tilt 20° south,3,5.413835120487463
+Bengaluru,Tilt 20° south,4,4.738761780508676
+Bengaluru,Tilt 20° south,5,3.9866240508715154
+Bengaluru,Tilt 20° south,6,3.924051227738834
+Bengaluru,Tilt 20° south,7,3.2756557013894
+Bengaluru,Tilt 20° south,8,3.799601454429124
+Bengaluru,Tilt 20° south,9,4.140611132204314
+Bengaluru,Tilt 20° south,10,4.202488370646713
+Bengaluru,Tilt 20° south,11,3.6689015763619515
+Bengaluru,Tilt 20° south,12,4.131831811659559
+Bengaluru,Tilt = latitude south,1,4.55881315920404
+Bengaluru,Tilt = latitude south,2,5.529813802025964
+Bengaluru,Tilt = latitude south,3,5.426214701323344
+Bengaluru,Tilt = latitude south,4,4.950270573152835
+Bengaluru,Tilt = latitude south,5,4.30141164304488
+Bengaluru,Tilt = latitude south,6,4.244236041534014
+Bengaluru,Tilt = latitude south,7,3.4816538312050387
+Bengaluru,Tilt = latitude south,8,3.985127690446642
+Bengaluru,Tilt = latitude south,9,4.216968946049962
+Bengaluru,Tilt = latitude south,10,4.174991342644284
+Bengaluru,Tilt = latitude south,11,3.580529386971395
+Bengaluru,Tilt = latitude south,12,4.0015109785196525
+Bengaluru,Seasonal 2-position,1,4.726286272143487
+Bengaluru,Seasonal 2-position,2,5.722967072037314
+Bengaluru,Seasonal 2-position,3,5.426214701323344
+Bengaluru,Seasonal 2-position,4,5.2146843216902266
+Bengaluru,Seasonal 2-position,5,4.76146545358003
+Bengaluru,Seasonal 2-position,6,4.720227396350137
+Bengaluru,Seasonal 2-position,7,3.7796616636667095
+Bengaluru,Seasonal 2-position,8,4.2335040484713256
+Bengaluru,Seasonal 2-position,9,4.216968946049962
+Bengaluru,Seasonal 2-position,10,4.174991342644284
+Bengaluru,Seasonal 2-position,11,3.728620578358289
+Bengaluru,Seasonal 2-position,12,4.231744923915789
+Bengaluru,A-frame 45° east+west,1,3.913276258456121
+Bengaluru,A-frame 45° east+west,2,4.87497915473392
+Bengaluru,A-frame 45° east+west,3,5.208510354521404
+Bengaluru,A-frame 45° east+west,4,5.090189794855452
+Bengaluru,A-frame 45° east+west,5,4.67174787357458
+Bengaluru,A-frame 45° east+west,6,4.580317491398008
+Bengaluru,A-frame 45° east+west,7,3.7036441256863326
+Bengaluru,A-frame 45° east+west,8,4.2694545901647825
+Bengaluru,A-frame 45° east+west,9,4.124137973523372
+Bengaluru,A-frame 45° east+west,10,3.8068887525932302
+Bengaluru,A-frame 45° east+west,11,3.2566799154364543
+Bengaluru,A-frame 45° east+west,12,3.5106749190487996
+Bengaluru,A-frame 30° east+west,1,4.044926981765627
+Bengaluru,A-frame 30° east+west,2,5.10241924301869
+Bengaluru,A-frame 30° east+west,3,5.380388244520245
+Bengaluru,A-frame 30° east+west,4,5.238474473176492
+Bengaluru,A-frame 30° east+west,5,4.761077779694371
+Bengaluru,A-frame 30° east+west,6,4.663776850335882
+Bengaluru,A-frame 30° east+west,7,3.7562077803979004
+Bengaluru,A-frame 30° east+west,8,4.307778420390498
+Bengaluru,A-frame 30° east+west,9,4.228690923173318
+Bengaluru,A-frame 30° east+west,10,3.8953579451226252
+Bengaluru,A-frame 30° east+west,11,3.300260615670812
+Bengaluru,A-frame 30° east+west,12,3.5716942043917417
+Bengaluru,Vertical 90° south,1,3.505141125389627
+Bengaluru,Vertical 90° south,2,4.075057073984577
+Bengaluru,Vertical 90° south,3,2.8870408182536873
+Bengaluru,Vertical 90° south,4,1.9123086156096343
+Bengaluru,Vertical 90° south,5,1.7407570448279615
+Bengaluru,Vertical 90° south,6,1.8196096077948207
+Bengaluru,Vertical 90° south,7,1.5855769913922928
+Bengaluru,Vertical 90° south,8,1.7237889240578659
+Bengaluru,Vertical 90° south,9,2.0412167898544413
+Bengaluru,Vertical 90° south,10,2.6809711045004225
+Bengaluru,Vertical 90° south,11,2.814036152438491
+Bengaluru,Vertical 90° south,12,3.3632731421457285
+Kochi,Flat on bed (0°),1,4.319318329986071
+Kochi,Flat on bed (0°),2,4.82895229405878
+Kochi,Flat on bed (0°),3,5.046848936643998
+Kochi,Flat on bed (0°),4,4.742077134958693
+Kochi,Flat on bed (0°),5,4.024797886971729
+Kochi,Flat on bed (0°),6,4.006126880312308
+Kochi,Flat on bed (0°),7,3.6586691310026156
+Kochi,Flat on bed (0°),8,4.091384104677863
+Kochi,Flat on bed (0°),9,4.030454225141185
+Kochi,Flat on bed (0°),10,3.9546005410979825
+Kochi,Flat on bed (0°),11,3.629645253378126
+Kochi,Flat on bed (0°),12,4.057210771102163
+Kochi,Tilt 20° south,1,5.045285854649171
+Kochi,Tilt 20° south,2,5.541905824209415
+Kochi,Tilt 20° south,3,5.314826401924581
+Kochi,Tilt 20° south,4,4.497655850687085
+Kochi,Tilt 20° south,5,3.4999593154998707
+Kochi,Tilt 20° south,6,3.4255773696421095
+Kochi,Tilt 20° south,7,3.2307994058864775
+Kochi,Tilt 20° south,8,3.780193770298023
+Kochi,Tilt 20° south,9,4.020312007013341
+Kochi,Tilt 20° south,10,4.230121328790651
+Kochi,Tilt 20° south,11,4.0823328167748505
+Kochi,Tilt 20° south,12,4.670821189144763
+Kochi,Tilt = latitude south,1,4.8227900854970285
+Kochi,Tilt = latitude south,2,5.3530445542999425
+Kochi,Tilt = latitude south,3,5.351435293936172
+Kochi,Tilt = latitude south,4,4.772904259256287
+Kochi,Tilt = latitude south,5,3.876362617027093
+Kochi,Tilt = latitude south,6,3.8235742422929695
+Kochi,Tilt = latitude south,7,3.534475535929718
+Kochi,Tilt = latitude south,8,4.046467862222564
+Kochi,Tilt = latitude south,9,4.1332205537868445
+Kochi,Tilt = latitude south,10,4.20133946002035
+Kochi,Tilt = latitude south,11,3.9549682475438357
+Kochi,Tilt = latitude south,12,4.484621427647898
+Kochi,Seasonal 2-position,1,5.116232338884804
+Kochi,Seasonal 2-position,2,5.593768068518081
+Kochi,Seasonal 2-position,3,5.351435293936172
+Kochi,Seasonal 2-position,4,4.9539340766799205
+Kochi,Seasonal 2-position,5,4.170038861528103
+Kochi,Seasonal 2-position,6,4.14015234231348
+Kochi,Seasonal 2-position,7,3.769030783580584
+Kochi,Seasonal 2-position,8,4.235195686632858
+Kochi,Seasonal 2-position,9,4.1332205537868445
+Kochi,Seasonal 2-position,10,4.20133946002035
+Kochi,Seasonal 2-position,11,4.117200926857988
+Kochi,Seasonal 2-position,12,4.7293355895590565
+Kochi,A-frame 45° east+west,1,4.201665388402349
+Kochi,A-frame 45° east+west,2,4.865487136180216
+Kochi,A-frame 45° east+west,3,5.060273089430561
+Kochi,A-frame 45° east+west,4,4.804955646009789
+Kochi,A-frame 45° east+west,5,4.150868772550866
+Kochi,A-frame 45° east+west,6,4.050939289579097
+Kochi,A-frame 45° east+west,7,3.6701973762730633
+Kochi,A-frame 45° east+west,8,4.191775360459929
+Kochi,A-frame 45° east+west,9,4.114669887406582
+Kochi,A-frame 45° east+west,10,3.7826678715008333
+Kochi,A-frame 45° east+west,11,3.5439214996796915
+Kochi,A-frame 45° east+west,12,3.891349458541832
+Kochi,A-frame 30° east+west,1,4.373904164599633
+Kochi,A-frame 30° east+west,2,5.036545276486962
+Kochi,A-frame 30° east+west,3,5.228983321861133
+Kochi,A-frame 30° east+west,4,4.935897308397638
+Kochi,A-frame 30° east+west,5,4.202940557946819
+Kochi,A-frame 30° east+west,6,4.107910625332712
+Kochi,A-frame 30° east+west,7,3.7240082247864215
+Kochi,A-frame 30° east+west,8,4.2461442360088775
+Kochi,A-frame 30° east+west,9,4.206564612565327
+Kochi,A-frame 30° east+west,10,3.9018347244594422
+Kochi,A-frame 30° east+west,11,3.6219404109035382
+Kochi,A-frame 30° east+west,12,4.0087483497295375
+Kochi,Vertical 90° south,1,3.946502393167535
+Kochi,Vertical 90° south,2,4.002515973611672
+Kochi,Vertical 90° south,3,2.686339953185778
+Kochi,Vertical 90° south,4,1.8234447234377578
+Kochi,Vertical 90° south,5,1.620673758563224
+Kochi,Vertical 90° south,6,1.6421450260621482
+Kochi,Vertical 90° south,7,1.5475603557979118
+Kochi,Vertical 90° south,8,1.6704807910338137
+Kochi,Vertical 90° south,9,1.8474614005914027
+Kochi,Vertical 90° south,10,2.584944359201176
+Kochi,Vertical 90° south,11,3.004269777732114
+Kochi,Vertical 90° south,12,3.6155889968723938
+Kolkata,Flat on bed (0°),1,2.805447886230686
+Kolkata,Flat on bed (0°),2,3.651920888836495
+Kolkata,Flat on bed (0°),3,4.028546997309282
+Kolkata,Flat on bed (0°),4,4.457394557930828
+Kolkata,Flat on bed (0°),5,4.412995368005645
+Kolkata,Flat on bed (0°),6,3.5619928858079835
+Kolkata,Flat on bed (0°),7,3.681808917643744
+Kolkata,Flat on bed (0°),8,3.2789093812868066
+Kolkata,Flat on bed (0°),9,3.1714358822976982
+Kolkata,Flat on bed (0°),10,3.482794023171497
+Kolkata,Flat on bed (0°),11,3.2748364935339422
+Kolkata,Flat on bed (0°),12,2.781780690265771
+Kolkata,Tilt 20° south,1,3.051520992951603
+Kolkata,Tilt 20° south,2,4.158846680396938
+Kolkata,Tilt 20° south,3,4.2667343307045185
+Kolkata,Tilt 20° south,4,4.4392948914100465
+Kolkata,Tilt 20° south,5,4.220846615351219
+Kolkata,Tilt 20° south,6,3.385959580817697
+Kolkata,Tilt 20° south,7,3.5231377855982893
+Kolkata,Tilt 20° south,8,3.2139010609695884
+Kolkata,Tilt 20° south,9,3.2375120694998314
+Kolkata,Tilt 20° south,10,3.742456487847451
+Kolkata,Tilt 20° south,11,3.7170613008535724
+Kolkata,Tilt 20° south,12,3.1817695500645335
+Kolkata,Tilt = latitude south,1,3.060150111579899
+Kolkata,Tilt = latitude south,2,4.186361868862515
+Kolkata,Tilt = latitude south,3,4.257880679484571
+Kolkata,Tilt = latitude south,4,4.392897118662031
+Kolkata,Tilt = latitude south,5,4.153799935800153
+Kolkata,Tilt = latitude south,6,3.334457045794854
+Kolkata,Tilt = latitude south,7,3.473039872342817
+Kolkata,Tilt = latitude south,8,3.179596261088323
+Kolkata,Tilt = latitude south,9,3.2188944552512346
+Kolkata,Tilt = latitude south,10,3.7439673884448683
+Kolkata,Tilt = latitude south,11,3.7426332363706667
+Kolkata,Tilt = latitude south,12,3.208030667171298
+Kolkata,Seasonal 2-position,1,3.0489485981982125
+Kolkata,Seasonal 2-position,2,4.249018723680357
+Kolkata,Seasonal 2-position,3,4.257880679484571
+Kolkata,Seasonal 2-position,4,4.597546925161368
+Kolkata,Seasonal 2-position,5,4.479956454718447
+Kolkata,Seasonal 2-position,6,3.586709383755046
+Kolkata,Seasonal 2-position,7,3.7148882397807923
+Kolkata,Seasonal 2-position,8,3.335352610324781
+Kolkata,Seasonal 2-position,9,3.2188944552512346
+Kolkata,Seasonal 2-position,10,3.7439673884448683
+Kolkata,Seasonal 2-position,11,3.8063536333220296
+Kolkata,Seasonal 2-position,12,3.287261388765302
+Kolkata,A-frame 45° east+west,1,2.7039086034990385
+Kolkata,A-frame 45° east+west,2,3.9292519590662054
+Kolkata,A-frame 45° east+west,3,4.1693448827365165
+Kolkata,A-frame 45° east+west,4,4.459226094804641
+Kolkata,A-frame 45° east+west,5,4.285825163629051
+Kolkata,A-frame 45° east+west,6,3.3800135993275484
+Kolkata,A-frame 45° east+west,7,3.4842048239563264
+Kolkata,A-frame 45° east+west,8,3.190653272863993
+Kolkata,A-frame 45° east+west,9,3.3586267962817904
+Kolkata,A-frame 45° east+west,10,3.3943589326737484
+Kolkata,A-frame 45° east+west,11,3.345186292374631
+Kolkata,A-frame 45° east+west,12,2.825191344885596
+Kolkata,A-frame 30° east+west,1,2.787388022027282
+Kolkata,A-frame 30° east+west,2,3.9543162636148796
+Kolkata,A-frame 30° east+west,3,4.208814542052427
+Kolkata,A-frame 30° east+west,4,4.538644350544384
+Kolkata,A-frame 30° east+west,5,4.396066717123566
+Kolkata,A-frame 30° east+west,6,3.498673863898227
+Kolkata,A-frame 30° east+west,7,3.6100487413674793
+Kolkata,A-frame 30° east+west,8,3.275422322275269
+Kolkata,A-frame 30° east+west,9,3.377647275134112
+Kolkata,A-frame 30° east+west,10,3.4775634032315987
+Kolkata,A-frame 30° east+west,11,3.3740666232272836
+Kolkata,A-frame 30° east+west,12,2.85319813181946
+Kolkata,Vertical 90° south,1,2.2785557709415554
+Kolkata,Vertical 90° south,2,3.2968463106498582
+Kolkata,Vertical 90° south,3,2.6262476975997346
+Kolkata,Vertical 90° south,4,2.2152064143568873
+Kolkata,Vertical 90° south,5,2.077059225241208
+Kolkata,Vertical 90° south,6,1.788066755463598
+Kolkata,Vertical 90° south,7,1.8245405862441473
+Kolkata,Vertical 90° south,8,1.695442971394058
+Kolkata,Vertical 90° south,9,1.795562254877076
+Kolkata,Vertical 90° south,10,2.5504257194151596
+Kolkata,Vertical 90° south,11,2.978232950885797
+Kolkata,Vertical 90° south,12,2.647963406202177

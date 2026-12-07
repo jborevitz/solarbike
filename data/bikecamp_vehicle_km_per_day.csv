@@ -1,0 +1,25 @@
+site,design,case,vehicle,surplus_kwh_day,km_day_road_solo,km_day_dirt_solo,km_day_dirt_with_trailer
+"Delhi, India",Small,annual,"AWD fat e-bike, 2 x 1 kW hubs",0.63,16,11,6
+"Delhi, India",Small,worst month (Jan),"AWD fat e-bike, 2 x 1 kW hubs",-0.6,0,0,0
+"Delhi, India",Large,annual,Mahindra Treo Zor (pickup),5.1,44,26,18
+"Delhi, India",Large,annual,Euler HiLoad EV,5.1,39,21,15
+"Delhi, India",Large,worst month (Jan),Mahindra Treo Zor (pickup),1.71,14,8,6
+"Delhi, India",Large,worst month (Jan),Euler HiLoad EV,1.71,13,7,5
+"Alice Springs, Australia",Small,annual,"AWD fat e-bike, 2 x 1 kW hubs",1.47,39,26,16
+"Alice Springs, Australia",Small,worst month (Jun),"AWD fat e-bike, 2 x 1 kW hubs",0.23,6,4,2
+"Alice Springs, Australia",Large,annual,Mahindra Treo Zor (pickup),7.41,64,38,26
+"Alice Springs, Australia",Large,annual,Euler HiLoad EV,7.41,57,31,22
+"Alice Springs, Australia",Large,worst month (Jun),Mahindra Treo Zor (pickup),4.0,34,20,14
+"Alice Springs, Australia",Large,worst month (Jun),Euler HiLoad EV,4.0,30,16,12
+"Niamey, Niger",Small,annual,"AWD fat e-bike, 2 x 1 kW hubs",1.36,36,24,14
+"Niamey, Niger",Small,worst month (Dec),"AWD fat e-bike, 2 x 1 kW hubs",1.06,28,19,11
+"Niamey, Niger",Large,annual,Mahindra Treo Zor (pickup),7.1,61,36,25
+"Niamey, Niger",Large,annual,Euler HiLoad EV,7.1,54,29,21
+"Niamey, Niger",Large,worst month (Dec),Mahindra Treo Zor (pickup),6.27,54,32,22
+"Niamey, Niger",Large,worst month (Dec),Euler HiLoad EV,6.27,48,26,19
+"Dodoma, Tanzania",Small,annual,"AWD fat e-bike, 2 x 1 kW hubs",1.46,38,26,15
+"Dodoma, Tanzania",Small,worst month (May),"AWD fat e-bike, 2 x 1 kW hubs",0.97,25,17,10
+"Dodoma, Tanzania",Large,annual,Mahindra Treo Zor (pickup),7.35,63,38,26
+"Dodoma, Tanzania",Large,annual,Euler HiLoad EV,7.35,56,30,22
+"Dodoma, Tanzania",Large,worst month (May),Mahindra Treo Zor (pickup),6.03,52,31,21
+"Dodoma, Tanzania",Large,worst month (May),Euler HiLoad EV,6.03,46,25,18

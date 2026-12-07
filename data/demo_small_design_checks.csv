@@ -1,0 +1,14 @@
+table,variant,check,value
+string layout,G4,4S1P 4 modules,"Voc 93.0 V STC, 102.1 V at -10 C; Vmp 79.0 V STC, 67.3 V at 65 C cell; 800 Wp; 15.6 A at 51.2 V; fits 150 V controller: True; hot Vmp clears 58.4 V absorption: True"
+string layout,GF6,6S1P 6 modules,"Voc 143.4 V STC, 157.5 V at -10 C; Vmp 117.0 V STC, 99.7 V at 65 C cell; 1050 Wp; 20.5 A at 51.2 V; fits 150 V controller: False; hot Vmp clears 58.4 V absorption: True"
+string layout,GF6,3S2P 6 modules,"Voc 71.7 V STC, 78.7 V at -10 C; Vmp 58.5 V STC, 49.8 V at 65 C cell; 1050 Wp; 20.5 A at 51.2 V; fits 150 V controller: True; hot Vmp clears 58.4 V absorption: False"
+string layout,GF6,5S1P 5 modules,"Voc 119.5 V STC, 131.2 V at -10 C; Vmp 97.5 V STC, 83.1 V at 65 C cell; 875 Wp; 17.1 A at 51.2 V; fits 150 V controller: True; hot Vmp clears 58.4 V absorption: True"
+structure,G4,"eave 50x50x2, span 2.73 m, self-weight + gust down","35 MPa peak, 15.9 mm (L/172); moment at spigot 208 N.m; simply supported, spigot at mid-span carries the full moment"
+structure,G4,"most loaded leg, Euler on inner tube at 2.26 m, A: 40x2 outer / 32x3 inner (bushed, 2.0 mm radial gap)","Pcr 3872 N vs 455 N (factor 8.5); 2.15 kg per leg, 8.6 kg for 4"
+structure,G4,"most loaded leg, Euler on inner tube at 2.26 m, B: 50x2 outer / 44.45x3.25 inner (0.78 mm radial gap)","Pcr 11975 N vs 455 N (factor 26.3); 2.83 kg per leg, 11.3 kg for 4"
+structure,G4,"most loaded leg, Euler on inner tube at 2.26 m, old: 40x2 / 35x2 (inner not stocked)","Pcr 3777 N vs 455 N (factor 8.3); 1.95 kg per leg, 7.8 kg for 4"
+structure,G4,gust uplift at 54 km/h vs roof dead weight,uplift 672 N vs roof 547 N (55.8 kg); hold-down at 1.5x = 460 N over 4 anchors
+structure,GF6,"eave 50x50x2, span 2.05 m, self-weight + gust down","16 MPa peak, 1.7 mm (L/1211); moment at spigot 20 N.m; two-span continuous; spigots at 1.38 m from each end"
+structure,GF6,"most loaded leg, Euler on inner tube at 2.26 m, A: 40x2 outer / 32x3 inner (bushed, 2.0 mm radial gap)","Pcr 3872 N vs 614 N (factor 6.3); 2.11 kg per leg, 12.7 kg for 6"
+structure,GF6,"most loaded leg, Euler on inner tube at 2.26 m, B: 50x2 outer / 44.45x3.25 inner (0.78 mm radial gap)","Pcr 11975 N vs 614 N (factor 19.5); 2.77 kg per leg, 16.6 kg for 6"
+structure,GF6,gust uplift at 54 km/h vs roof dead weight,uplift 1024 N vs roof 459 N (46.8 kg); hold-down at 1.5x = 1077 N over 6 anchors

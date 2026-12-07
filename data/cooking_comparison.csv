@@ -1,0 +1,6 @@
+option,efficiency,per_day,unit,per_year,rs_year,usd_year
+Traditional charcoal stove,12%,1.22,kg charcoal,446,17827,189
+Improved charcoal stove,30%,0.49,kg charcoal,178,7131,76
+LPG (subsidised cylinder),60%,0.16,kg LPG,58,4067,43
+"Induction, grid at Rs 7",85%,1.41,kWh,515,3607,38
+"Induction, this system",85%,1.41,kWh,515,0,0

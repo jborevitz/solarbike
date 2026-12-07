@@ -1,0 +1,10 @@
+,Small_kWh_day,Large_kWh_day
+"Cooking, 2 meals for 4",1.65,1.65
+4 tool batteries (72 Wh each),0.34,
+"Pump 350 W, 0.5 h",0.19,
+"Filter, lights, phones",0.15,0.15
+Inverter idle 10 W x 6 h,0.06,
+8 tool batteries (72 Wh each),,0.68
+"Pump 350 W, 1 h",,0.39
+"Winch, 10 full-load pulls of 45 s",,0.23
+Inverter idle 15 W x 8 h,,0.12

@@ -1,0 +1,11 @@
+design,check,value
+Large,"eave beam 50x50x2, 2.30 m half-span, self-weight","17 MPa, 5.4 mm (L/429)"
+Large,"eave beam 50x50x2, 2.30 m half-span, self-weight + gust downward","38 MPa, 12.1 mm (L/191)"
+Large,"middle leg 45x2 inner (chosen), Euler at 2.40 m",Pcr 7413 N vs 926 N (factor 8.0)
+Large,"middle leg 35x2 inner (Small section), Euler at 2.40 m",Pcr 3356 N vs 926 N (factor 3.6)
+Large,gust uplift at 54 km/h vs roof dead weight,uplift 1724 N vs weight 1521 N; hold-down at 1.5x = 1064 N over 6 anchors
+Large,"2 rails 60x60x3, bed overhang bending at 2.5 g",2814 N.m -> 114 MPa
+Large,"under-box floor 1.5 mm, 100 kg cargo at 2.5 g, 0.57 m strip span",108 MPa
+Large,"under-box floor 2.0 mm, 100 kg cargo at 2.5 g, 0.57 m strip span",61 MPa
+Large,cross-bearer 50x50x3 carrying 1/5 of gross at 2.5 g,34 MPa
+Small,"top-box cross bar 25x25x3 over 0.68 m, 50 kg box at 2.5 g","43 N.m -> 92 MPa (bar feet bear on frame corners, not on glass)"

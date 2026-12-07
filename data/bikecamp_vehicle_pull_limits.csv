@@ -1,0 +1,9 @@
+vehicle,design,trailer_gross_kg,surface,traction_limit_N,motor_limit_N,limited_by,max_grade_with_trailer_pct,drawbar_pull_solo_level_N,drawbar_pull_solo_ballasted_N
+"AWD fat e-bike, 2 x 1 kW hubs",Small,174,firm dirt,614,303,motor,5.7,247,
+"AWD fat e-bike, 2 x 1 kW hubs",Small,174,loose or wet,430,303,motor,5.7,247,
+Mahindra Treo Zor (pickup),Large,401,firm dirt,1659,828,motor,4.1,570,423.0
+Mahindra Treo Zor (pickup),Large,401,loose or wet,1161,828,motor,4.1,570,423.0
+"Mahindra Treo Zor, rating read as 7 degrees",Large,401,firm dirt,1659,1335,motor,9.7,1077,930.0
+"Mahindra Treo Zor, rating read as 7 degrees",Large,401,loose or wet,1161,1335,traction,7.8,824,930.0
+Euler HiLoad EV,Large,401,firm dirt,2280,3052,traction,15.4,1805,2544.0
+Euler HiLoad EV,Large,401,loose or wet,1596,3052,traction,9.3,1155,2038.0

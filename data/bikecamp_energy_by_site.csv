@@ -1,0 +1,17 @@
+site,design,kWp,case,pv_kwh_day,work_loads_kwh_day,surplus_kwh_day
+"Delhi, India",Small,0.8,annual,3.02,2.39,0.63
+"Delhi, India",Small,0.8,worst month (Jan),1.79,2.39,-0.6
+"Delhi, India",Large,2.2,annual,8.32,3.22,5.1
+"Delhi, India",Large,2.2,worst month (Jan),4.93,3.22,1.71
+"Alice Springs, Australia",Small,0.8,annual,3.86,2.39,1.47
+"Alice Springs, Australia",Small,0.8,worst month (Jun),2.62,2.39,0.23
+"Alice Springs, Australia",Large,2.2,annual,10.63,3.22,7.41
+"Alice Springs, Australia",Large,2.2,worst month (Jun),7.22,3.22,4.0
+"Niamey, Niger",Small,0.8,annual,3.75,2.39,1.36
+"Niamey, Niger",Small,0.8,worst month (Dec),3.45,2.39,1.06
+"Niamey, Niger",Large,2.2,annual,10.32,3.22,7.1
+"Niamey, Niger",Large,2.2,worst month (Dec),9.49,3.22,6.27
+"Dodoma, Tanzania",Small,0.8,annual,3.85,2.39,1.46
+"Dodoma, Tanzania",Small,0.8,worst month (May),3.36,2.39,0.97
+"Dodoma, Tanzania",Large,2.2,annual,10.57,3.22,7.35
+"Dodoma, Tanzania",Large,2.2,worst month (May),9.25,3.22,6.03

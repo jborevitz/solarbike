@@ -1,0 +1,13 @@
+group,item,typical_brands,qty,inr_low,inr_high,note,usd_low,usd_high
+PV,"2 x n-type TOPCon module, 500-550 Wp (2.28 x 1.13 m)",Waaree / Adani / Vikram / Goldi,2 pcs,30000,40000,₹28-36/Wp. Swap to back-contact (~25% eff.) only if you must hold the 1 x 2 m envelope.,318.0,424.0
+Storage,"LiFePO4 48 V / 40 Ah (2.05 kWh) with BMS, IP54 case",Loom / Livguard / Luminous / Okaya,1 pc,45000,60000,₹20k-30k per kWh in 2026. Needs a BMS that allows 1 kW (0.5C) continuous discharge.,477.0,637.0
+Power,Hybrid PCU 2 kVA / 48 V with built-in MPPT,UTL rMPPT / Smarten / Microtek,1 pc,22000,34000,One box instead of separate inverter + MPPT. Must be PURE SINE for induction.,233.0,361.0
+Power,(alternative) separate MPPT 48 V 30 A + 2 kVA pure-sine inverter,Victron / Smarten,-,25000,52000,"Better efficiency and data, higher cost. Victron 150/35 + MultiPlus class.",265.0,552.0
+Bike link,"DC-DC charger 48 V bus to 60/72 V traction pack, 8-10 A, CC/CV",custom or Delta/Elcom,1 pc,10000,18000,Must match YOUR bike's pack voltage and BMS charge profile. Confirm before buying.,106.0,191.0
+Cooking,Induction hob 1.2-1.6 kW with manual power steps,Prestige / Philips / Pigeon,1 pc,2000,4000,"Pick one with a real power-step dial, not just presets, so you can cap it at 1 kW.",21.0,42.0
+Chassis,60x60x3 Al central spine + axle crossmember + drawbar + panel clamps + pole sockets + slung equipment tray,local fabricator,1 set,10000,16000,"No deck, no tilt hinges, no slide rails - the canopy mode made them redundant. Panels clamp at the maker's marked zones and are NOT a structural member.",106.0,170.0
+Chassis,Pivot-ball hitch + safety chain + drawbar,custom,1 set,6000,12000,Pivot-ball is mandatory behind a 2-wheeler: it lets the bike lean.,64.0,127.0
+Water,"Gutter, downpipes, first-flush diverter, 50 L food-grade tank, tap, 5 um + carbon filter",local,1 set,4000,7000,Tank mounted low and between the wheels. Drain before towing.,42.0,74.0
+Electrical,"DC cable, MC4, fuses, DC MCB, SPD, earthing, enclosure, LED tail lights + reflectors",-,1 set,8000,14000,Tail lights and reflectors are a legal requirement when towing.,85.0,149.0
+Compliance,"RTO trailer design approval, registration, insurance endorsement",-,-,5000,15000,Budget contingency. Costs vary by state; see the legal note.,53.0,159.0
+Canopy,"4 x 60x3 single-piece Al poles (side rails when packed, canopy columns when up) + corner castings, guy lines, earth anchors, 10 deg drainage wedge",local fabricator,1 set,10000,17000,"Single-piece, not telescopic - they are a structural member on the road. 76x2 tube is lighter and stiffer but dents at clamps.",106.0,180.0

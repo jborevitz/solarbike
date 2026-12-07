@@ -1,0 +1,7 @@
+bike,design,trailer_gross_kg,surface,traction_limit_N,motor_limit_N,max_grade_pct,limited_by,free_pull_on_level_N
+"AWD fat e-bike, 2 x 1 kW hubs",Small,169,firm dirt,613,303.0,5.9,motor torque,164
+"AWD fat e-bike, 2 x 1 kW hubs",Small,169,loose or wet,429,303.0,5.9,motor torque,164
+UBCO 2x2 (two-wheel drive),Large,294,firm dirt,826,,13.9,traction,608
+UBCO 2x2 (two-wheel drive),Large,294,loose or wet,578,,8.2,traction,360
+Ultraviolette Shockwave (rear drive),Large,294,firm dirt,674,1530.0,8.9,traction,431
+Ultraviolette Shockwave (rear drive),Large,294,loose or wet,472,1530.0,4.7,traction,229

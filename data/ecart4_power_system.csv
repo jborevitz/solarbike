@@ -1,0 +1,8 @@
+component,selection,mass_kg,key_numbers,price_seen,basis
+PV modules (glass option),"4 x 200 W mono, 12 V class, 1480 x 670 x 30 mm, wired in series",44.0,"79 V at max power, 93 V open circuit (STC); about 100 V at 0 C assuming -0.3 %/K","Rs 5,800 each (Amazon.in 200 W, 148 x 66 cm listing)",sourced dims/mass; cold Voc assumed coefficient
+PV modules (light option),"4 x 185 W glass-free framed (Sunman eArc SMA185M class), 1497 x 676 x 35 mm",22.8,same footprint and string layout as the glass option,not found for this model; A$460 for a 175 W frameless eArc at an Australian retailer,sourced dims/mass; India availability not checked
+Battery,"LiFePO4 16S, 51.2 V 30 Ah (1.54 kWh), BMS rated 40 A continuous",12.5,hob at 0.85 kW draws about 18 A (0.61 C); listings show 11.5-14 kg,"Rs 17,000-24,600 (Indian pack listings)",sourced
+Charge controller,"MPPT, 150 V PV input, 35 A, 48 V battery",1.3,array charges at up to about 16 A; a 100 V controller is too low for the cold open-circuit voltage,"not re-priced (earlier BOM: Rs 25,000-52,000 for MPPT plus inverter)",mass is an estimate
+Inverter,"Pure sine, 48 V, 1200 VA (Victron Phoenix 48/1200 class)",7.4,"1000 W at 25 C, 850-900 W at 40 C, 2200-2400 W peak, 10 W zero-load, 36.8-62 V input",EUR 308.51 (one European listing),sourced
+Inverter (alternative),"Pure sine, 48 V, 2 kVA",10.0,needed if the hob pulses at full power or the bike charger exceeds about 0.85 kW,not re-priced,mass from the earlier 2-panel budget
+Wiring and protection,"DC isolator, string fuse, 60 A battery fuse, 48-to-12 V converter, enclosure",3.5,,not priced,estimate

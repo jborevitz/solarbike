@@ -1,0 +1,129 @@
+# Solar bike camp
+
+Solar trailers that turn the electric two- and three-wheelers people already own into a powered field camp: shade, rain catch, clean cooking, tool charging and vehicle charging, for multi-day rural land work.
+
+![Solar bike camp overview](figures/fig_intro_solar_bike_camp.png)
+
+*Concept stage. All prices are provisional and road-use law and electrical codes have not yet been considered.*
+
+## The idea
+
+- **Two trailers.** The **Small** trailer goes behind an electric two-wheeler (about 0.8 kWp, about 125 kg empty). The **Large** trailer goes behind an electric three-wheeler (about 2.2 kWp, about 314 kg empty).
+- **The trailer is the product.** It hitches to a vehicle the owner already has and charges it at camp. The project does not supply the vehicle.
+- **Self-contained.** Each trailer carries its own power box: LiFePO4 battery, MPPT charge controller and pure-sine inverter.
+- **On the road** the panels stack flat as the deck. **At camp** telescopic legs and eave beams lift them into a roof about 2 m high, with a gutter feeding a water bag and filter.
+- **Tools** run on one swappable cordless battery platform: chainsaw, pump, winch and similar, plus an induction hob.
+
+![Small and Large trailers on the road and at camp](figures/fig_large_vs_small.png)
+
+## Design diagrams
+
+### Current four-panel Small trailer
+
+Road modes: flat stack, A-frame tool bay, inverted T.
+![Road modes](figures/fig_road_modes.png)
+
+Camp mode: the panels become a 2.7 x 1.5 m roof.
+![Camp mode](figures/fig_canopy_camp.png)
+
+Adjustable L-angle panel frame and which modules fit it.
+![Frame kit](figures/fig_frame_kit.png)
+
+Electrical single-line diagram of the power box.
+![Single line](figures/fig_single_line.png)
+
+Trailer mass against tow-vehicle yardsticks.
+![Tow mass](figures/fig_tow_mass.png)
+
+Pull needed for land tasks against what each vehicle or winch can supply.
+![Pull capability](figures/fig_pull_capability.png)
+
+### Earlier two-panel concept (India)
+
+![Two-panel trailer modes](figures/fig_trailer.png)
+![Two-panel canopy](figures/fig_canopy.png)
+![Monthly yield](figures/fig_yield.png)
+
+## Market size
+
+| Segment | Size | Source |
+|---|---|---|
+| Farms worldwide | 570-608 million | Lowder et al. 2021; FAO 2025 |
+| Farms under 2 ha | about 485-510 million (84-85% of farms, on 9-12% of farmland) | Lowder et al. 2021; FAO 2025 |
+| People supported by small farms | about 2 billion (some IFAD texts: up to 2.5 billion) | IFAD |
+| People employed in agriculture | 892 million (2022) | FAO 2024 |
+| India | 146 million holdings, about 126 million under 2 ha | Agriculture Census 2015-16 |
+| Australia | 320 Indigenous ranger groups; about 6,000 Landcare groups; 53,400 broadacre and dairy businesses | NIAA; Landcare Australia; ABARES |
+
+In short: **about half a billion small farms, supporting about two billion people.** The 2 billion counts people living on small farms, not farmers or landholders.
+
+Full desk study with all 27 sources: [market brief (md)](docs/solar_bike_camp_market_brief.md), [PDF](docs/solar_bike_camp_market_brief.pdf), and every figure with its URL in [market_sources.csv](data/market_sources.csv).
+
+## Scaling: from Australia to India and the world
+
+**Goal for 2035:** a Small and a Large trailer for each small farm, about 1 billion units. This is the project's goal, not a forecast. Unit prices are expected to fall with mass production.
+
+**Business model:** lease or monthly subscription for a trailer linked to the owner's vehicle, with upgrades, mixed sets (for example one Large plus two Small), and community and family plans.
+
+**Rollout order and first customers:**
+
+1. **Australia.** Externally funded field teams buy first, at higher early cost: Indigenous ranger groups (320 groups; A$1.3 billion programme, 2021-28), Landcare groups and carbon planters. An institution buys, so household affordability is not the barrier.
+2. **Indonesia.**
+3. **South-East Asia.**
+4. **India.** 146 million holdings. Shared ownership through about 53,000 Custom Hiring Centres and Farm Machinery Banks (40-80% capital assistance). About 0.92 million subsidised standalone solar pumps under PM-KUSUM. Almost 800,000 electric three-wheelers sold in 2025, which are natural Large tow vehicles.
+5. **Africa.** Pay-as-you-go channels: 5.11 million solar kits sold on PAYGo in 2025, mostly in sub-Saharan Africa. Funded restoration projects (TerraFund for AFR100: 192 projects in 27 countries). Few electric tow vehicles yet (about 70,000 electric two-wheelers sold in 2025).
+
+**The honest gap.** At today's provisional price, hardware costs 1.1-1.7 years of an average Indian agricultural household's income. Smallholders are therefore later users, reached through hire centres, leasing and PAYGo, after institutions prove the system. The near-term first market is estimated at 27-213 units over 3-5 years; this rests on assumed uptake and is not a forecast.
+
+## Where the design stands
+
+- **Parts estimate, Small trailer** (Australian retail, single unit, no freight or labour): A$4,047-6,570 with tools, A$3,495-5,661 without. See [parts and costing](docs/solar_bike_camp_parts_and_costing.md).
+- **Australian demo.** Two variants are specified: 4 x 200 W glass, or 6 x 175 W frameless (1.05 kWp). Six frameless modules need a 200-250 V controller and extra supports, and the trailer comes out no lighter (about 128-129 kg without tools).
+- **Steep ground.** On slopes of about 45%, no two-wheeler can tow the current 128 kg trailer. Next step: a lighter trailer (target about 45-60 kg) for a powerful electric mountain bike, which winches itself up and down steep sections from its own battery.
+
+Design notes: [design note](docs/solar_bike_camp_design_note.md), [four-panel concept](docs/solar_ecart_4panel_concept.md), [original two-panel design](docs/history/solar_trailer_design.md).
+
+## Data
+
+| File | Contents |
+|---|---|
+| [bikecamp_cost_summary.csv](data/bikecamp_cost_summary.csv) | cost by group for Small and Large |
+| [bikecamp_daily_loads.csv](data/bikecamp_daily_loads.csv) | daily energy loads (cooking, charging, tools, water) |
+| [bikecamp_energy_by_site.csv](data/bikecamp_energy_by_site.csv) | daily PV energy vs load at four sites |
+| [bikecamp_large_small_mass.csv](data/bikecamp_large_small_mass.csv) | mass budgets, Small vs Large |
+| [bikecamp_parts_costing.csv](data/bikecamp_parts_costing.csv) | Small and Large parts list with unit prices (A$, search extracts) |
+| [bikecamp_structural_checks.csv](data/bikecamp_structural_checks.csv) | Large roof, chassis and cargo-box checks |
+| [bikecamp_task_pull.csv](data/bikecamp_task_pull.csv) | pull needed for land tasks (logs, tines, trailer on grades) |
+| [bikecamp_vehicle_pull_limits.csv](data/bikecamp_vehicle_pull_limits.csv) | tractive limits of candidate tow vehicles |
+| [component_prices.csv](data/component_prices.csv) | every price listing found, with supplier URL and GST notes |
+| [demo_small_aluminium_cut_plan.csv](data/demo_small_aluminium_cut_plan.csv) | bar-by-bar aluminium cut plan on 3.0 m and 6.5 m stock |
+| [demo_small_aluminium_stock_summary.csv](data/demo_small_aluminium_stock_summary.csv) | aluminium lengths to buy |
+| [demo_small_design_checks.csv](data/demo_small_design_checks.csv) | string voltages, eave beam, leg buckling, wind uplift checks for the demo variants |
+| [demo_small_tow_vehicles.csv](data/demo_small_tow_vehicles.csv) | tow bikes compared, charger vs inverter check, sources |
+| [demo_small_variant_spec.csv](data/demo_small_variant_spec.csv) | Australian demo Small: parts, quantities and masses for 4 x glass and 6 x frameless variants |
+| [market_sources.csv](data/market_sources.csv) | every market figure used, with value, unit, year and URL |
+| [site_ghi_climatology.csv](data/site_ghi_climatology.csv) | monthly irradiance by site |
+| [bikecamp_bike_pull_limits.csv](data/bikecamp_bike_pull_limits.csv) |  |
+| [bikecamp_large_power_system.csv](data/bikecamp_large_power_system.csv) |  |
+| [bikecamp_large_trailer_items.csv](data/bikecamp_large_trailer_items.csv) |  |
+| [bikecamp_road_stability.csv](data/bikecamp_road_stability.csv) |  |
+| [bikecamp_set_prices.csv](data/bikecamp_set_prices.csv) |  |
+| [bikecamp_vehicle_km_per_day.csv](data/bikecamp_vehicle_km_per_day.csv) |  |
+| [bikecamp_vehicle_prices.csv](data/bikecamp_vehicle_prices.csv) |  |
+| [bikecamp_vehicles.csv](data/bikecamp_vehicles.csv) |  |
+| [bom_solar_trailer.csv](data/bom_solar_trailer.csv) |  |
+| [cooking_comparison.csv](data/cooking_comparison.csv) |  |
+| [ecart4_bike_options.csv](data/ecart4_bike_options.csv) |  |
+| [ecart4_mass_budget.csv](data/ecart4_mass_budget.csv) |  |
+| [ecart4_power_system.csv](data/ecart4_power_system.csv) |  |
+| [energy_budget.csv](data/energy_budget.csv) |  |
+| [mass_budget.csv](data/mass_budget.csv) |  |
+| [tow_vehicle_options.csv](data/tow_vehicle_options.csv) |  |
+| [water_budget.csv](data/water_budget.csv) |  |
+| [yield_monthly.csv](data/yield_monthly.csv) |  |
+
+## Caveats
+
+- Prices were read from web-search extracts, not live supplier pages. Some are old, GST status is mostly unconfirmed, and freight is not included.
+- Market figures were read from search extracts of each source; a few came through secondary summaries (flagged in `market_sources.csv`).
+- No users have been interviewed. Road-use law and electrical wiring codes have been excluded so far.

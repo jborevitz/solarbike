@@ -1,0 +1,11 @@
+task,kN,basis
+"Loaded Small trailer, level dirt",0.09,rolling resistance 0.05 (assumed)
+"Loaded Large trailer, level dirt",0.2,rolling resistance 0.05 (assumed)
+Loaded Large trailer up a 10% grade,0.59,rolling + gravity
+100 kg log dragged on the ground,0.59,sliding friction 0.6 (assumed)
+"300 kg log, butt lifted on the trailer axle",0.96,"half the weight rolling, half sliding"
+300 kg log dragged on the ground,1.77,sliding friction 0.6 (assumed)
+"Chisel tine 10 cm deep, sandy soil",0.59,ASABE D497: 91 N/cm x 0.65
+"Chisel tine 10 cm deep, clay soil",0.91,ASABE D497: 91 N/cm x 1.0
+"Ripper tine 20 cm deep, sandy soil",2.03,ASABE D497: 226 N/cm x 0.45
+"Ripper tine 20 cm deep, clay soil",4.52,ASABE D497: 226 N/cm x 1.0

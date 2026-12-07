@@ -1,0 +1,7 @@
+class,example,pack_kwh,nominal_V,kerb_kg,payload_kg,top_kph,wh_km,tow_2_3_kerb_kg,can_tow_162kg,can_carry_162kg_on_bed,solar_km_per_day,pack_refill_pct,trailer_range_cost_pct
+e-scooter (L1/L2),Ather 450X / TVS iQube / Ola S1 class,3.5,48-72 (varies by model),120,150,80,25,80.0,NO - over the 2/3-kerb limit,no,84.0,60.0,32.0
+"e-rickshaw, passenger (L5M)",YC Electric / Mahindra e-Alfa class,5.5,48 (lead-acid or LFP),380,340,25,60,253.0,yes,yes,35.0,38.0,13.0
+"e-cart, budget goods (L5N)",Mahindra Zor Grand / Kinetic Safar class,10.2,48,420,400,45,70,280.0,yes,yes,30.0,21.0,11.0
+"e-cargo, fleet grade (L5N)",Mahindra Treo Zor,7.37,48,417,578,50,75,278.0,yes,yes,28.0,29.0,11.0
+"e-cargo, fleet grade (L5N)",Altigreen neEV,11.0,~50-60,450,550,53,80,300.0,yes,yes,26.0,19.0,10.0
+"e-cargo, heavy (L5N)",Euler HiLoad EV,13.0,~60+,725,688,42,95,483.0,yes,yes,22.0,16.0,8.0
