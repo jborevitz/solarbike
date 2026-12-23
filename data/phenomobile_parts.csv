@@ -1,12 +1,12 @@
 version,group,price_aud,price_basis
-lite,"Solar panels, 2",440,project range
+lite,"Solar panels, 2 × 500 W",442,listing
 lite,"Solar charge controller, 150 V 35 A",290,project
 lite,"Battery, 48 V 30 Ah lithium iron phosphate",560,project
 lite,"Fuses, contactor, converters",300,estimate
 lite,"Aluminium tube, plates, bolts",784,tube from project
 lite,"Four fat-bike wheels, tyres, tubes",1000,estimate
 lite,Four rigid forks and headsets,580,estimate
-lite,"Four 350 W gearmotors, chains, sprockets",700,motor from listing
+lite,"Four 350 W gearmotors, two-stage chains",800,motor from listing
 lite,Motor drivers,520,estimate
 lite,Four steering gearmotors and encoders,520,estimate
 lite,Computer and autopilot,500,estimate
@@ -14,10 +14,16 @@ lite,"Satellite guidance, rover plus base radio kit",880,listing
 lite,"Emergency stop, bump bars, beacon",400,estimate
 lite,Radio control and 4G link,240,estimate
 lite,"Auger, mast, three bits, load cell",690,estimate
-lite,"Two cameras, LEDs, hood, endoscope",650,estimate
-lite,"Seeder, water tank, pump",300,estimate
-lite,Tine and drip reel,250,estimate
+lite,Front camera,80,estimate
+lite,"Seeder, watering valve, level float",340,estimate
+lite,"Cordless 30 L wet/dry vac with blower, 5 m hose",200,estimate
 lite,"Boxes, wiring, connectors",350,estimate
+lite,Extra aluminium bar for the wider panels,138,project
+lite add-on,"Hole camera, LEDs, hood",570,estimate
+lite add-on,"Two adjustable tines, drip tape reel",480,estimate
+lite add-on,Angled blade with rock-rake edge,260,estimate
+lite add-on,Tilting auger pivot with spring trip,240,estimate
+lite add-on,"Winch: steel drum, brake, 100 m rope, straps",650,estimate
 full,"Solar panels, 2",730,project
 full,Solar charge controller,370,project
 full,"Battery, 48 V 100 Ah",1850,project

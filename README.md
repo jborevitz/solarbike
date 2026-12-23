@@ -46,23 +46,51 @@ Pull needed for land tasks against what each vehicle or winch can supply.
 
 ## New: Phenomobile Lite, a solar farm rover
 
-A four-wheel, self-driving "tractor lite" built from fat-bike wheels, forks, aluminium tube and two solar panels. It drills and images soil, plants and waters, scans crops at night, and lays drip line.
+A four-wheel, self-driving "tractor lite" built from fat-bike wheels, forks, aluminium tube and two 500 W solar panels. It drills and images soil, plants and waters, scans crops at night and lays drip tape. Bolt-on tools let it move rocks, cut a trail and winch itself uphill.
 
 ![Phenomobile Lite](figures/fig_phenomobile_lite.png)
 
-**[Open the interactive 3D model](https://jborevitz.github.io/solarbike/phenomobile/)** | [design note](docs/phenomobile_lite_design_note.md) | [parts and prices](data/phenomobile_parts.csv) | [calculated budget](data/phenomobile_budget.csv)
+**[Open the interactive 3D model](https://jborevitz.github.io/solarbike/phenomobile/)** | [design note](docs/phenomobile_lite_design_note.md) | [parts and prices](data/phenomobile_parts.csv) | [calculated budget](data/phenomobile_budget.csv) | [Avonside test results](data/phenomobile_avonside_tests.csv)
 
-| | Lite | Full |
-|---|---|---|
-| Parts plus 10% spare | A$10,949 (about US$7,300) | A$74,965 (about US$49,700) |
-| Weight | 172 kg | 375 kg |
-| Solar | 2 x 250 W | 2 x 500 W |
+| | Lite, base model | Lite, narrow forest frame | Full |
+|---|---|---|---|
+| Parts, no spares | A$9,614 | A$9,117 | A$68,150 |
+| Parts plus 10% spare | A$10,575 | A$10,029 | A$74,965 |
+| Weight, 10 L water | 196 kg | 160 kg | 375 kg |
+| Solar | 2 x 500 W | 1 x 500 W, laid flat | 2 x 500 W |
+| Static tip angle | 41° | 29° | 42° |
 
-*Concept only: nothing has been built or tested, and most prices are estimates.*
+*Concept only: nothing has been built or tested, and most prices are estimates. Labour and freight are not included.*
 
 | Drilling and imaging the hole | Night fluorescence scan |
 |---|---|
 | ![Drill and image](figures/fig_phenomobile_drill.png) | ![Night scan](figures/fig_phenomobile_night.png) |
+
+### Worked example: contour rows and forest trails at Avonside
+
+The 3D page now runs the rover on real terrain at 845 Avonside, NSW, from the same survey as the [Avonside 3D viewer](https://jborevitz.github.io/pylidarterrain/avonside-3d/). Move the sliders to change the rows, tank, tools and trail.
+
+| Planting contour rows | Close up |
+|---|---|
+| ![Contour rows](figures/fig_phenomobile_avonside_rows.png) | ![Planting](figures/fig_phenomobile_avonside_planting.png) |
+
+Five level rows, 787 m, take 394 plants, about two days and one refill of a 30 L tank. With a 10 L tank it takes five refills.
+
+| Moving 10 to 15 cm rocks | Cutting a bench trail |
+|---|---|
+| ![Moving rocks](figures/fig_phenomobile_avonside_rocks.png) | ![Cutting a bench](figures/fig_phenomobile_avonside_bench.png) |
+| **Winching up the hill** | **Bike trail, uncut: red is too steep sideways** |
+| ![Winch](figures/fig_phenomobile_avonside_winch.png) | ![Trail check](figures/fig_phenomobile_avonside_trail_map.png) |
+
+| Trail test, narrow rover | Modelled result |
+|---|---|
+| South trail, 223 m, uncut | Passes. About 35 passes to cut a full bench |
+| Bike trail, 1,235 m, uncut | Stops at 72 m: the hill leans too far sideways |
+| Bike trail with a starter bench cut by hand or digger | Passes. About 59 more passes, 0.70 kWh each |
+| Straight up the hill on its wheels | Stops: steeper than the 22° limit |
+| Straight up the hill on the winch | Passes, with five rope moves |
+
+Pass counts could be out by a factor of two either way: they rest on an assumed soil strength of 45 kPa.
 
 ## Market size
 
@@ -122,8 +150,9 @@ Design notes: [design note](docs/solar_bike_camp_design_note.md), [four-panel co
 | [demo_small_tow_vehicles.csv](data/demo_small_tow_vehicles.csv) | tow bikes compared, charger vs inverter check, sources |
 | [demo_small_variant_spec.csv](data/demo_small_variant_spec.csv) | Australian demo Small: parts, quantities and masses for 4 x glass and 6 x frameless variants |
 | [market_sources.csv](data/market_sources.csv) | every market figure used, with value, unit, year and URL |
-| [phenomobile_budget.csv](data/phenomobile_budget.csv) | rover mass, pull, dig depth, energy and cost, Lite vs Full |
-| [phenomobile_parts.csv](data/phenomobile_parts.csv) | rover parts groups with prices (A$) and price basis |
+| [phenomobile_avonside_tests.csv](data/phenomobile_avonside_tests.csv) | modelled planting and trail runs at Avonside, standard and narrow rover |
+| [phenomobile_budget.csv](data/phenomobile_budget.csv) | rover mass, pull, dig depth, energy and cost: Lite, narrow Lite and Full |
+| [phenomobile_parts.csv](data/phenomobile_parts.csv) | rover parts groups and bolt-on tools with prices (A$) and price basis |
 | [site_ghi_climatology.csv](data/site_ghi_climatology.csv) | monthly irradiance by site |
 | [bikecamp_bike_pull_limits.csv](data/bikecamp_bike_pull_limits.csv) |  |
 | [bikecamp_large_power_system.csv](data/bikecamp_large_power_system.csv) |  |
