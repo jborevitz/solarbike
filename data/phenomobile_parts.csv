@@ -1,0 +1,37 @@
+version,group,price_aud,price_basis
+lite,"Solar panels, 2",440,project range
+lite,"Solar charge controller, 150 V 35 A",290,project
+lite,"Battery, 48 V 30 Ah lithium iron phosphate",560,project
+lite,"Fuses, contactor, converters",300,estimate
+lite,"Aluminium tube, plates, bolts",784,tube from project
+lite,"Four fat-bike wheels, tyres, tubes",1000,estimate
+lite,Four rigid forks and headsets,580,estimate
+lite,"Four 350 W gearmotors, chains, sprockets",700,motor from listing
+lite,Motor drivers,520,estimate
+lite,Four steering gearmotors and encoders,520,estimate
+lite,Computer and autopilot,500,estimate
+lite,"Satellite guidance, rover plus base radio kit",880,listing
+lite,"Emergency stop, bump bars, beacon",400,estimate
+lite,Radio control and 4G link,240,estimate
+lite,"Auger, mast, three bits, load cell",690,estimate
+lite,"Two cameras, LEDs, hood, endoscope",650,estimate
+lite,"Seeder, water tank, pump",300,estimate
+lite,Tine and drip reel,250,estimate
+lite,"Boxes, wiring, connectors",350,estimate
+full,"Solar panels, 2",730,project
+full,Solar charge controller,370,project
+full,"Battery, 48 V 100 Ah",1850,project
+full,Power electronics and safety controller,2200,estimate
+full,"Welded, anodised frame",4500,estimate
+full,Four sprung corners with planetary servo hubs,11600,estimate
+full,Four servo steering units,4400,estimate
+full,Industrial GPU computer,3500,estimate
+full,Dual-antenna satellite guidance and inertial unit,4500,estimate
+full,3D lidar and stereo cameras,6500,estimate
+full,Safety lidar and bumpers,3500,estimate
+full,Coring rig with sample carousel,5500,estimate
+full,Multispectral and pulsed fluorescence imagers,8000,estimate
+full,Near-infrared soil probe,4500,estimate
+full,Seeder and seedling planter,2500,estimate
+full,"Powered tine, reel and winch",2200,estimate
+full,Wiring and enclosures,1800,estimate

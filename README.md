@@ -44,6 +44,26 @@ Pull needed for land tasks against what each vehicle or winch can supply.
 ![Two-panel canopy](figures/fig_canopy.png)
 ![Monthly yield](figures/fig_yield.png)
 
+## New: Phenomobile Lite, a solar farm rover
+
+A four-wheel, self-driving "tractor lite" built from fat-bike wheels, forks, aluminium tube and two solar panels. It drills and images soil, plants and waters, scans crops at night, and lays drip line.
+
+![Phenomobile Lite](figures/fig_phenomobile_lite.png)
+
+**[Open the interactive 3D model](https://jborevitz.github.io/solarbike/phenomobile/)** | [design note](docs/phenomobile_lite_design_note.md) | [parts and prices](data/phenomobile_parts.csv) | [calculated budget](data/phenomobile_budget.csv)
+
+| | Lite | Full |
+|---|---|---|
+| Parts plus 10% spare | A$10,949 (about US$7,300) | A$74,965 (about US$49,700) |
+| Weight | 172 kg | 375 kg |
+| Solar | 2 x 250 W | 2 x 500 W |
+
+*Concept only: nothing has been built or tested, and most prices are estimates.*
+
+| Drilling and imaging the hole | Night fluorescence scan |
+|---|---|
+| ![Drill and image](figures/fig_phenomobile_drill.png) | ![Night scan](figures/fig_phenomobile_night.png) |
+
 ## Market size
 
 | Segment | Size | Source |
@@ -102,6 +122,8 @@ Design notes: [design note](docs/solar_bike_camp_design_note.md), [four-panel co
 | [demo_small_tow_vehicles.csv](data/demo_small_tow_vehicles.csv) | tow bikes compared, charger vs inverter check, sources |
 | [demo_small_variant_spec.csv](data/demo_small_variant_spec.csv) | Australian demo Small: parts, quantities and masses for 4 x glass and 6 x frameless variants |
 | [market_sources.csv](data/market_sources.csv) | every market figure used, with value, unit, year and URL |
+| [phenomobile_budget.csv](data/phenomobile_budget.csv) | rover mass, pull, dig depth, energy and cost, Lite vs Full |
+| [phenomobile_parts.csv](data/phenomobile_parts.csv) | rover parts groups with prices (A$) and price basis |
 | [site_ghi_climatology.csv](data/site_ghi_climatology.csv) | monthly irradiance by site |
 | [bikecamp_bike_pull_limits.csv](data/bikecamp_bike_pull_limits.csv) |  |
 | [bikecamp_large_power_system.csv](data/bikecamp_large_power_system.csv) |  |

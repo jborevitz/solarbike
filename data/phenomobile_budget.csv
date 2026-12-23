@@ -1,0 +1,3 @@
+version,mass_kg,net_pull_N,skid_steer_torque_per_wheel_Nm,rip_depth_sand_mm,rip_depth_loam_mm,rip_depth_clay_mm,auger_75mm_loam_depth_mm,solar_kWh_per_day_at_5_sun_hours,sites_per_day,static_tip_deg,frame_tube_m,parts_aud,parts_aud_plus_10pct
+lite,172.14,491.13,124.29,74.22,56.76,48.24,339.53,1.69,94.51,42.39,17.69,9954,10949.4
+full,375.26,1044.91,270.94,157.91,120.76,102.64,848.83,3.38,108,41.97,20.13,68150,74965
