@@ -149,3 +149,7 @@ Design notes: [design note](docs/solar_bike_camp_design_note.md), [four-panel co
 - Prices were read from web-search extracts, not live supplier pages. Some are old, GST status is mostly unconfirmed, and freight is not included.
 - Market figures were read from search extracts of each source; a few came through secondary summaries (flagged in `market_sources.csv`).
 - No users have been interviewed. Road-use law and electrical wiring codes have been excluded so far.
+
+## Licence
+
+[MIT](LICENSE). Supplier listings, prices and market figures come from the sources cited beside them.
