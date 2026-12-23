@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Phenomobile Lite</title>
+<meta name="claude:search" content="Interactive 3D concept design for a solar four-wheel farm rover, a small phenomobile built from mountain bike wheels, forks and aluminium tube. Turn the model, resize it, and play its jobs: drive, drill and plant, night crop scan, rip a drip line, charge. Includes a low-cost and a full version, engineering budgets, parts costs and build order. Red-earth paddock look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1b100b);--ink:light-dark(#25130b,#f6ebe4);--soft:light-dark(#6b5145,#c9b1a4);--earth:#8a3216;--earth2:#6d2510;--sky:light-dark(#d6ebf3,#1d3a46);--leaf:light-dark(#2f7a2c,#8fd06a);--fl:light-dark(#d4123f,#ff5a7b);--line:light-dark(#e3d5cc,#47301f);--panel:light-dark(#f7efe9,#2a1a12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0;font-weight:700}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(30px,4vw,42px);max-width:24ch;text-wrap:balance}h3{font-size:23px;font-weight:600}
+p{margin:.6em 0;max-width:68ch}a{color:inherit;text-underline-offset:3px}
+.w{max-width:1240px;margin:auto;padding:0 20px}section{padding:64px 0}
+button,select{font:600 16px Barlow,sans-serif;color:inherit;cursor:pointer;min-height:44px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);padding:8px 14px}
+button[aria-pressed=true]{background:var(--earth);border-color:var(--earth);color:#fff}
+:focus-visible{outline:3px solid var(--fl);outline-offset:2px}
+.small{font-size:14.5px;color:var(--soft)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#top{padding:22px 0 0;background:var(--sky)}
+.head{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:end;justify-content:space-between;padding-bottom:16px}
+.head p{margin:6px 0 0}
+.seg{display:flex;gap:6px}
+.rig{display:grid;grid-template-columns:minmax(0,1fr) 330px;background:var(--panel)}
+#stage{position:relative;height:min(74vh,680px);min-height:420px;background:#bfdfea;overflow:hidden;touch-action:pan-y}
+#stage canvas{display:block;width:100%;height:100%;cursor:grab}
+#labels span{position:absolute;left:0;top:0;font:600 14px Barlow,sans-serif;color:#25130b;background:rgba(255,255,255,.9);padding:2px 8px;border-radius:5px;pointer-events:none;white-space:nowrap}
+#cap{position:absolute;left:14px;right:14px;bottom:12px;color:#fff;background:rgba(48,18,8,.86);border-radius:8px;padding:9px 14px;font-weight:500;max-width:640px;min-height:44px}
+#tools{position:absolute;right:12px;top:12px;display:flex;gap:6px}
+#tools button{background:rgba(255,255,255,.92);color:#25130b;border-color:transparent}
+#tools button[aria-pressed=true]{background:var(--earth);color:#fff}
+.side{padding:18px 20px;display:flex;flex-direction:column;gap:9px}
+.side label{display:grid;grid-template-columns:1fr auto;font-weight:500;font-size:15.5px}
+.side input,.side select{grid-column:1/-1;width:100%;accent-color:var(--earth)}.side input{height:28px;margin:0}
+.side output{font-weight:600}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;border-top:1.5px solid var(--line);padding-top:10px}
+.res b{display:block;font:700 25px/1.1 "Barlow Condensed",sans-serif}.res span{font-size:14px;color:var(--soft)}
+#modes{display:flex;flex-wrap:wrap;gap:8px;padding:14px 20px;max-width:1240px;margin:auto}
+#modebar{background:var(--panel);border-top:1.5px solid var(--line)}
+@media(max-width:900px){.rig{grid-template-columns:minmax(0,1fr)}#stage{height:62vh}}
+</style>
+<div id="top"><div class="w head"><div><h1>Phenomobile Lite</h1><p>A solar farm rover you bolt together from bicycle parts: it drives itself to a point, drills, looks down the hole, plants, waters and scans the crop.</p></div>
+<div class="seg" role="group" aria-label="Version"><button id="vlite" aria-pressed="true">Lite, under US$10k</button><button id="vfull" aria-pressed="false">Full, about US$50k</button></div></div>
+<div class="rig"><div id="stage"><div id="labels" aria-hidden="true"></div><div id="tools"><button id="blab" aria-pressed="true">Labels</button><button id="bexp" aria-pressed="false">Explode</button><button id="bcor" aria-pressed="false">Wheel close-up</button></div><div id="cap" role="status">Loading the 3D model. Drag to turn, scroll or pinch to zoom.</div></div>
+<div class="side"><h3>Build it to your rows</h3>
+<label for="L">Wheelbase <output id="oL"></output><input id="L" type="range" min="1.2" max="2.8" step="0.1"></label>
+<label for="B">Track width <output id="oB"></output><input id="B" type="range" min="0.9" max="2.2" step="0.1"></label>
+<label for="P">Solar tent<span></span><select id="P"></select></label>
+<label for="H">Sun hours a day <output id="oH"></output><input id="H" type="range" min="2" max="8" step="0.1"></label>
+<div class="res" id="res"></div><p class="small" id="warn" style="margin:0"></p></div></div>
+<div id="modebar"><div id="modes" role="group" aria-label="Jobs"></div></div></div>
+
+<style>
+#keys{background:var(--earth);color:#fff;padding:44px 0}
+#keys .g{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 34px}
+#keys b{display:block;font:700 clamp(34px,4.4vw,54px)/1 "Barlow Condensed",sans-serif}
+#keys span{display:block;margin-top:6px;max-width:28ch}
+@media(max-width:800px){#keys .g{grid-template-columns:1fr 1fr}}
+</style>
+<div id="keys"><div class="w g">
+<div><b id="k1"></b><span id="k1t"></span></div><div><b id="k2"></b><span id="k2t"></span></div><div><b id="k3"></b><span id="k3t"></span></div><div><b id="k4"></b><span id="k4t"></span></div></div></div>
+
+<style>
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px 56px;margin-top:26px}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+.bars{display:grid;gap:12px;margin-top:12px}.bar{display:grid;gap:3px}.bar div{height:22px;display:flex;background:var(--panel);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%}.bar span{font-size:15px}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14.5px}.key i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+</style>
+<section><div class="w"><h2>Each corner is the front end of a fat bike</h2>
+<div class="two"><div><p>A 26 × 4 inch wheel sits in a rigid fork, and the fork turns in an ordinary bicycle headset. Four of those, bolted to an aluminium ladder frame, are the whole running gear. Any bike shop can fix it.</p>
+<p>All four wheels steer. A rover this shape that turned by skidding would need about <strong>124 Nm</strong> at every wheel; the gearmotor gives <strong>61 Nm</strong>. Steering also saves the crop rows from being scrubbed.</p>
+<p>Drive comes from a common 350 W scooter gearmotor on the fork leg, chained 6:1 to a sprocket on the wheel's six-bolt disc-brake mount. That mount drives both ways, so the rover can reverse and brake through the motor. Add a parking brake for slopes.</p></div>
+<div><h3>Why not a motor and battery in each wheel?</h3><p>Stock e-bike hub motors are wound for 25 km/h, not 2 km/h. Pulling hard at a crawl, most of the power turns to heat, and the usual geared hub freewheels, so it can neither reverse nor brake.</p>
+<div class="key"><span><i style="background:var(--leaf)"></i>pushes the rover</span><span><i style="background:var(--fl)"></i>heats the motor</span></div>
+<div class="bars" id="hub"></div><p class="small">One 48 V, 500 W geared hub at 2 km/h, copper loss only, assuming 320 rpm unloaded and 0.2 Ω winding. The Full version keeps drives in the wheels by using slow planetary servo hubs. Batteries stay central, in one box that one solar controller can charge.</p></div></div></div></section>
+
+<style>
+#line{background:var(--sky)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:26px;counter-reset:s}
+.steps>div{border-top:4px solid var(--earth);padding-top:12px}.steps p{margin:.4em 0 0}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;padding-right:0;padding-left:12px}
+</style>
+<section id="line"><div class="w"><h2>No robot arm: the tools stand in line and the rover rolls</h2><p>Tools sit 40 cm apart on the centreline, under the tent. After drilling, the rover rolls forward one tool spacing and the next tool is over the hole. The downward camera corrects the last centimetre.</p>
+<div class="steps"><div><h3>Drill</h3><p>A 50 to 150 mm auger on a sliding mast. A load cell under the motor stops it before it lifts the rover or stalls on rock. Motor current doubles as a rough soil-strength log.</p></div>
+<div><h3>Look</h3><p>A dark hood drops over the hole with an endoscope camera. LEDs flash one colour at a time, giving a depth-resolved image stack of colour, moisture and roots.</p></div>
+<div><h3>Plant</h3><p>A seed wheel or a drop tube for plugs up to about 40 mm, then 100 to 200 mL of water from the 10 L tank.</p></div>
+<div><h3>Rip</h3><p>A thin tine at the rear opens a slot and a reel lays drip line in it. It lifts clear for driving.</p></div></div></div></section>
+
+<section><div class="w"><h2>What it can dig and pull</h2>
+<div class="two"><div><h3>Rip depth before the wheels or motors give out</h3><div class="key"><span><i style="background:var(--earth)"></i>Lite</span><span><i style="background:var(--leaf)"></i>Full</span></div><div class="bars" id="rip"></div>
+<p class="small">Standard tillage draft equation (ASABE D497, 5 cm chisel point at 2 km/h, tabled range ±50%). A 20 mm drip opener should pull more easily, so treat these as cautious. Enough for a shallow drip slot, not for breaking a hardpan.</p></div>
+<div><h3>Auger depth by hole size</h3><div class="scroll"><table><thead><tr><th>Hole, depths in mm</th><th class="n">Sandy</th><th class="n">Moist loam</th><th class="n">Firm clay</th></tr></thead><tbody id="aug"></tbody></table></div>
+<p class="small">Depth where shear on the auger wall uses all the motor torque, or the mast runs out. Lite 60 Nm and 500 mm travel; Full 150 Nm and 900 mm. Soil shear assumed 12, 20 and 40 kPa. Lifting out every 100 mm to clear spoil goes deeper. Dry clay and stones will stop either one.</p></div></div></div></section>
+
+<style>#night{background:#14090d;color:#ffeaf0}#night .small{color:#d8b3bf}#night th,#night td{border-color:#4a2431}.sw{display:inline-block;width:16px;height:16px;border-radius:50%;margin-right:9px;vertical-align:-2px}</style>
+<section id="night"><div class="w"><h2>The night shift is the best scientist</h2>
+<div class="two"><div><p>Leaves must sit in the dark for about 20 to 30 minutes before Fv/Fm, the standard photosynthesis health score, means anything. At night the whole paddock is already dark-adapted, so the rover drives its rows after dusk on daytime charge.</p>
+<p>A true Fv/Fm needs a saturating flash. For a 30 × 30 cm patch at about 4,000 µmol m⁻² s⁻¹, that is roughly <strong>260 W</strong> of blue LED for one second, which the 48 V battery supplies easily.</p>
+<p>By day the hood and the tent give shade for reflectance and steady fluorescence, which show stress patterns but are not Fv/Fm. Check the first season against a handheld PAM fluorometer.</p></div>
+<div class="scroll"><table><thead><tr><th>LED band</th><th>Crop</th><th>Soil hole</th></tr></thead><tbody id="leds"></tbody></table><p class="small">A silicon camera stops near 1,000 nm. Clay, carbon and nitrogen features lie beyond that, so only the Full version, with a near-infrared probe, reaches for them, and it needs local lab calibration.</p></div></div></div></section>
+
+<style>.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 36px;margin-top:26px}.cases p{margin:.35em 0}.cases button{margin-top:4px}@media(max-width:900px){.cases{grid-template-columns:1fr 1fr}}@media(max-width:560px){.cases{grid-template-columns:minmax(0,1fr)}}</style>
+<section><div class="w"><h2>Six jobs for a week on the farm</h2><div class="cases" id="cases"></div></div></section>
+
+<style>#cost{background:var(--panel)}.sum td{font-weight:600;border-bottom:0;border-top:2px solid var(--ink)}.tag{font-size:14px;color:var(--soft)}</style>
+<section id="cost"><div class="w"><h2>What it costs in parts</h2><p id="costline"></p>
+<div class="two"><div><h3>Lite</h3><table><thead><tr><th>Group</th><th class="n">A$</th></tr></thead><tbody id="bl"></tbody></table></div><div><h3>Full</h3><table><thead><tr><th>Group</th><th class="n">A$</th></tr></thead><tbody id="bf"></tbody></table></div></div>
+<p class="small">Prices marked “project” come from the solar bike camp price file, “listing” from web listings read in December 2026, and the rest are estimates to replace with quotes. A$1 = US$0.663, the rate used in the earlier trailer costing. Labour, freight and duty are left out. The Full column is almost all estimates.</p></div></section>
+
+<section><div class="w"><h2>Cut list for the size you set</h2><div class="two"><div><div class="scroll"><table><thead><tr><th>Part, 50 × 50 × 3 mm tube</th><th class="n">Qty</th><th class="n">Length, mm</th></tr></thead><tbody id="cut"></tbody></table></div><p id="stock"></p></div>
+<div><h3>Build order</h3><ol style="padding-left:1.2em;margin:.6em 0"><li><strong>One corner on a bench.</strong> Fork, wheel, gearmotor, steering. Measure push and heat at 2 km/h before buying three more.</li><li><strong>Frame and four corners.</strong> Drive it by radio with sandbags in place of tools. Fit the emergency stop first.</li><li><strong>Solar tent and battery.</strong> Log a week of sun and driving.</li><li><strong>Satellite guidance.</strong> Follow a line, stop on a point, return home. Open autopilot software already drives four-wheel-steer rovers.</li><li><strong>Auger, then camera hood, then seed and water.</strong> One tool at a time, each on the same four bolts.</li><li><strong>Tine and drip reel last.</strong> It loads everything else hardest.</li></ol></div></div></div></section>
+
+<style>#risk{background:var(--earth2);color:#fff}#risk .small{color:#f0cfc2}</style>
+<section id="risk"><div class="w"><h2>Test these before trusting the design</h2><div class="two"><div><p><strong>Tyres and forks.</strong> The Lite weighs about 172 kg, roughly 43 kg a wheel standing still. Bikes carry that, but not with steady side load in ruts. Check the fork and headset on the bench corner.</p><p><strong>Wind.</strong> The tent is a sail. Until uplift is worked out, park nose to the wind and leave the auger in the ground as an anchor.</p><p><strong>Peak power.</strong> Four drives flat out plus the auger would pass 2 kW, so the controller must never run both.</p></div>
+<div><p><strong>People and animals.</strong> Walking pace, bump bars, a radio stop and a flashing light are the minimum. The Lite can't reliably see a child lying in a crop. Fence it off or watch it.</p><p><strong>Buried services.</strong> Load pipes and cables into the map as no-dig zones.</p><p><strong>Mission numbers are flat-ground estimates</strong> with soft-soil rolling drag of 10% of weight. Slopes and mud cut them quickly.</p></div></div>
+<p class="small" style="margin-top:28px;max-width:none">Prior art worth building on: <a href="https://hackaday.com/2021/03/05/a-new-open-source-farming-robot-takes-shape">Acorn, an open-source solar rover with bike-fork wheels</a>; <a href="https://arxiv.org/abs/2509.25056v2">AgriCruiser, an open over-the-row robot</a>; <a href="https://robotshop.com/products/farm-ng-farm-ng-amiga-research-toolkit">farm-ng Amiga research kit, US$23,278</a>. Methods and parts: <a href="https://ag.arizona.edu/crop/equipment/agmgttable1.pdf">tillage draft table</a>; <a href="https://stgaws.robu.in/?p=6628">gearmotor torque</a>; <a href="https://www.ardusimple.com/store/">RTK kit prices</a>; <a href="https://mdpi.com/1424-8220/24/17/5515">US$500 fluorescence and multispectral imager</a>; <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7999708/">low-cost fluorescence stress imaging</a>.</p></div></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>{
+const $=i=>document.getElementById(i),G=9.81,R=.368,FX=2684/4047;
+const PAN={p200:{n:'2 × 200 W, 1.48 × 0.67 m',l:1.48,w:.67,kg:20.6,W:400,c:400},p250:{n:'2 × 250 W, 1.64 × 0.77 m',l:1.64,w:.77,kg:26,W:500,c:440},p440:{n:'2 × 440 W, 1.76 × 1.13 m',l:1.76,w:1.13,kg:43,W:880,c:460},p500:{n:'2 × 500 W, 2.28 × 1.13 m',l:2.28,w:1.13,kg:57,W:1000,c:730}};
+const VER={lite:{rail:1.523,corner:13.3,fixed:66,T:11*6*.92,eta:.55,augT:60,travel:.5,base:25,b0:3,bar:138,L:2,B:1.5,P:'p250'},full:{rail:2,corner:26,fixed:174,T:130,eta:.7,augT:150,travel:.9,base:70,b0:4,bar:180,L:2,B:1.5,P:'p500'}};
+const BOM={lite:[['Solar panels, 2',440,'project range'],['Solar charge controller, 150 V 35 A',290,'project'],['Battery, 48 V 30 Ah lithium iron phosphate',560,'project'],['Fuses, contactor, converters',300],['Aluminium tube, plates, bolts',784,'tube from project'],['Four fat-bike wheels, tyres, tubes',1000],['Four rigid forks and headsets',580],['Four 350 W gearmotors, chains, sprockets',700,'motor from listing'],['Motor drivers',520],['Four steering gearmotors and encoders',520],['Computer and autopilot',500],['Satellite guidance, rover plus base radio kit',880,'listing'],['Emergency stop, bump bars, beacon',400],['Radio control and 4G link',240],['Auger, mast, three bits, load cell',690],['Two cameras, LEDs, hood, endoscope',650],['Seeder, water tank, pump',300],['Tine and drip reel',250],['Boxes, wiring, connectors',350]],
+full:[['Solar panels, 2',730,'project'],['Solar charge controller',370,'project'],['Battery, 48 V 100 Ah',1850,'project'],['Power electronics and safety controller',2200],['Welded, anodised frame',4500],['Four sprung corners with planetary servo hubs',11600],['Four servo steering units',4400],['Industrial GPU computer',3500],['Dual-antenna satellite guidance and inertial unit',4500],['3D lidar and stereo cameras',6500],['Safety lidar and bumpers',3500],['Coring rig with sample carousel',5500],['Multispectral and pulsed fluorescence imagers',8000],['Near-infrared soil probe',4500],['Seeder and seedling planter',2500],['Powered tine, reel and winch',2200],['Wiring and enclosures',1800]]};
+let ver='lite',cfg={L:2,B:1.5,P:'p250',H:5};
+const hot=window.claude&&window.claude.hot;if(hot&&hot.data&&hot.data.cfg&&PAN[hot.data.cfg.P]){cfg=hot.data.cfg;ver=hot.data.ver==='full'?'full':'lite'}
+if(hot&&hot.snapshot)hot.snapshot(()=>({cfg,ver}));
+function cuts(c){const p=PAN[c.P],h=p.w/2;return[['Side rail',2,c.L+.1],['Cross-beam',4,c.B],['Ridge beam',1,p.l],['Ridge post',2,h],['Rafter',4,p.w],['Tool mast',2,1]]}
+function calc(v,c){const q=VER[v],p=PAN[c.P],ct=cuts(c),len=ct.reduce((a,x)=>a+x[1]*x[2],0),m=p.kg+len*q.rail+4*q.corner+q.fixed,W=m*G,gross=4*q.T/R,rr=.1*W,net=Math.min(gross-rr,.4*W);
+ const e=rr*100/q.eta/3600+6*Math.sqrt(q.augT/60)+1.5+q.base*265/3600,pv=p.W/1000*c.H*Math.cos(Math.PI/6)*.78,hc=(p.kg*1.25+len*q.rail*.95+4*q.corner*.45+q.fixed*.9)/m;
+ const pcs=ct.flatMap(x=>Array(x[1]).fill(x[2])).sort((a,b)=>b-a),bars=[];for(const x of pcs){const b=bars.findIndex(r=>r>=x+.004);b<0?bars.push(6.5-x-.004):bars[b]-=x+.004}
+ let cost=BOM[v].reduce((a,x)=>a+x[1],0)-BOM[v][0][1]+p.c+(bars.length-q.b0)*q.bar;
+ return{len,m,net,rr,skid:.6*W*c.L/(2*c.B)/2*R,rip:f=>net/(f*(91+10.8)),aug:(t,d)=>Math.min(q.travel,q.augT/(Math.PI*d*d*t/2)),pv,sites:pv*1000/e,tip:Math.atan(c.B/2/hc)*180/Math.PI,bars:bars.length,cost,ct}}
+window.calcRover=calc;
+const n0=x=>Math.round(x).toLocaleString('en-AU'),usd=x=>'US$'+n0(x*FX/100)*1+'00';
+const us=x=>'US$'+(Math.round(x*FX/100)*100).toLocaleString('en-AU');
+function ui(){const r=calc(ver,cfg),q=VER[ver],p=PAN[cfg.P];
+ for(const k of['L','B','H'])$(k).value=cfg[k];$('P').value=cfg.P;$('oL').textContent=cfg.L.toFixed(1)+' m';$('oB').textContent=cfg.B.toFixed(1)+' m';$('oH').textContent=cfg.H.toFixed(1);
+ $('vlite').setAttribute('aria-pressed',ver=='lite');$('vfull').setAttribute('aria-pressed',ver=='full');
+ $('res').innerHTML=[[n0(r.m)+' kg','weight'],[us(r.cost*1.1),'parts + 10%'],[r.pv.toFixed(1)+' kWh','solar a day'],[n0(Math.min(r.sites,108)),'sites a day'],[n0(r.net)+' N','pull left for tools'],[n0(r.tip)+'°','static tip angle']].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+ const over=2*p.w*Math.cos(Math.PI/6)-cfg.B-.15;
+ $('warn').textContent=r.tip<33?'Narrow and top-heavy: keep off side slopes, or widen the track.':over>.02?`The tent overhangs the wheels by ${n0(over*500)} mm each side. Fine in short crops, awkward in tall ones.`:r.sites>108?'Sun is not the limit here. An 8-hour day fits about 108 sites.':'The tent fits inside the wheels.';
+ const K=[[us(r.cost*1.1),`in parts with 10% spare, or A$${n0(r.cost*1.1)}`],['~2 kW','peak draw, with drive and drill interlocked'],[n0(Math.min(r.sites,108)),`sample sites a day, 100 m apart, on ${cfg.H.toFixed(1)} sun hours`],[n0(r.aug(20e3,.075)*1000)+' mm','deep with a 75 mm auger in moist loam']];K.forEach((k,i)=>{$('k'+(i+1)).textContent=k[0];$('k'+(i+1)+'t').textContent=k[1]});
+ $('cut').innerHTML=r.ct.map(x=>`<tr><td>${x[0]}</td><td class="n">${x[1]}</td><td class="n">${n0(x[2]*1000)}</td></tr>`).join('');
+ $('stock').textContent=`${r.len.toFixed(1)} m in total, cut from ${r.bars} stock lengths of 6.5 m. Frame corners use bolted plates, so nothing needs welding.`}
+$('P').innerHTML=Object.entries(PAN).map(([k,p])=>`<option value="${k}">${p.n}</option>`).join('');
+$('hub').innerHTML=[[10,15,10],[25,38,61],[50,75,244]].map(([T,a,b])=>`<div class="bar"><span>${T} Nm at the wheel: ${a} W useful, ${b} W heat</span><div><i style="width:${a/3.3}%;background:var(--leaf)"></i><i style="width:${b/3.3}%;background:var(--fl)"></i></div></div>`).join('');
+const cl=calc('lite',{L:2,B:1.5,P:'p250',H:5}),cf=calc('full',{L:2,B:1.5,P:'p500',H:5});
+$('rip').innerHTML=[['Sandy',.65],['Loam',.85],['Clay',1]].map(([n,f])=>`<div class="bar"><span>${n}: Lite ${cl.rip(f).toFixed(1)} cm, Full ${cf.rip(f).toFixed(1)} cm</span><div style="height:13px"><i style="width:${cl.rip(f)*5.5}%;background:var(--earth)"></i></div><div style="height:13px"><i style="width:${cf.rip(f)*5.5}%;background:var(--leaf)"></i></div></div>`).join('');
+$('aug').innerHTML=[.05,.075,.1,.15].flatMap(d=>[['Lite',cl],['Full',cf]].map(([n,c])=>`<tr><td>${d*1000} mm, ${n}</td>${[12e3,20e3,40e3].map(t=>`<td class="n">${n0(c.aug(t,d)*100)*10}</td>`).join('')}</tr>`)).join('');
+$('leds').innerHTML=[['#4a6bff','450 nm blue','Excites chlorophyll; read red glow past 665 nm','Iron and colour'],['#46d36b','530 nm green','Greenness','Colour'],['#ff3b30','660 nm red','Chlorophyll absorption, NDVI','Organic darkening'],['#c2183f','730 nm far red','Red edge, nitrogen status','Roots against soil'],['#8c5a6b','850 nm','Leaf structure, NDVI','Texture, brightness'],['#6b5560','940 nm','Leaf water, weakly','Moisture, relative']].map(l=>`<tr><td><i class="sw" style="background:${l[0]}"></i>${l[1]}</td><td>${l[2]}</td><td>${l[3]}</td></tr>`).join('');
+$('cases').innerHTML=[['Soil map before sowing','drill','Drill 40 to 90 points overnight or by day. Get a map of moisture, colour and strength, and bag cores only where the pattern changes.'],['Revegetation and tube stock','drill','Drill, check moisture, drop a plug, water it. Photograph every plant at its coordinate and come back to score survival.'],['Drip line for a market garden','rip','Open a shallow slot and lay line down each bed in one pass, then follow with seed on the same track.'],['Night stress survey','scan','Fluorescence flags drought, frost or herbicide injury before leaves look sick. Ideal for variety trials and on-farm plots.'],['Weekly crop check','drive','Same rows, same height, same light, every week. Canopy cover, height and emergence counts, sent home over 4G or LoRa.'],['Shade, power and data post','charge','Parked at the paddock edge it charges itself, logs weather and runs a small pump or tool batteries.']].map(c=>`<div><h3>${c[0]}</h3><p>${c[2]}</p><button data-go="${c[1]}">Watch it</button></div>`).join('');
+for(const[v,t]of[['lite','bl'],['full','bf']]){const s=BOM[v].reduce((a,x)=>a+x[1],0);$(t).innerHTML=BOM[v].map(x=>`<tr><td>${x[0]} <span class="tag">${x[2]||''}</span></td><td class="n">${n0(x[1])}</td></tr>`).join('')+`<tr class="sum"><td>Total with 10% spare</td><td class="n">${n0(s*1.1)}</td></tr>`}
+$('costline').textContent=`The Lite lands at A$${n0(9954*1.1)}, or ${us(9954*1.1)}: inside a US$10,000 target, but about A$950 over if you meant Australian dollars. Using a free or shared correction network instead of your own base station, or leaving off the tine and reel, closes most of that gap. The Full comes to A$${n0(68150*1.1)}, or ${us(68150*1.1)}.`;
+const MODES=[['drive','Drive the rows'],['turn','Turn on the spot'],['drill','Drill, look, plant'],['scan','Scan at night'],['rip','Rip and lay drip'],['charge','Park and charge']];
+$('modes').innerHTML=MODES.map(m=>`<button data-m="${m[0]}" aria-pressed="false">${m[1]}</button>`).join('');
+ui();
+
+/* ---------- 3D ---------- */
+if(!window.THREE){$('cap').textContent='The 3D library did not load. Everything below still works.'}else{
+const T=THREE,stage=$('stage'),ren=new T.WebGLRenderer({antialias:true});ren.setPixelRatio(Math.min(devicePixelRatio,2));ren.shadowMap.enabled=true;ren.shadowMap.type=T.PCFSoftShadowMap;stage.prepend(ren.domElement);
+const sc=new T.Scene(),cam=new T.PerspectiveCamera(36,1,.05,80);sc.fog=new T.Fog(0xbfdfea,9,26);
+const hemi=new T.HemisphereLight(0xeaf6ff,0x9a5a3a,.75),sun=new T.DirectionalLight(0xfff1d8,1.05);sun.position.set(3.5,6,4);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-3.5,right:3.5,top:3.5,bottom:-3.5,far:16});sun.shadow.bias=-.0006;sc.add(hemi,sun);
+const M=(c,o={})=>new T.MeshStandardMaterial({color:c,roughness:.65,metalness:.1,...o});
+const mat={al:M(0xc9ced2,{metalness:.55,roughness:.4}),dk:M(0x2b2d31),tyre:M(0x1c1c1e,{roughness:.95}),fork:M(0xd9481c,{roughness:.45}),pv:M(0x10294f,{roughness:.25,metalness:.35}),pvf:M(0xdfe4e8,{metalness:.5}),steel:M(0x8c949b,{metalness:.7,roughness:.35}),box:M(0xf1f1ec),blue:M(0x3c8fc4),green:M(0x3f8f3a),yel:M(0xf2b81c),soil:M(0x9c4a24,{roughness:1}),dark:M(0x4b2110,{roughness:1}),mound:M(0x7d3617,{roughness:1}),hole:M(0x1d0a04,{roughness:1}),hose:M(0x161616)};
+const mesh=(g,m,p,x=0,y=0,z=0)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p&&p.add(o);return o};
+const box=(w,h,d,m,p,x,y,z)=>mesh(new T.BoxGeometry(w,h,d),m,p,x,y,z);
+const cyl=(r1,r2,h,m,p,x,y,z,s=20)=>mesh(new T.CylinderGeometry(r1,r2,h,s),m,p,x,y,z);
+const rod=(a,b,r,m,p)=>{const A=new T.Vector3(...a),B=new T.Vector3(...b),o=cyl(r,r,A.distanceTo(B),m,p,0,0,0,10);o.position.copy(A).add(B).multiplyScalar(.5);o.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),B.sub(A).normalize());return o};
+function helix(len,rad,pitch){const n=Math.round(len/pitch*22),v=[],ix=[];for(let i=0;i<=n;i++){const a=i/22*2*Math.PI,y=-len+i/n*len;v.push(.012*Math.cos(a),y,.012*Math.sin(a),rad*Math.cos(a),y,rad*Math.sin(a));if(i<n){const k=2*i;ix.push(k,k+1,k+2,k+1,k+3,k+2)}}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(v,3));g.setIndex(ix);g.computeVertexNormals();return g}
+/* ground and soil */
+const world=new T.Group();sc.add(world);
+const gm=mat.soil.clone();gm.transparent=true;const ground=mesh(new T.PlaneGeometry(60,60),gm,world);ground.rotation.x=-Math.PI/2;ground.castShadow=false;
+const ridges=new T.Group();world.add(ridges);for(let i=0;i<9;i++){const z=-3.2+i*.8,c=box(40,.03,.26,mat.soil,ridges,0,0,z);c.castShadow=false}
+const prof=new T.Group();world.add(prof);[[0x5a2a14,.18],[0x9c4a24,.24],[0xc98a57,.3]].reduce((y,[c,h])=>{const b=box(.95,h,.02,M(c,{roughness:1}),prof,0,-y-h/2,-.2);b.castShadow=false;return y+h},.012);prof.visible=false;
+/* plants */
+const LEN=16,rows=[-2.8,-2,-1.2,-.4,.4,1.2,2,2.8],per=54,N=rows.length*per;
+function plantGeo(){const v=[],nm=[];for(let k=0;k<9;k++){const a=k*2.4,l=.17+.09*((k*7)%5)/5,h=.2+.12*((k*3)%4)/4,c=Math.cos(a),s=Math.sin(a),w=.021,p=[[0,0,0],[c*l*.45,h*.8,s*l*.45],[c*l,h*.86,s*l]];for(const[i,j,wi,wj]of[[0,1,.4,1],[1,2,1,0]]){const A=p[i],B=p[j],q=(P,t)=>[P[0]-s*w*t,P[1],P[2]+c*w*t],a1=q(A,wi),a2=q(A,-wi),b1=q(B,wj),b2=q(B,-wj);v.push(...a1,...a2,...b1,...a2,...b2,...b1);for(let z=0;z<6;z++)nm.push(c*.2,.95,s*.2)}}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(v,3));g.setAttribute('normal',new T.Float32BufferAttribute(nm,3));return g}
+const plants=new T.InstancedMesh(plantGeo(),new T.MeshStandardMaterial({color:0xffffff,side:T.DoubleSide,roughness:.8}),N);plants.castShadow=true;plants.frustumCulled=false;world.add(plants);
+const PD=[...Array(N)].map((_,i)=>{const f=x=>{const s=Math.sin(i*x)*43758.5;return s-Math.floor(s)};return{x:(i%per)*LEN/per+f(12.9)*.06,z:rows[i/per|0]+(f(78.2)-.5)*.05,r:f(37.7)*6.3,s:.8+f(93.9)*.45,g:f(5.3)}});
+const dm=new T.Object3D(),col=new T.Color();let dist=0;
+function setPlants(gl){for(let i=0;i<N;i++){const p=PD[i];let x=((p.x-dist)%LEN+LEN)%LEN-LEN/2;dm.position.set(x,.015,p.z);dm.rotation.y=p.r;dm.scale.setScalar(mode=='drill'&&p.z>.3&&Math.abs(x)<1.7?.0001:p.s);dm.updateMatrix();plants.setMatrixAt(i,dm.matrix);if(gl>0&&Math.abs(Math.abs(p.z)-1.2)<.1&&Math.abs(x)<.42)col.setRGB(5*gl*(.5+p.g*.6),.1,.35*gl);else col.setRGB(.16+.12*p.g,.42+.14*p.g,.1);plants.setColorAt(i,col)}plants.instanceMatrix.needsUpdate=true;plants.instanceColor.needsUpdate=true}
+/* hole and seedling travel with the ground */
+const hole=new T.Group();world.add(hole);const hd=cyl(.055,.055,.62,mat.hole,hole,0,-.3,0),hdTop=cyl(.056,.056,.004,mat.hole,hole,0,.018,0),spoil=mesh(new T.TorusGeometry(.1,.035,8,28),mat.mound,hole,0,.02,0);spoil.rotation.x=Math.PI/2;spoil.scale.z=.8;
+const seed=mesh(plantGeo(),new T.MeshStandardMaterial({color:0x58b83a,side:T.DoubleSide}),hole);seed.scale.setScalar(.6);const plug=cyl(.03,.022,.07,mat.dark,seed,0,-.03,0);plug.scale.setScalar(1.5);
+const wet=new T.Mesh(new T.CircleGeometry(.15,28),new T.MeshStandardMaterial({color:0x3a160a,roughness:.35}));wet.rotation.x=-Math.PI/2;wet.position.y=.02;hole.add(wet);
+const furrow=box(6,.006,.07,mat.dark,world,-4.2,.019,0),drip=box(6,.016,.018,mat.hose,world,-4.2,.024,0);
+/* rover */
+let rv,parts,wheels,anchors;const ex=(g,x,y,z)=>{g.userData.ex=[x,y,z];g.userData.p=g.position.clone();parts.push(g);return g};
+function build(){if(rv){sc.remove(rv);rv.traverse(o=>o.geometry&&o.geometry.dispose())}
+ rv=new T.Group();parts=[];wheels=[];anchors={};sc.add(rv);const{L,B}=cfg,p=PAN[cfg.P],F=ver=='full',fr=F?mat.dk:mat.al,Y=.95,g=n=>{const q=new T.Group();rv.add(q);rv[n]=q;return q};
+ const f=g('frame');for(const s of[1,-1])box(L+.1,.05,.05,fr,f,0,Y,s*(B/2-.12));for(const x of[-L/2+.02,-.62,.62,L/2-.02])box(.05,.05,B-.2,fr,f,x,Y,0);
+ const tent=g('tent'),a=Math.PI/6,ew=p.w*Math.cos(a),eh=p.w*Math.sin(a),E=Y+.1;box(p.l,.045,.045,fr,tent,0,E+eh-.03,0);for(const s of[1,-1]){const pn=new T.Group();pn.position.set(0,E+eh/2,s*ew/2);pn.rotation.x=s*a;tent.add(pn);box(p.l,.035,p.w,mat.pvf,pn);box(p.l-.04,.006,p.w-.04,mat.pv,pn,0,.018,0);const nx=Math.round(p.l/.17),nz=Math.round(p.w/.17);for(let i=1;i<nx;i++)box(.004,.002,p.w-.05,mat.pvf,pn,-p.l/2+i*p.l/nx,.0215,0).castShadow=false;for(let i=1;i<nz;i++)box(p.l-.05,.002,.004,mat.pvf,pn,0,.0215,-p.w/2+i*p.w/nz).castShadow=false}
+ for(const x of[-.62,.62]){box(.04,eh+.08,.04,fr,tent,x,Y+eh/2+.04,0);for(const s of[1,-1])rod([x,Y,s*Math.min(ew,B/2-.12)],[x,E+.0,s*Math.min(ew,B/2-.12)],.018,fr,tent)}
+ for(const x of F?[-.75,.75]:[.7]){cyl(.012,.012,.16,mat.steel,tent,x,E+eh+.06,0);cyl(.06,.07,.035,mat.box,tent,x,E+eh+.15,0)}anchors['Satellite antenna']=[tent,F?.75:.7,E+eh+.17,0];anchors['Solar tent']=[tent,-p.l*.3,E+eh*.5,ew*.55];ex(tent,0,.75,0);
+ rv.ant=[F?.75:.7,E+eh+.16,0];
+ for(const sx of[1,-1])for(const sz of[1,-1]){const c=new T.Group();c.position.set(sx*L/2,0,sz*B/2);rv.add(c);rod([0,Y+.06,0],[0,Y-.12,0],.032,fr,c);box(.09,.12,.16,fr,c,0,Y-.02,-sz*.08);const st=new T.Group();c.add(st);cyl(.045,.045,.09,mat.dk,c,0,Y+.12,0);
+  rod([0,Y,0],[0,.5,0],F?.026:.019,mat.steel,st);box(.06,.05,.24,mat.fork,st,0,.49,0);for(const s of[1,-1])rod([0,.49,s*.1],[0,R,s*.1],F?.026:.019,mat.fork,st),rod([0,.49,s*.1],[0,R-.03,s*.1],.016,mat.fork,st);
+  const w=new T.Group();w.position.y=R;st.add(w);mesh(new T.TorusGeometry(R-.052,.05,14,48),mat.tyre,w);const kn=new T.InstancedMesh(new T.BoxGeometry(.02,.012,.085),mat.tyre,36);for(let i=0;i<36;i++){const q=i/36*2*Math.PI;dm.position.set(Math.cos(q)*(R-.004),Math.sin(q)*(R-.004),0);dm.rotation.set(0,0,q+Math.PI/2);dm.scale.setScalar(1);dm.updateMatrix();kn.setMatrixAt(i,dm.matrix)}dm.rotation.set(0,0,0);w.add(kn);const rim=cyl(R-.09,R-.09,.07,mat.steel,w,0,0,0,40);rim.geometry.dispose();rim.geometry=new T.CylinderGeometry(R-.092,R-.092,.07,40,1,true);rim.material=mat.steel.clone();rim.material.side=T.DoubleSide;rim.rotation.x=Math.PI/2;
+  for(let i=0;i<18;i++){const q=i/18*2*Math.PI,s=i%2?1:-1;rod([Math.cos(q+.35*s)*.04,Math.sin(q+.35*s)*.04,s*.035],[Math.cos(q)*(R-.092),Math.sin(q)*(R-.092),0],.0022,mat.steel,w).castShadow=false}
+  const hb=cyl(F?.1:.03,F?.1:.03,F?.12:.13,F?mat.dk:mat.steel,w);hb.rotation.x=Math.PI/2;
+  if(!F){const sp=cyl(.105,.105,.006,mat.steel,w,0,0,-sz*.07,36);sp.rotation.x=Math.PI/2;const mz=-sz*.155,mo=cyl(.05,.05,.12,mat.dk,st,.0,.62,mz);mo.rotation.x=Math.PI/2;box(.09,.09,.05,mat.steel,st,0,.62,-sz*.12);const s2=cyl(.022,.022,.012,mat.steel,st,0,.62,-sz*.075);s2.rotation.x=Math.PI/2;for(const s of[1,-1])rod([s*.02,.62,-sz*.075],[s*.1,R+.02,-sz*.075],.005,mat.dk,st)}else{for(const s of[1,-1]){const sp=cyl(.036,.036,.16,mat.yel,st,0,.7,s*.055)}}
+  wheels.push({st,w,x:sx*L/2,z:sz*B/2});if(sx>0&&sz>0)anchors[F?'Servo hub corner, sprung':'Bike fork corner, chain drive']=[c,.05,.6,.12];ex(c,sx*.55,0,sz*.45)}
+ const el=g('elec');box(.34,.16,.32,mat.box,el,-.6,Y+.105,.33);box(.34,.16,.3,mat.yel,el,-.6,Y+.105,-.32);anchors['Battery and computer']=[el,-.6,Y+.2,.3];ex(el,-.7,.35,0);
+ const wa=g('water');const tk=cyl(.12,.12,.36,mat.blue,wa,0,Y+.15,-.3);tk.rotation.z=Math.PI/2;const hp=cyl(.13,.04,.2,mat.green,wa,-.4,Y+.12,.08,4);rod([-.4,Y+.03,.04],[-.4,.24,0],.022,mat.green,wa);rod([-.12,Y+.1,-.25],[-.44,.2,-.03],.008,mat.blue,wa);anchors['Seed and water']=[wa,-.4,.45,0];ex(wa,0,-.02,1.1);
+ const ma=g('mast');for(const s of[1,-1])box(.03,1.0,.03,fr,ma,.52,.78,s*.09);box(.05,.04,.24,fr,ma,.52,.3,0);box(.05,.04,.24,fr,ma,.52,1.26,0);ex(ma,.25,0,1.2);
+ const al=F?.8:.6,car=new T.Group();ma.add(car);car.position.y=.14+al;rv.car=car;rv.carY=car.position.y;box(.1,.09,.2,mat.steel,car,.47,.05,0);cyl(.055,.055,.17,mat.dk,car,.4,.12,0);const au=new T.Group();au.position.set(.4,0,0);car.add(au);rv.auger=au;cyl(.012,.012,al,mat.steel,au,0,-al/2,0);const hx=mesh(helix(al-.06,.05,.075),new T.MeshStandardMaterial({color:0xb9c0c6,metalness:.6,roughness:.35,side:T.DoubleSide}),au,0,-.03,0);cyl(.03,.002,.05,mat.steel,au,0,-al,0);anchors['Auger on mast']=[car,.4,-.25,0];
+ if(F)for(let i=0;i<10;i++){const q=i/10*2*Math.PI;cyl(.018,.018,.16,mat.box,ma,.8+Math.cos(q)*.11,Y+.12,Math.sin(q)*.11)}
+ const ho=g('hood');const hc=new T.Group();ho.add(hc);rv.hoodc=hc;hc.position.y=.3;const hs=cyl(.09,.14,.18,mat.dk,hc,0,.09,0,28);cyl(.035,.035,.1,mat.box,hc,0,.23,0);rod([0,.27,0],[0,.66,0],.014,mat.steel,hc);const led=mesh(new T.TorusGeometry(.125,.013,8,30),new T.MeshBasicMaterial({color:0x333333}),hc,0,.0,0);led.rotation.x=Math.PI/2;led.castShadow=false;rv.led=led;anchors['LED camera hood']=[hc,0,.15,.1];ex(ho,0,-.02,1.5);
+ const ti=g('tine');const tx=-L/2-.12;box(.2,.05,.4,fr,ti,-L/2-.02,Y-.0,0);const tn=new T.Group();ti.add(tn);rv.tn=tn;box(.05,.72,.022,mat.steel,tn,tx,.6,0);const pt=box(.13,.03,.03,mat.steel,tn,tx+.04,.25,0);pt.rotation.z=-.5;const reel=new T.Group();reel.position.set(-L/2+.17,.72,0);ti.add(reel);rv.reel=reel;for(const s of[1,-1]){const d=cyl(.17,.17,.012,mat.fork,reel,0,0,s*.09,28);d.rotation.x=Math.PI/2}const dr=cyl(.13,.13,.17,mat.hose,reel,0,0,0,24);dr.rotation.x=Math.PI/2;box(.02,.03,.24,mat.yel,reel,0,0,0);rod([-L/2+.17,.72,.1],[-L/2+.17,Y,.1],.01,mat.steel,ti);rv.ln=rod([-L/2+.05,.6,0],[tx-.04,.3,0],.007,mat.hose,ti);anchors['Rip tine and drip reel']=[ti,tx,.55,0];ex(ti,-.75,-.02,0);
+ const bo=g('boom');rv.arms=[];for(const s of[1,-1]){const h=new T.Group();h.position.set(0,Y,s*(B/2-.1));bo.add(h);rod([0,0,0],[0,0,s*Math.max(.3,1.2-B/2+.1)],.016,fr,h);const zz=s*Math.max(.3,1.2-B/2+.1);box(.34,.05,.2,mat.dk,h,0,-.05,zz);const lp=box(.32,.012,.18,new T.MeshBasicMaterial({color:0x333333}),h,0,-.08,zz);lp.castShadow=false;box(.06,.05,.06,mat.box,h,0,.02,zz);rv.arms.push({h,lp,s})}anchors['Crop camera and flash boom']=[bo,0,Y+.03,1.2];ex(bo,0,.25,0);
+ const nose=g('nose');cyl(.02,.02,F?.22:.1,fr,nose,L/2+.05,Y+.1,0);if(F){cyl(.055,.055,.08,mat.dk,nose,L/2+.05,Y+.25,0);anchors['3D lidar']=[nose,L/2+.05,Y+.3,0]}else{box(.07,.06,.14,mat.dk,nose,L/2+.05,Y+.17,0);anchors['Front camera']=[nose,L/2+.05,Y+.2,0]}rod([L/2+.3,.5,-.4],[L/2+.3,.5,.4],.018,mat.yel,nose);for(const s of[1,-1])rod([L/2,Y,s*.35],[L/2+.3,.5,s*.35],.012,fr,nose);ex(nose,.6,0,0);
+ lab()}
+/* lights for night */
+const sp=[1,-1].map(s=>{const l=new T.SpotLight(0x2f5bff,0,3,.55,.5);l.position.set(0,.9,s*1.2);l.target.position.set(0,0,s*1.2);sc.add(l,l.target);return l}),pl=new T.PointLight(0xffffff,0,1.2);sc.add(pl);
+const rings=[0,1,2].map(()=>{const r=new T.Mesh(new T.TorusGeometry(1,.008,6,60),new T.MeshBasicMaterial({color:0xd4123f,transparent:true}));sc.add(r);r.visible=false;return r});
+const drops=[...Array(10)].map(()=>{const d=mesh(new T.SphereGeometry(.009,8,6),mat.blue,sc);d.visible=false;return d});
+/* labels */
+let labOn=innerWidth>760;$('blab').setAttribute('aria-pressed',labOn);const LB=$('labels');
+function lab(){LB.innerHTML=Object.keys(anchors).map(k=>`<span>${k}</span>`).join('')}
+const v3=new T.Vector3();function placeLabels(){LB.style.display=labOn?'':'none';if(!labOn)return;const W=stage.clientWidth,H=stage.clientHeight,put=[];[...LB.children].forEach((e,i)=>{const[g,x,y,z]=Object.values(anchors)[i];v3.set(x,y,z);g.localToWorld(v3);v3.project(cam);const w=e.offsetWidth;let X=Math.max(4,Math.min(W-w-4,(v3.x+1)/2*W-w/2)),Y=(1-v3.y)/2*H-12;put.push({e,X,Y,w,off:v3.z>1})});put.sort((a,b)=>a.Y-b.Y);const done=[];for(const p of put){for(let k=0;k<12;k++){const q=done.find(o=>Math.abs(o.Y-p.Y)<27&&p.X<o.X+o.w+4&&o.X<p.X+p.w+4);if(!q)break;p.Y=q.Y+27.5}p.Y=Math.max(4,p.Y);const hid=p.off||p.Y>H-80||(p.Y<62&&p.X+p.w>W-330);if(!hid)done.push(p);p.e.style.visibility=hid?'hidden':'';p.e.style.transform=`translate(${p.X}px,${p.Y}px)`}}
+/* camera */
+const C={th:.75,ph:.3,d:5.2,tx:0,ty:.62,tz:0},CT={...C};let drag=null;const el=ren.domElement,ptr=new Map();
+el.addEventListener('pointerdown',e=>{ptr.set(e.pointerId,[e.clientX,e.clientY]);el.setPointerCapture(e.pointerId)});
+el.addEventListener('pointermove',e=>{const o=ptr.get(e.pointerId);if(!o)return;const dx=e.clientX-o[0],dy=e.clientY-o[1];if(ptr.size==1){CT.th-=dx*.007;CT.ph=Math.max(-.02,Math.min(1.45,CT.ph+dy*.006))}else{const b=[...ptr.entries()].find(k=>k[0]!=e.pointerId)[1],d0=Math.hypot(o[0]-b[0],o[1]-b[1]),d1=Math.hypot(e.clientX-b[0],e.clientY-b[1]);CT.d=Math.max(1.2,Math.min(11,CT.d*d0/d1))}ptr.set(e.pointerId,[e.clientX,e.clientY]);kick()});
+for(const k of['pointerup','pointercancel'])el.addEventListener(k,e=>ptr.delete(e.pointerId));
+el.addEventListener('wheel',e=>{e.preventDefault();CT.d=Math.max(1.2,Math.min(11,CT.d*Math.exp(e.deltaY*.001)));kick()},{passive:false});
+const VIEW={drive:[.75,.3,5.4,0,.62,0],turn:[.6,.55,6,0,.5,0],drill:[.02,.17,3.3,.05,.36,0],scan:[.95,.36,5.2,0,.45,.2],rip:[-.75,.28,4.6,-.75,.4,0],charge:[.7,.24,5.8,0,.85,0],corner:[.55,.12,2.1,1,.55,.75]};
+const view=k=>{const[a,b,c,x,y,z]=VIEW[k];Object.assign(CT,{th:a,ph:b,d:c*(stage.clientWidth<600?1.35:1),tx:x*(k=='corner'?cfg.L/2:1),ty:y,tz:k=='corner'?cfg.B/2:z})};
+/* animation */
+const S={n:0,tine:0,boom:.0,exp:0,gop:1},ease=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)},seg=(t,a,b)=>ease((t-a)/(b-a));let mode='drive',mt=0,expl=0,corner=false,lastSteer=[0,0,0,0];
+const day=new T.Color(0xbfdfea),nite=new T.Color(0x0d0b1a),bg=new T.Color();sc.background=bg;
+const LEDS=[['450 nm blue',0x3355ff],['530 nm green',0x33dd55],['660 nm red',0xff2a20],['730 nm far red',0xb01030],['850 nm near-infrared, shown as violet',0x9a50c0],['white',0xffffff]];
+let capT='';const cap=s=>{if(s!==capT)$('cap').textContent=capT=s};
+function step(dt){mt+=dt;const k=1-Math.exp(-dt*4.5),full=ver=='full',go={v:0,steer:[0,0,0,0],spin:[1,1,1,1]};let aug=0,rot=0,hoodY=.3,ledc=0x333333,glow=0,flash=0,nT=0,tT=0,bT=0,gT=1,yaw=0;
+ hole.visible=furrow.visible=drip.visible=prof.visible=false;rings.forEach(r=>r.visible=false);drops.forEach(d=>d.visible=false);pl.intensity=0;plants.visible=ridges.visible=mode!='turn';
+ if(mode=='drive'){go.v=.55;bT=1;const s=.09*Math.sin(mt*.7);go.steer=[s,s,-s,-s];cap('Walking pace along the rows, wheels in the gaps, camera forward. Front and rear steer together to hold the line.')}
+ if(mode=='turn'){yaw=.45;wheels.forEach((w,i)=>{let a=Math.atan2(w.x,w.z),d=1;if(a>Math.PI/2){a-=Math.PI;d=-1}else if(a<-Math.PI/2){a+=Math.PI;d=-1}go.steer[i]=a;go.spin[i]=d});cap('All four forks swing to face around the centre. It turns within its own length at the headland, with no skidding.')}
+ if(mode=='drill'){const P=22,t=mt%P,dep=full?.55:.33,al=.14+dep;let hx=.4-.4*seg(t,7,8.6)-.4*seg(t,13.2,14.8)-1.2*seg(t,18.6,21.5);const pd=S.hx==null||hx>S.hx?0:S.hx-hx;S.hx=hx;dist+=pd;go.dx=pd;gT=t<7.4?.32:(t>21?1:.45);
+  hole.visible=prof.visible=true;hole.position.x=prof.position.x=hx;prof.visible=t<18.6;aug=al*(seg(t,.4,4.2)-seg(t,4.6,6.8));rot=t<6.8?1:0;const dug=Math.min(1,Math.max(0,(al*seg(t,.4,4.2)-.14)/dep));hd.scale.y=Math.max(.001,dug*dep/.62);hd.position.y=-dug*dep/2+.018;hdTop.visible=dug>0;spoil.scale.set(.2+.8*dug,.2+.8*dug,.8*dug+.01);
+  hoodY=.3-.27*(seg(t,8.6,9.4)-seg(t,12.4,13.2));let txt=`Drilling: 100 mm auger, ${Math.round(dug*dep*1000)} mm down. Soil profile shown behind.`;if(t>7)txt='Roll forward 40 cm. The next tool is now over the hole.';if(t>9.2&&t<12.5){const i=Math.min(5,(t-9.2)/.55|0);ledc=LEDS[i][1];pl.color.setHex(ledc);pl.intensity=1.6;pl.position.set(0,.12,.0);txt='Imaging the hole wall: '+LEDS[i][0]+'.'}if(t>13.2)txt='Roll forward again to the seed tube.';if(t>15)txt='Seedling plug dropped, then about 150 mL of water.';if(t>18.6)txt='Planted, imaged and logged at its coordinate. On to the next point.';cap(txt);
+  seed.visible=t>14.9;seed.position.y=.02+.32*(1-seg(t,14.9,15.5));wet.visible=t>16.3;wet.scale.setScalar(Math.max(.01,seg(t,16.1,18)));if(t>15.9&&t<18)drops.forEach((d,i)=>{d.visible=true;const q=(mt*2.2+i/10)%1;d.position.set(-.44+.04*q,.2-.18*q,-.03+.03*q)})}else S.hx=null;
+ if(mode=='scan'){go.v=.3;nT=1;bT=1;const q=mt%1.6;flash=q<.45?1:0;glow=q<.45?1:Math.max(0,1-(q-.45)*4);cap(flash?'Blue flash: chlorophyll glows deep red. The camera sees only that glow, through a filter.':'Night run on daytime charge. The crop is already dark-adapted, so Fv/Fm can be measured.')}
+ if(mode=='rip'){go.v=.35;tT=1;furrow.visible=drip.visible=true;const x=-cfg.L/2-.15;furrow.position.x=drip.position.x=x-3;cap('Tine down, reel turning: a shallow slot opens and the drip line drops in. This is the hardest pull it makes.')}
+ if(mode=='charge'){bT=0;cap('Parked in the sun: battery filling, images and maps going home over 4G or LoRa.');rings.forEach((r,i)=>{const q=(mt*.45+i/3)%1;r.visible=true;r.position.set(rv.ant[0],rv.ant[1],rv.ant[2]);r.quaternion.copy(cam.quaternion);r.scale.setScalar(.08+q*.75);r.material.opacity=.85*(1-q)})}
+ S.n+=(nT-S.n)*k;S.tine+=(tT-S.tine)*k;S.boom+=(bT-S.boom)*k;S.exp+=(expl-S.exp)*k;S.gop+=(gT-S.gop)*k;
+ dist+=go.v*dt;const roll=(go.v*dt+(go.dx||0))/R;rv.rotation.y+=yaw*dt;if(mode!='turn')rv.rotation.y=0;
+ wheels.forEach((w,i)=>{lastSteer[i]+=(go.steer[i]-lastSteer[i])*k;w.st.rotation.y=lastSteer[i];w.w.rotation.z-=roll+go.spin[i]*yaw*Math.hypot(w.x,w.z)*dt/R});
+ rv.car.position.y=rv.carY-aug;if(rot)rv.auger.rotation.y-=dt*9;rv.hoodc.position.y=hoodY;rv.led.material.color.setHex(ledc);rv.tn.position.y=.0-.3*S.tine+.06*(1-S.tine);rv.reel.rotation.z+=mode=='rip'?dt*2.4:0;rv.ln.visible=S.tine>.5;
+ rv.arms.forEach(a=>{a.h.rotation.y=a.s*-(1-S.boom)*Math.PI/2;a.lp.material.color.setHex(flash?0x5577ff:0x333333)});sp.forEach(l=>l.intensity=flash*4);
+ parts.forEach(g=>{const e=g.userData.ex,p=g.userData.p;g.position.set(p.x+e[0]*S.exp,p.y+e[1]*S.exp,p.z+e[2]*S.exp)});
+ bg.copy(day).lerp(nite,S.n);sc.fog.color.copy(bg);hemi.intensity=.72-.42*S.n;sun.intensity=1.0-.88*S.n;sun.color.setHex(S.n>.5?0x8fa8ff:0xfff1d8);
+ gm.opacity=S.gop;ground.receiveShadow=true;ridges.visible=ridges.visible&&S.gop>.93;setPlants(glow);
+ for(const q in C)C[q]+=(CT[q]-C[q])*(1-Math.exp(-dt*5));cam.position.set(C.tx+C.d*Math.cos(C.ph)*Math.sin(C.th),C.ty+C.d*Math.sin(C.ph),C.tz+C.d*Math.cos(C.ph)*Math.cos(C.th));if(cam.position.y<.08&&mode!='drill')cam.position.y=.08;cam.lookAt(C.tx,C.ty,C.tz);cam.updateMatrixWorld()}
+function draw(){sc.updateMatrixWorld();placeLabels();ren.render(sc,cam)}
+const setMode=m=>{mode=m;mt=0;corner=false;$('bcor').setAttribute('aria-pressed',false);if(m=='drill'){expl=0;$('bexp').setAttribute('aria-pressed',false)}document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==m));view(m);kick()};
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let on=true,last=0,test=false;
+function size(){const w=stage.clientWidth,h=stage.clientHeight;ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();kick()}
+function kick(){if(calm&&!test){for(let i=0;i<40;i++)step(.05);draw()}}
+function loop(t){if(!test){requestAnimationFrame(loop);if(on&&!document.hidden){step(Math.min(.05,(t-last)/1000));draw()}last=t}}
+build();view('drive');Object.assign(C,CT);const ro=new ResizeObserver(size);ro.observe(stage);const io=new IntersectionObserver(e=>on=e[0].isIntersecting);io.observe(stage);
+window.rover={shot(m,t,o={}){test=true;setMode(m);if(o.exp!=null)expl=o.exp;if(o.cor)view('corner');for(let i=0;i<Math.round(t*20);i++)step(.05);draw()}};
+setMode('drive');if(!calm)requestAnimationFrame(loop);
+$('modes').onclick=e=>{const b=e.target.closest('[data-m]');b&&setMode(b.dataset.m)};
+$('cases').onclick=e=>{const b=e.target.closest('[data-go]');if(b){setMode(b.dataset.go);$('top').scrollIntoView({behavior:calm?'auto':'smooth'})}};
+$('blab').onclick=e=>{labOn=!labOn;e.target.setAttribute('aria-pressed',labOn);kick()};
+$('bexp').onclick=e=>{if(!expl&&mode=='drill')setMode('charge');expl=expl?0:1;e.target.setAttribute('aria-pressed',!!expl);if(expl)CT.d=Math.max(CT.d,7);kick()};
+$('bcor').onclick=e=>{corner=!corner;e.target.setAttribute('aria-pressed',corner);view(corner?'corner':mode);kick()};
+window.rebuild=()=>{build();kick()}}
+const chg=()=>{ui();window.rebuild&&rebuild()};
+for(const k of['L','B','H'])$(k).oninput=e=>{cfg[k]=+e.target.value;k=='H'?ui():chg()};$('P').onchange=e=>{cfg.P=e.target.value;chg()};
+for(const v of['lite','full'])$('v'+v).onclick=()=>{ver=v;Object.assign(cfg,{L:VER[v].L,B:VER[v].B,P:VER[v].P});chg()};
+}</script></body></html>
