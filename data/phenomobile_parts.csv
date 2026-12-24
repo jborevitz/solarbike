@@ -1,14 +1,15 @@
 version,group,price_aud,price_basis
 lite,"Solar panels, 2 × 500 W",442,listing
 lite,"Solar charge controller, 150 V 35 A",290,project
-lite,"Battery, 48 V 30 Ah lithium iron phosphate",560,project
+lite,"Battery, 24 V 60 Ah lithium iron phosphate",560,estimate
 lite,"Fuses, contactor, converters",300,estimate
-lite,"Aluminium tube, plates, bolts",784,tube from project
-lite,"Four fat-bike wheels, tyres, tubes",1000,estimate
-lite,Four rigid forks and headsets,580,estimate
-lite,"Four 350 W gearmotors, two-stage chains",800,motor from listing
-lite,Motor drivers,520,estimate
-lite,Four steering gearmotors and encoders,520,estimate
+lite,"Plates, braces, bolts, strut nuts",370,estimate
+lite,"Four 26 × 4.0 wheels, Kenda tyres, tubes",1088,listing
+lite,Four steel fat-bike forks and headsets,1044,forks from listing
+lite,Four head-tube brackets,480,estimate
+lite,"Four MY1016Z3 drive motors, two-stage chains",840,motor and sprocket from listing
+lite,"Four RoboClaw 2x30A controllers, drive and steer",960,listing
+lite,"Four worm steering motors, sprockets, sensors",692,motor from listing
 lite,Computer and autopilot,500,estimate
 lite,"Satellite guidance, rover plus base radio kit",880,listing
 lite,"Emergency stop, bump bars, beacon",400,estimate
@@ -18,7 +19,7 @@ lite,Front camera,80,estimate
 lite,"Seeder, watering valve, level float",340,estimate
 lite,"Cordless 30 L wet/dry vac with blower, 5 m hose",200,estimate
 lite,"Boxes, wiring, connectors",350,estimate
-lite,Extra aluminium bar for the wider panels,138,project
+lite,Slotted strut and aluminium lengths,508,strut from listing
 lite add-on,"Hole camera, LEDs, hood",570,estimate
 lite add-on,"Two adjustable tines, drip tape reel",480,estimate
 lite add-on,Angled blade with rock-rake edge,260,estimate

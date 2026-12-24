@@ -1,0 +1,16 @@
+part,spec,qty,price,currency,basis,link,check_before_buying
+Wheel,"26 x 4.0, 135 mm front hub, 6-bolt disc",1,191.78,AUD,"listing, page about 4 years old",https://ozanda-bikes.com.au/product/fat-bike-wheelset-kit-26x4-0-black-hollow-rim-front-wheel-135mm-open-size-disc-brake/,axle type matches the fork; still in stock
+Tyre and tube,Kenda 26 x 4.0,1,79.99,AUD,listing,https://www.ebay.com.au/shop/26-x-4-fat-bike-tires?_nkw=26+x+4+fat+bike+tires,tube included
+Fork,"Cr-Mo steel, 135 mm spacing, 1 1/8 in x 300 mm steerer, disc",1,226,AUD,listing,https://www.bicyclepartswarehouse.com.au/product/26-fork-1-1-8-threadless-cr-mo-disc-brake-fat-bike-black/,axle type is not stated
+Drive motor,"MY1016Z3 24 V 350 W, 300 rpm",1,101.8,AUD,listing,https://www.amazon.com.au/BEMONOC-MY1016Z3-Reduction-Electric-Sprocket/dp/B06XH56PK7,"300 rpm version, not 480 rpm"
+Wheel sprocket,"44 tooth, 6-bolt disc mount",1,15,USD,listing,https://www.motoredlife.com/product-page/44-tooth-brake-mount-motorized-bike-sprocket-6-hole,44 mm bolt circle; chain size
+Steering motor,"24 V self-locking worm, 200 kg.cm",1,65,USD,listing,https://microdcmotors.com/product/12v-24v-high-torque-worm-gear-dc-motor-nfp-5882-50zy,24 V; may take 3 extra weeks
+Motor controller,"RoboClaw 2x30A, 34 V maximum",1,239.95,AUD,listing,https://core-electronics.com.au/roboclaw-2x30a-motor-controller.html,stock
+Slotted strut,"41 x 41 x 2.5 mm, 6 m",1,115.8,AUD,listing,https://www.stareast.com.au/product/12427-unistrut-slotted-channel-41x41x2-5-6m,galvanised finish; GST
+Headset,1 1/8 in threadless,1,35,AUD,estimate,,
+Head-tube bracket,head tube on a plate that bolts to strut,1,120,AUD,estimate,,make after measuring the fork
+Second-stage shaft,"shaft, two bearings, 17 and 9 tooth sprockets",1,60,AUD,estimate,,mount low beside the spokes
+Chains,to suit sprockets,2,25,AUD,"estimate, for both",,measure first
+Steering sprockets and chain,3:1,1,50,AUD,estimate,,
+Steering angle sensor,potentiometer or absolute encoder,1,25,AUD,estimate,,
+"Fuse, cable, stop button",30 A class,1,90,AUD,estimate,,
