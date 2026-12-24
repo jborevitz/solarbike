@@ -1,4 +1,4 @@
-version,mass_kg,net_pull_N,skid_steer_torque_per_wheel_Nm,rip_depth_sand_mm,rip_depth_loam_mm,rip_depth_clay_mm,auger_75mm_loam_depth_mm,solar_kWh_per_day_at_5_sun_hours,sites_per_day,static_tip_deg,frame_tube_m,parts_aud,parts_aud_plus_10pct
-lite,196.07,769.36,141.56,107.97,88.91,75.58,339.53,3.38,108,40.96,19.61,9614,10575.4
-lite_narrow_forest,160.34,629.19,173.66,88.29,72.71,61.81,339.53,1.95,108,29.24,10.6,9117,10028.7
+version,mass_kg,net_pull_N,skid_steer_torque_per_wheel_Nm,rip_depth_sand_mm,rip_depth_loam_mm,rip_depth_clay_mm,auger_75mm_loam_depth_mm,solar_kWh_per_day_at_5_sun_hours,sites_per_day,static_tip_deg,frame_length_m,parts_aud,parts_aud_plus_10pct
+lite,211.65,792.37,137.54,119.75,91.57,77.84,339.53,3.38,108,40.75,21.38,11254,12379.4
+lite_narrow_forest,180.2,707.09,195.16,106.86,81.72,69.46,339.53,1.95,106.74,28.76,15.17,10895,11984.5
 full,375.26,1044.91,270.94,157.91,120.76,102.64,848.83,3.38,108,41.97,20.13,68150,74965

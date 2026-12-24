@@ -1,0 +1,42 @@
+# Status
+
+Updated 24 Dec 2026. Read this after `README.md`.
+
+## Done
+- **Phenomobile Lite 3D page** (`phenomobile/`): rover model, sliders, parts and cut list, and modelled field runs at Avonside (contour planting, rock moving, bench cutting, switchback drilling, winching). [Live page](https://jborevitz.github.io/solarbike/phenomobile/).
+- **Real parts** for the wheel corners, a slotted-strut frame with adjustable width and length, and a 24 V battery.
+- **Data and figures** rebuilt from the page by `scripts/export_phenomobile.py`.
+- Nothing is half done and no branch is waiting. Nothing physical has been built or ordered.
+
+## Next
+1. Order the first corner: `data/phenomobile_first_corner.csv`. Check the notes in its last column first.
+2. Fit the wheel in the fork, measure chain clearance, then make the bracket and second-stage shaft.
+3. Bench test: push, motor heat at 2 km/h, steering force. Then try it in the paddock, not on concrete.
+4. Buy the other three corners only if it passes.
+5. Write and simulate the ArduPilot Lua script for four independently steered wheels.
+6. Later: trial tines, blade and winch on the 220 m south trail.
+
+## Decisions
+- **Four driven, steered wheels**, not AgriCruiser's two plus casters: better grip on slopes, no skidding in turns.
+- **Slotted strut bars, 2.0 m**, so width and length bolt to suit. Weighs more than aluminium and needs bracing.
+- **24 V 60 Ah battery**: suits the motors and the 34 V controllers. Same energy as before.
+- **Wet/dry vac instead of a pump**: mud ruined a transfer pump.
+- **Standard frame for open rows, narrow frame for forest trails.**
+- **Farm work by day, one slope pass on the stored charge**, spread over a year.
+
+## Open questions for Justin
+- Is about A$11,250 in parts acceptable, or should something come off to get back to A$10,000?
+- What is being planted? Plugs over 40 mm need a wider drop tube.
+- How many rocks per square metre on the south trail, and are they loose or half-buried?
+- Do the north-east creek line and the ponds hold water, and may it be taken?
+- Can the saved 1178.5 m contour be pegged again? It is about 3 m out of level on the drone survey.
+
+## Known limits
+- All rover results are calculated. Bench-cutting pass counts could be out by a factor of two either way.
+- Listing prices were read from web pages on 24 Dec 2026; live stock was not confirmed. The wheel listing is old.
+- Rocks drawn on the forest trails are illustrative.
+
+## Where things are
+- Terrain, trees and house shape come from [pylidarterrain's Avonside viewer](https://jborevitz.github.io/pylidarterrain/avonside-3d/). `scripts/prep_avonside.md` says how `phenomobile/avonside.json` was made.
+- Design note: `docs/phenomobile_lite_design_note.md`. AgriCruiser files: https://github.com/StructuresComp/agri-cruiser
+- Private working copy of the page on claude.ai: "Phenomobile Lite" (opens only for Justin).

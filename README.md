@@ -46,21 +46,21 @@ Pull needed for land tasks against what each vehicle or winch can supply.
 
 ## New: Phenomobile Lite, a solar farm rover
 
-A four-wheel, self-driving "tractor lite" built from fat-bike wheels, forks, aluminium tube and two 500 W solar panels. It drills and images soil, plants and waters, scans crops at night and lays drip tape. Bolt-on tools let it move rocks, cut a trail and winch itself uphill.
+A four-wheel, self-driving "tractor lite" built from fat-bike wheels, forks, slotted steel strut and two 500 W solar panels. The wheels bolt anywhere along the slotted bars, so width and length can change. It drills and images soil, plants and waters, scans crops at night and lays drip tape. Bolt-on tools let it move rocks, cut a trail and winch itself uphill.
 
 ![Phenomobile Lite](figures/fig_phenomobile_lite.png)
 
-**[Open the interactive 3D model](https://jborevitz.github.io/solarbike/phenomobile/)** | [design note](docs/phenomobile_lite_design_note.md) | [parts and prices](data/phenomobile_parts.csv) | [calculated budget](data/phenomobile_budget.csv) | [Avonside test results](data/phenomobile_avonside_tests.csv)
+**[Open the interactive 3D model](https://jborevitz.github.io/solarbike/phenomobile/)** | [design note](docs/phenomobile_lite_design_note.md) | [parts and prices](data/phenomobile_parts.csv) | [calculated budget](data/phenomobile_budget.csv) | [Avonside test results](data/phenomobile_avonside_tests.csv) | [first corner to order](data/phenomobile_first_corner.csv)
 
 | | Lite, base model | Lite, narrow forest frame | Full |
 |---|---|---|---|
-| Parts, no spares | A$9,614 | A$9,117 | A$68,150 |
-| Parts plus 10% spare | A$10,575 | A$10,029 | A$74,965 |
-| Weight, 10 L water | 196 kg | 160 kg | 375 kg |
+| Parts, no spares | A$11,254 | A$10,895 | A$68,150 |
+| Parts plus 10% spare | A$12,379 | A$11,985 | A$74,965 |
+| Weight, 10 L water | 212 kg | 180 kg | 375 kg |
 | Solar | 2 x 500 W | 1 x 500 W, laid flat | 2 x 500 W |
 | Static tip angle | 41° | 29° | 42° |
 
-*Concept only: nothing has been built or tested, and most prices are estimates. Labour and freight are not included.*
+*Concept only: nothing has been built or tested, and many prices are estimates. Labour and freight are not included. The Lite went over its A$10,000 target once wheel, fork, motor and controller prices came from real listings (24 Dec 2026).*
 
 | Drilling and imaging the hole | Night fluorescence scan |
 |---|---|
@@ -84,9 +84,9 @@ Five level rows, 787 m, take 394 plants, about two days and one refill of a 30 L
 
 | Trail test, narrow rover | Modelled result |
 |---|---|
-| South trail, 223 m, uncut | Passes. About 35 passes to cut a full bench |
+| South trail, 223 m, uncut | Passes. About 32 passes to cut a full bench |
 | Bike trail, 1,235 m, uncut | Stops at 72 m: the hill leans too far sideways |
-| Bike trail with a starter bench cut by hand or digger | Passes. About 59 more passes, 0.70 kWh each |
+| Bike trail with a starter bench cut by hand or digger | Passes. About 53 more passes, 0.77 kWh each |
 | Straight up the hill on its wheels | Stops: steeper than the 22° limit |
 | Straight up the hill on the winch | Passes, with five rope moves |
 
@@ -152,6 +152,7 @@ Design notes: [design note](docs/solar_bike_camp_design_note.md), [four-panel co
 | [market_sources.csv](data/market_sources.csv) | every market figure used, with value, unit, year and URL |
 | [phenomobile_avonside_tests.csv](data/phenomobile_avonside_tests.csv) | modelled planting and trail runs at Avonside, standard and narrow rover |
 | [phenomobile_budget.csv](data/phenomobile_budget.csv) | rover mass, pull, dig depth, energy and cost: Lite, narrow Lite and Full |
+| [phenomobile_first_corner.csv](data/phenomobile_first_corner.csv) | parts, sizes, prices and links for the first wheel corner |
 | [phenomobile_parts.csv](data/phenomobile_parts.csv) | rover parts groups and bolt-on tools with prices (A$) and price basis |
 | [site_ghi_climatology.csv](data/site_ghi_climatology.csv) | monthly irradiance by site |
 | [bikecamp_bike_pull_limits.csv](data/bikecamp_bike_pull_limits.csv) |  |
