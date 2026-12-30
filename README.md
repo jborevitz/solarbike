@@ -121,6 +121,12 @@ Open them directly: [bike trail](https://jborevitz.github.io/solarbike/mountain-
 
 *Concept only: nothing has been built or tested. The roll cage, seats and harness need an engineer, and safety agencies advise that farm vehicle drivers be 16 or over. Read [the safety section](docs/mountain_buggy_design_note.md#safety) first.*
 
+### New forest track
+
+![New track](figures/fig_new_track_map.png)
+
+Two 2 m wide lines from the top pond to Eva's pond that stay out of Jacob's Creek, with options for corners and a leaky-weir crossing: [routes, crossings and corners](docs/new_forest_track.md). Calculated only; nothing has been walked or pegged.
+
 ## Market size
 
 | Segment | Size | Source |

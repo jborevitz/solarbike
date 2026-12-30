@@ -3,6 +3,8 @@
 Written 29 Dec 2026 as a starting brief. Numbers marked * are quick hand calculations, not modelled results.
 
 ## Paused 29 Dec 2026: Jacob's Creek, and finer ground first
+**Restarted the same day on 1 m ground. Results: [new_forest_track.md](new_forest_track.md). This section is kept as history; its last bold line turned out too pessimistic for a 2 m track.**
+
 Justin stopped the route work: crossing Jacob's Creek can be very hard, and the terrain is too coarse to judge it.
 
 **The creek changes the brief.** It runs from the top pond (P1141) down the middle of the block to Eva's pond (P981). A first search on the 8 m viewer terrain ignored it. The few-turn lines it found (5 to 9 turns, 1.25 to 1.9 km) all crossed the creek 5 to 9 times, so they are rejected. The [earlier trail study](https://github.com/jborevitz/pylidarterrain/blob/main/docs/trails.md) kept to the spur south of the creek, 60 to 100 m wide, and crossed only at ponds and the weir. Its bike trail needs 11 turns at up to 20% grade, and its 1.2 m machine route 35 landings at up to 15%. It also found no route for a 2.5 m vehicle bench at up to 25%, with turns on hillside of 40% or less. **So few turns, gentle grade, 2 m width and no creek crossings probably cannot all be met.**

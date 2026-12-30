@@ -10,7 +10,7 @@ Updated 29 Dec 2026. Read this after `README.md`.
 - Nothing is half done. Nothing physical has been built or ordered.
 
 ## Next
-**Forest track redesign: started, then paused by Justin on 29 Dec 2026** (branch `new-forest-track`). Few-turn lines cross Jacob's Creek 5 to 9 times, and the terrain is too coarse. Finish the 27 Dec drone cloud in ForestPoints2Trees and fly the lower forest first. `scripts/design_track.py` is a draft that ignores the creek: do not use its routes. No cutting animation yet. Brief: [docs/track_redesign_brief.md](docs/track_redesign_brief.md).
+**Forest track redesign: routes done, waiting for Justin's choices** (branch `new-forest-track`). See [docs/new_forest_track.md](docs/new_forest_track.md). A 13-turn, 10% line stays on the ridge south of Jacob's Creek without crossing it. Next: Justin picks a line, a corner type and a crossing type; walk and survey `data/track_sites_to_survey.csv`; then put the track and the cutting time-lapse in the viewer (not started). Brief: [docs/track_redesign_brief.md](docs/track_redesign_brief.md).
 
 1. Order the first corner: `data/phenomobile_first_corner.csv`. Check the notes in its last column first.
 2. Fit the wheel in the fork, measure chain clearance, then make the bracket and second-stage shaft.
@@ -20,6 +20,7 @@ Updated 29 Dec 2026. Read this after `README.md`.
 6. Later: trial tines, blade and winch on the 220 m south trail.
 
 ## Decisions
+- **Forest track** (Justin, 29 Dec): creek crossings come in stages, with trails reaching the candidate sites first. The creek bottom is bedrock; the ridge just south is the best ground.
 - **Mountain Buggy** (Justin): side by side seats, sliding steering wheel, lever and handle with locking bolts for height, roll cage with a 200 W solar roof. Go-kart tub and 4.5 km/h gearing confirmed 29 Dec.
 - **Four driven, steered wheels**, not AgriCruiser's two plus casters: better grip on slopes, no skidding in turns.
 - **Slotted strut bars, 2.0 m**, so width and length bolt to suit. Weighs more than aluminium and needs bracing.
@@ -29,7 +30,8 @@ Updated 29 Dec 2026. Read this after `README.md`.
 - **Farm work by day, one slope pass on the stored charge**, spread over a year.
 
 ## Open questions for Justin
-- New track: where, if anywhere, could Jacob's Creek be crossed? Only at the ponds and weir, or also at a built crossing?
+- New track: 13 or 9 turns? Loops or reversing corners? Sill, drive-over weir or bridge at F?
+- New track: which turn sites are bare rock?
 - New track: the buggy is about 1.95 m wide, so narrow the buggy or widen the 2 m track?
 - Mountain Buggy: who will engineer the roll cage and harness, and do SafeWork and the insurer accept under-16s in it?
 - Mountain Buggy: what is the 60° bank about 85 m before the pump on the machine trail?

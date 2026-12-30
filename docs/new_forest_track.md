@@ -1,0 +1,92 @@
+# New forest track: routes, crossings and corners
+
+29 December 2026. Calculated on the 1 m ground model in [pylidarterrain](https://github.com/jborevitz/pylidarterrain/tree/main/data/dem). **For choosing where to look, not for pegging or building.** Nothing here has been walked.
+
+**Rock changes everything below.** Justin (29 December): bedrock at the bottom of the creek, some loose rock that can be worked, and the ridge just south is the best ground but hard even to walk. The ground model cannot see rock, so every digging figure assumes loose ground.
+
+## Route
+
+![Route map](../figures/fig_new_track_map.png)
+
+| | 13 turns | 9 turns |
+|---|---|---|
+| Length | 1,585 m | 1,345 m |
+| Average grade | 10.0% | 11.5% |
+| Steepest | 14% (8 degrees) | 14% (8 degrees) |
+| Steeper than 12% | 278 m | 729 m |
+| Steepest hillside at a turn | 53% | 70% |
+| Soil to cut, 2 m wide | about 2,460 m3 | about 2,300 m3 |
+| Fill to hold and pack | about 630 m3 | about 570 m3 |
+| Mapped trees in the cut | 66 | 68 |
+
+**Suggested: 13 turns.** It is gentler and avoids the 70% turn site. Both lines keep 4.9 m or more from creek cells between the ponds and 5 m or more from the boundary. Volumes were checked a second way, by cross sections, on the two lines before their last small adjustment, and agreed to 1%.
+
+- **No line has every turn on hillside of 45% or less** while keeping out of the creek. That failed in all 45 searches.
+- The earlier brief guessed 1,450 m3 for 2 m. It left out the sloping cut bank and the turns.
+- Some turns tighten to about a 2.2 m radius, which is the rover's limit.
+
+## Creek crossings A, F and I
+
+The current rule (cross only at the ponds and the weir) can stay. In 17 matched searches:
+
+| Allow | Turns | Soil |
+|---|---|---|
+| A | no change, because P1141's own opening already covers it | no change |
+| F | usually 1 fewer, range 2 fewer to 1 more | -7% to +3% |
+| I | not on this route. On the link from Eva's pond to P962 it changed nothing | no change |
+| Any point on the creek | usually 2 fewer, but 4 to 16 crossings | -17% to +16% |
+
+So crossings are worth building to reach the north side, not to shorten this track.
+
+**Best first site: F, which is also weir site 3.** The banks are only about 1.1 m above the bed 4 to 8 m out, then nearly flat, so a 1 m weir top meets both banks. At weir sites 7 and 9 the banks climb about 3 to 4.5 m within 8 m, so both need long cut ramps, perhaps in rock.
+
+![Crossing options at F](../figures/fig_new_track_crossing_options.png)
+
+| Option at F | Rock | For | Against |
+|---|---|---|---|
+| 1. Low sill, 0.6 m | about 12 m3 | Least rock, easy to raise later | Driven through the water; no crossing in flow |
+| 2. Drive-over weir, 1.0 m | about 41 m3 | Nearly level, holds back sediment | Must be tight, heavy rock with a low notch, not brush; flood damage lands on the road |
+| 3. Beam bridge, leaky weir upstream | about 10 m beams, plus weir rock | Wheels stay off the weir and out of the water | Needs an engineer; debris can catch on it |
+
+**In stages:** bring a foot track from near T12 (about 30 m) to F, survey, build option 1, watch it through a wet season, then raise it to option 2. A loose brush or log weir should not be driven on. On bedrock, seat rock on the bed rather than digging in. Permits for work in a creek have not been looked up.
+
+## Corners
+
+![Corner options](../figures/fig_new_track_corner_options.png)
+
+Digging for one corner and 25 m of track each side:
+
+| Hillside | Wide loop, 4.5 m | Tight loop, 3 m | Reversing corner |
+|---|---|---|---|
+| 40% | 144 m3 | 85 m3 | 62 m3 |
+| 50% | 310 m3 | 160 m3 | 86 m3 |
+
+**Suggested: reversing corners.** Drive in forwards, back out down the next leg, as on a mountain railway zigzag. The Phenomobile drives and steers all four wheels, so it does not mind. For the buggy it means every second leg is driven backwards, or it is turned by hand on a flat spot, so keep a loop at the gentlest sites (T12 at 19%, T6 at 33%, T13 at 35%).
+
+The route table above assumes tight loops. Reversing corners would lower its soil total; that has not been calculated.
+
+## How the machines cut a corner
+
+![Digging steps](../figures/fig_new_track_corner_digging.png)
+
+1. **People or a small digger** clear, then cut a 1.1 m shelf: about 26 of the 86 m3. The rover cannot start on the bare slope, because it leans too far.
+2. **Rover, tines:** shuttles to and fro along the shelf, loosening the foot of the bank. It never turns on the slope.
+3. **Rover, angled plow:** pushes the loose soil to the downhill edge. About 60 m3, or 160 passes: about 8 hours of moving and 3 battery charges for one corner. Could be out by a factor of two either way.
+4. **Buggy:** empty and driven by remote, packs the shelf in thin layers and carries rock, up to about 90 kg (the weight of the two children it is sized for).
+
+Bedrock stops the rover and the buggy. A corner on rock needs a rock breaker, a different spot, or a built-up edge. Nobody stands on the slope below.
+
+## Survey next
+
+[track_sites_to_survey.csv](../data/track_sites_to_survey.csv) lists the 13 turns and four creek sites. The December flights cover the upper turns; nothing was flown below about E 654500, which leaves out T10 to T13, F and the lower weirs.
+
+- **Fly low and slow** over each 30 to 40 m box, straight down and angled in from all sides.
+- **Walk each site** with a phone: photos up and down slope, and a steel rod pushed in every 2 m to find rock. Mark loose, solid or bare.
+- Do T12, F and T10 first: they decide the first creek stage.
+
+## How it was done
+
+- `scripts/design_track.py`: search, height profile and soil. Creeks draining more than 0.8 ha are walls. `scripts/track/site_options.py`: crossing sections and corners. `data/track_route_search.txt`: all 162 searches.
+- The older 3 m router was made to work at 1 m (branch `trails-1m` in pylidarterrain). At 3 m it still gives the bike trail 11 turns and about 80 m3; at 1 m it gives the same.
+- Earlier trails measured on 1 m ground: the bike trail runs over 20% for about 110 m, and the machine network over 15% for about 475 m, so both need regrading there.
+- Assumed: full 2 m on cut ground, cut face 1.5 up to 1 across, no water crossing pipes or drains counted.

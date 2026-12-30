@@ -1,0 +1,18 @@
+site,why,easting,northing,ground_m_ahd,hillside_pct,suggested_box_m
+T1,"turn, 13-turn line",654214.1,5966440.2,1135.0,53,30
+T2,"turn, 13-turn line",654300.4,5966481.2,1122.5,53,30
+T3,"turn, 13-turn line",654255.3,5966433.4,1113.7,51,30
+T4,"turn, 13-turn line",654328.3,5966440.1,1106.4,41,30
+T5,"turn, 13-turn line",654250.0,5966394.5,1095.9,49,30
+T6,"turn, 13-turn line",654403.0,5966420.6,1079.0,33,30
+T7,"turn, 13-turn line",654325.2,5966367.7,1070.2,52,30
+T8,"turn, 13-turn line",654466.8,5966443.7,1049.6,39,30
+T9,"turn, 13-turn line",654409.1,5966336.1,1036.3,48,30
+T10,"turn, 13-turn line",654529.5,5966444.2,1017.4,42,30
+T11,"turn, 13-turn line",654528.2,5966307.4,1003.6,40,30
+T12,"turn, 13-turn line",654619.1,5966394.9,991.5,19,30
+T13,"turn, 13-turn line",654607.3,5966363.1,988.3,35,30
+F,first choice for a drive-over weir,654594.8,5966418.6,,,40
+H,weir site 7,654729.6,5966417.7,,,40
+W9,"weir site 9, near P962",654793.4,5966443.6,,,40
+E,"track passes within 7 m; steep bed, look only",654473.1,5966449.3,,,40
