@@ -10,7 +10,7 @@ Updated 29 Dec 2026. Read this after `README.md`.
 - Nothing is half done. Nothing physical has been built or ordered.
 
 ## Next
-**Next chat: redesign the forest track** for fewest turns, gentle grade and 2 m width, cut slowly by the Phenomobile. Brief: [docs/track_redesign_brief.md](docs/track_redesign_brief.md).
+**Forest track redesign: started, then paused by Justin on 29 Dec 2026** (branch `new-forest-track`). Few-turn lines cross Jacob's Creek 5 to 9 times, and the terrain is too coarse. Finish the 27 Dec drone cloud in ForestPoints2Trees and fly the lower forest first. `scripts/design_track.py` is a draft that ignores the creek: do not use its routes. No cutting animation yet. Brief: [docs/track_redesign_brief.md](docs/track_redesign_brief.md).
 
 1. Order the first corner: `data/phenomobile_first_corner.csv`. Check the notes in its last column first.
 2. Fit the wheel in the fork, measure chain clearance, then make the bracket and second-stage shaft.
@@ -29,6 +29,7 @@ Updated 29 Dec 2026. Read this after `README.md`.
 - **Farm work by day, one slope pass on the stored charge**, spread over a year.
 
 ## Open questions for Justin
+- New track: where, if anywhere, could Jacob's Creek be crossed? Only at the ponds and weir, or also at a built crossing?
 - New track: the buggy is about 1.95 m wide, so narrow the buggy or widen the 2 m track?
 - Mountain Buggy: who will engineer the roll cage and harness, and do SafeWork and the insurer accept under-16s in it?
 - Mountain Buggy: what is the 60° bank about 85 m before the pump on the machine trail?

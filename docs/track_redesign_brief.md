@@ -2,6 +2,31 @@
 
 Written 29 Dec 2026 as a starting brief. Numbers marked * are quick hand calculations, not modelled results.
 
+## Paused 29 Dec 2026: Jacob's Creek, and finer ground first
+Justin stopped the route work: crossing Jacob's Creek can be very hard, and the terrain is too coarse to judge it.
+
+**The creek changes the brief.** It runs from the top pond (P1141) down the middle of the block to Eva's pond (P981). A first search on the 8 m viewer terrain ignored it. The few-turn lines it found (5 to 9 turns, 1.25 to 1.9 km) all crossed the creek 5 to 9 times, so they are rejected. The [earlier trail study](https://github.com/jborevitz/pylidarterrain/blob/main/docs/trails.md) kept to the spur south of the creek, 60 to 100 m wide, and crossed only at ponds and the weir. Its bike trail needs 11 turns at up to 20% grade, and its 1.2 m machine route 35 landings at up to 15%. It also found no route for a 2.5 m vehicle bench at up to 25%, with turns on hillside of 40% or less. **So few turns, gentle grade, 2 m width and no creek crossings probably cannot all be met.**
+
+**What ground data exists**
+
+![Survey coverage](../figures/fig_track_survey_coverage.png)
+
+| Source | Covers | Detail |
+|---|---|---|
+| Viewer terrain, 8 m | All | Up to 7 m from the LiDAR ground in places. Too coarse |
+| 2018 LiDAR points ([pylidarterrain](https://github.com/jborevitz/pylidarterrain/tree/main/data/point_clouds)) | All | 0.32 ground points per m2 here. Along the creek the nearest one is typically 0.8 m away, at worst 2.9 m |
+| Drone, 27 Dec 2026 ([ForestPoints2Trees](https://github.com/jborevitz/ForestPoints2Trees/tree/main/sites/ribbon-oaks)), on GitHub | 100 m square round the top pond | About 0.1 m or better between points |
+| Same flights, not finished | About the top 284 m of the 458 m of creek between the ponds, to E 645 in viewer metres | 99 of 248 photos processed, on Justin's Mac |
+| Lower creek, P1010, weir, Eva's pond | No drone photos | Needs a new flight |
+
+**Does the drone see the ground under trees?** Partly. In the published square, the lowest drone points sit within 0.3 m of the LiDAR ground at 74% of open spots and 55% of spots under trees; one in ten under trees is 4 m or more too high. Filter to ground before use, and do not trust gaps. Seven sections across the upper creek mostly show steeper banks in the drone cloud than in the LiDAR, but grass and shrubs may add to that.
+
+**To restart**
+1. Finish the drone cloud (hand-off in ForestPoints2Trees), keep the ground points, and grid them at 0.5 m.
+2. Fly the lower forest: E 640 to 820, N -300 to -110 in viewer metres (add 653854.4 and 5966604.3 for MGA zone 55). Angled and straight down, lower and slower than 27 Dec.
+3. Block the creek in `scripts/design_track.py`, allowing crossings only where Justin says one could be built.
+4. Rerun, and compare what each crossing saves in turns.
+
 ## What Justin asked for
 - A new track from the top pond (P1141) to Eva's pond (P981) with as few turns as possible and a gentle grade.
 - 2 m wide.
