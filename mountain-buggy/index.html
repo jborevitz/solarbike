@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Mountain Buggy</title>
+<meta name="claude:search" content="Interactive 3D viewer and concept design for the Mountain Buggy, a four-wheel electric buggy for two children sitting side by side, built from fat-bike wheels and slotted steel strut with a small solar roof. Drive it, a solar bike and trailer, or the Phenomobile rover around real farm terrain. Pull a lever to raise or lower the frame and slide the steering wheel left, middle or right. Red-earth and grassland look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1b100b);--ink:light-dark(#25130b,#f6ebe4);--soft:light-dark(#6b5145,#c9b1a4);--earth:#8a3216;--earth2:#6d2510;--sky:light-dark(#d6ebf3,#1d3a46);--leaf:light-dark(#2f7a2c,#8fd06a);--fl:light-dark(#d4123f,#ff5a7b);--line:light-dark(#e3d5cc,#47301f);--panel:light-dark(#f7efe9,#2a1a12);--yel:#f2b81c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0;font-weight:700}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(30px,4vw,42px);max-width:26ch;text-wrap:balance}h3{font-size:23px;font-weight:600}
+p{margin:.6em 0;max-width:68ch}a{color:inherit;text-underline-offset:3px}
+.w{max-width:1240px;margin:auto;padding:0 20px}section{padding:64px 0}
+button,select{font:600 16px Barlow,sans-serif;color:inherit;cursor:pointer;min-height:44px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);padding:8px 14px}
+button[aria-pressed=true]{background:var(--earth);border-color:var(--earth);color:#fff}
+:focus-visible{outline:3px solid var(--fl);outline-offset:2px}.small{font-size:14.5px;color:var(--soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px 56px;margin-top:26px}@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;padding:9px 0 9px 12px}.sum td{font-weight:600;border-bottom:0;border-top:2px solid var(--ink)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#top{padding:22px 0 0;background:var(--sky)}.head{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between;padding-bottom:16px}.head p{margin:6px 0 0}
+#routes,#veh{display:flex;flex-wrap:wrap;gap:6px}
+.rig{display:grid;grid-template-columns:minmax(0,1fr) 320px;background:var(--panel)}
+#stage{position:relative;height:min(76vh,720px);min-height:460px;background:#c4dde6;overflow:hidden;touch-action:pan-y}#stage canvas{display:block;width:100%;height:100%;cursor:grab}
+#hud{position:absolute;left:14px;top:12px;right:14px;display:flex;flex-wrap:wrap;gap:6px;pointer-events:none}
+#hud div{background:rgba(48,18,8,.86);color:#fff;border-radius:8px;padding:6px 12px}#hud .bad{background:#c20f39}#hud b{display:block;font:700 22px/1.1 "Barlow Condensed",sans-serif}#hud span{font-size:13.5px}
+#cap{position:absolute;left:14px;bottom:12px;color:#fff;background:rgba(48,18,8,.86);border-radius:8px;padding:9px 14px;font-weight:500;max-width:min(600px,calc(100% - 28px))}
+#labels span{position:absolute;left:0;top:0;font:600 14px Barlow,sans-serif;color:#25130b;background:rgba(255,255,255,.92);padding:2px 8px;border-radius:5px;pointer-events:none;white-space:nowrap}
+#lead{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#lead path{stroke:#fff;stroke-width:1.5}#lead circle{fill:#fff;stroke:#25130b}
+#pad{position:absolute;right:14px;bottom:14px;display:grid;grid-template-columns:repeat(3,54px);gap:6px}#pad button{height:54px;padding:0;background:rgba(255,255,255,.92);color:#25130b;border:0;touch-action:none;user-select:none;-webkit-user-select:none}#pad button.on{background:var(--yel)}
+.side{padding:18px 20px;display:flex;flex-direction:column;gap:10px}.side label{display:grid;grid-template-columns:1fr auto;font-weight:500;font-size:15.5px}.side input{grid-column:1/-1;width:100%;height:32px;margin:0;accent-color:var(--earth)}.side output{font-weight:600}
+.side .r{display:flex;gap:6px}.side .r button{flex:1;padding:8px 4px}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;border-top:1.5px solid var(--line);padding-top:10px}.res b{display:block;font:700 25px/1.1 "Barlow Condensed",sans-serif}.res span{font-size:14px;color:var(--soft)}
+#bar{display:flex;flex-wrap:wrap;gap:8px 18px;padding:14px 20px;background:var(--panel);border-top:1.5px solid var(--line)}#posl{display:flex;align-items:center;gap:10px;flex:1 1 260px;font-weight:500}#pos{flex:1;height:44px;margin:0;accent-color:var(--earth)}#bar div{display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:900px){.rig{grid-template-columns:minmax(0,1fr)}#stage{height:62vh}#hud b{font-size:18px}#hud div{padding:4px 9px}#cap{font-size:14.5px}.drive #cap{max-width:calc(100% - 210px)}}
+</style>
+<div id="top"><div class="w head"><div><h1>Mountain Buggy</h1><p>Two kids side by side on the Phenomobile's wheels, forks and battery. A lever sets the frame low or high.</p></div>
+<div id="veh" role="group" aria-label="Vehicle"><button data-v="bike" aria-pressed="false">Solar bike</button><button data-v="pheno" aria-pressed="false">Phenomobile</button><button data-v="buggy" aria-pressed="true">Mountain Buggy</button></div></div>
+<div class="w" style="padding-bottom:14px"><div role="group" aria-label="Where to drive" id="routes"><button data-r="0" aria-pressed="true">House paddock</button><button data-r="1" aria-pressed="false">Mountain bike trail</button><button data-r="2" aria-pressed="false">Machine trail to Eva's pond</button><button data-r="3" aria-pressed="false">Machine trail toward the pump</button></div></div>
+<div class="rig" id="rig"><div id="stage"><svg id="lead" aria-hidden="true"></svg><div id="labels" aria-hidden="true"></div><div id="hud"></div><div id="cap" role="status">Loading the Avonside survey.</div>
+<div id="pad" hidden><i></i><button data-k="ArrowUp" aria-label="Forward">Go</button><i></i><button data-k="ArrowLeft" aria-label="Steer left">Left</button><button data-k="ArrowDown" aria-label="Reverse">Back</button><button data-k="ArrowRight" aria-label="Steer right">Right</button></div></div>
+<div class="side"><h3 id="vname">Mountain Buggy</h3><p class="small" id="vtxt" style="margin:0"></p>
+<div id="bug" style="display:flex;flex-direction:column;gap:10px"><label for="h">Floor height, by lever <output id="oh"></output><input id="h" type="range" min="0" max="7" step="1"></label>
+<div><span style="font-weight:500;font-size:15.5px">Steering wheel</span><div class="r" id="sw" role="group" aria-label="Steering wheel position"><button data-z="-0.225" aria-pressed="false">Left</button><button data-z="0" aria-pressed="false">Middle</button><button data-z="0.225" aria-pressed="true">Right</button></div></div>
+<label for="gear">Gearing<span></span><select id="gear" style="grid-column:1/-1;width:100%"><option value="0">4.5 km/h, same as the Phenomobile</option><option value="1">6.5 km/h</option><option value="2">8.5 km/h, flat paddock only</option></select></label></div>
+<div class="res" id="res"></div></div></div>
+<div id="bar"><div><button id="bench" aria-pressed="true" hidden>Show with bench cut</button></div>
+<div role="group" aria-label="Driving"><button id="tour" aria-pressed="true">Farm tour</button><button id="man" aria-pressed="false">Drive it myself</button><button id="play">Pause</button></div>
+<div role="group" aria-label="View" id="views"><button data-c="chase" aria-pressed="true">Follow</button><button data-c="seat" aria-pressed="false">From the seat</button><button data-c="close" aria-pressed="false">Close-up, labels</button><button data-c="map" aria-pressed="false">Whole farm</button><button data-c="line" aria-pressed="false">All three</button></div>
+<div><select id="speed" aria-label="Playback speed"><option value="1">Real speed</option><option value="3">3× speed</option><option value="8">8× speed</option></select></div><label id="posl" for="pos">Along the way<input id="pos" type="range" min="0" max="1000" value="0"></label></div></div>
+
+<style>.ds{width:100%;height:auto;display:block}.ds text{font:500 15px Barlow,sans-serif;fill:var(--ink)}.ds .k{fill:var(--soft)}
+.bars{display:grid;gap:7px;margin-top:14px}.bars button{display:grid;grid-template-columns:104px minmax(0,1fr) 48px;gap:12px;align-items:center;text-align:left;min-height:40px;padding:4px 10px;border-color:transparent;background:none;font-weight:500}.bars i{display:block;height:20px;border-radius:4px;background:var(--earth)}.bars button[aria-pressed=true]{background:var(--panel);color:inherit;border-color:var(--earth)}.bars b{text-align:right}</style>
+<section><div class="w"><h2>Low for side slopes, high for stones</h2>
+<div class="two"><div><h3 id="d1"></h3><svg class="ds" id="e1" viewBox="0 0 560 330" role="img" aria-label="Side view, frame at the lowest setting"></svg></div><div><h3 id="d2"></h3><svg class="ds" id="e2" viewBox="0 0 560 330" role="img" aria-label="Side view, frame at the highest setting"></svg></div></div>
+<div class="two"><div><h3>Angle where it would tip sideways, both kids aboard</h3><div class="bars" id="tips"></div><p class="small">Floor height on the left. Press one to set it in the viewer. This is a standing-still figure on firm ground; bumps, ruts and turns tip it sooner. The working limit here is 15° sideways at every height.</p></div>
+<div><h3>The wheel slides to whoever is driving</h3><svg class="ds" id="front" viewBox="0 0 560 330" role="img" aria-label="Front view with the three steering wheel positions"></svg><p>It runs on a rail across the bench and locks with a pin on the left, in the middle or on the right. One child alone sits in the middle. Steering is by cable to the Phenomobile's four steering motors, so nothing mechanical has to move with it. The thumb throttle travels on the wheel; let go and it stops.</p></div></div></div></section>
+
+<style>#how{background:var(--earth);color:#fff}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 40px;margin-top:26px}.g3 p{margin:.35em 0 0}@media(max-width:900px){.g3{grid-template-columns:1fr 1fr}}@media(max-width:560px){.g3{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="how"><div class="w"><h2>How the lever lifts it</h2><div class="g3">
+<div><h3>Four sliding posts</h3><p>The frame hangs on four strut posts. Each slides through its wheel's bracket, so the wheels and forks never change.</p></div>
+<div><h3>One lever and handle</h3><p>A ratchet lever beside the right-hand seat turns a shaft under the bench. Four bicycle chains lift all four posts together, so it stays level.</p></div>
+<div><h3>Four bolts lock it</h3><p id="lift"></p></div>
+<div><h3>Kids climb out first</h3><p>It is lighter to lift and keeps fingers clear. The bolts carry the load, never the chains. A switch at each bolt stops it driving until all four are home.</p></div>
+<div><h3>Chains face outwards</h3><p>Left and right corners swap sides, which turns every motor and chain away from the children. Overall width grows to about 1.95 m.</p></div>
+<div><h3>A brake either child can reach</h3><p>A red bar runs the full width of the footwell and works disc brakes on two separate circuits, with no electronics in between.</p></div></div></div></section>
+
+<section><div class="w"><h2>One family, shared parts</h2><div class="scroll" style="overflow-x:auto;margin-top:20px"><table style="min-width:640px"><thead><tr><th></th><th>Solar bike and Small trailer</th><th>Phenomobile Lite</th><th>Mountain Buggy</th></tr></thead><tbody id="fam"></tbody></table></div>
+<p>The roof is one of the four 200 W panels from the Small trailer. <span id="sun"></span> For a fast refill, plug it into the trailer's power box.</p></div></section>
+
+<style>#cost{background:var(--panel)}.tag{font-size:14px;color:var(--soft)}</style>
+<section id="cost"><div class="w"><h2 id="ctitle"></h2><div class="two"><div><h3>Parts</h3><table><thead><tr><th>Group</th><th class="n">A$</th></tr></thead><tbody id="parts"></tbody></table><p class="small">“Listing” prices come from the Phenomobile page, read in December 2026, and “project” from the solar bike camp price file. The rest are estimates to replace with quotes. Labour, freight and duty are left out.</p></div>
+<div><h3>Weight</h3><table><thead><tr><th>Group</th><th class="n">kg</th></tr></thead><tbody id="mass"></tbody></table>
+<h3 style="margin-top:30px">Strut cut list</h3><table><thead><tr><th>41 × 41 × 2.5 mm slotted steel</th><th class="n">Qty</th><th class="n">mm</th></tr></thead><tbody id="cuts"></tbody></table><p class="small">Fits three 6 m lengths. Child weights are typical for the ages; the frame, bench and harness should be checked for two 75 kg riders.</p></div></div></div></section>
+
+<style>#risk{background:var(--earth2);color:#fff}#risk .small{color:#f0cfc2}</style>
+<section id="risk"><div class="w"><h2>Before any child rides in it</h2><div class="two"><div>
+<p><strong>This is a concept, not a tested vehicle.</strong> The roll cage, seat mounts and harness need an engineer's design and sign-off. Nothing here has been built.</p>
+<p><strong>The age advice runs against it.</strong> SafeWork NSW says the person operating a farm vehicle should be <a href="https://www.safework.nsw.gov.au/safety-alerts/safety-alerts/the-ongoing-risk-of-farm-vehicles-safety-alerts">over 16</a>, and WorkSafe Victoria says side-by-side drivers should generally be <a href="https://www.worksafe.vic.gov.au/staying-safe-side-sides">16 or over</a>. Walking pace and a low seat reduce the risk; they do not remove it. Ask SafeWork and your insurer first.</p>
+<p><strong>Rules for each ride.</strong> Helmets, harnesses and side nets on. An adult walks beside it with the remote stop. No riding near dams or on the uncut hillside.</p><p><strong>Paddock first, forest later.</strong> The house paddock loop stays under 12° sideways. The forest trails do not. On about 1,100 of the bike trail's 1,250 m, and 1,460 of the machine trail's 1,850 m, today's hillside leans past 15°, typically 24°. Both need a level bench cut the whole way, with dug pads at the tight turns. The viewer draws them that way; press “Show with bench cut” to see the hill as it is.</p></div>
+<div><h3>Build it in this order</h3><ol style="padding-left:1.2em;margin:.6em 0"><li><strong>One Phenomobile corner on the bench</strong>, now with the sliding bracket and disc brake.</li><li><strong>Frame, posts and lever.</strong> Lift 160 kg of sandbags through all eight settings and shake the bolts.</li><li><strong>Drive by radio with sandbags in the seats.</strong> Test brakes, lost signal, a cut steering wire and a dead battery.</li><li><strong>Tip test on a tilt table</strong>, sandbags aboard, at the lowest and highest settings.</li><li><strong>Cage and harness sign-off.</strong></li><li><strong>An adult rides first</strong>, then the kids on the flat, frame low, 4.5 km/h.</li></ol></div></div>
+<p class="small" style="margin-top:28px;max-width:none">Assumed: rolling drag 10% of weight, tyre grip 0.5, drivetrain efficiency 55%, 5 sun hours a day, 78% solar yield. Ground: drone survey near the house, 8 m terrain grid in the forest. Trees and trails: 2018 LiDAR, © State of New South Wales (Spatial Services). Wider terrain: Copernicus DEM GLO-30. The stones in the paddock, the finished bench and the pond sizes are illustrative. Trail lines are shifted slightly to pass mapped trunks and opened out at hairpins the buggy can't turn in. See also <a href="https://jborevitz.github.io/solarbike/phenomobile/">Phenomobile Lite</a> and the <a href="https://github.com/jborevitz/solarbike">solar bike project</a>.</p></div></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="models.js"></script><script src="app.js"></script></body></html>
