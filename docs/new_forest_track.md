@@ -25,6 +25,36 @@
 - The earlier brief guessed 1,450 m3 for 2 m. It left out the sloping cut bank and the turns.
 - Some turns tighten to about a 2.2 m radius, which is the rover's limit.
 
+## Turning on the spot
+
+Justin chose the 13-turn line (29 December) and asked whether the machines can turn in place, since front and rear wheels both steer. **Yes for the Phenomobile. Nearly for the buggy.** [Watch a corner being cut](../forest-track/).
+
+| | Wheels swing | Clear? |
+|---|---|---|
+| Phenomobile, standard | 50° | Yes, the frame is above the tyres |
+| Phenomobile, narrow | 63° | Yes |
+| Mountain Buggy | 50° | Tyres touch the posts at 47°. Posts 7 cm in and a bumper 10 cm shorter each side leave about 4 cm |
+
+The steering motor has to swing a parked wheel: about 50 Nm available, 20 to 32 Nm estimated. Test on the first corner.
+
+| 13-turn line | Tight loops | On the spot at T1 to T11, loops at T12 and T13 |
+|---|---|---|
+| Length | 1,585 m | 1,519 m |
+| Soil to cut | about 2,440 m3 | about 2,250 m3 |
+| Fill to hold and pack | about 610 m3 | about 100 m3 |
+| Average grade, steepest | 10.0%, 14% | 10.4%, 14% |
+| Steeper than 12% | about 300 m | about 545 m |
+| Mapped trees in the cut | 67 | 70 |
+
+- **The gain is mostly fill.** Cutting falls only about 8%.
+- **Each point needs** a level pad 3.2 m across and nearly level track for 5 m each side. Without that, the lower leg cuts away the outer edge of the upper one.
+- T12 and T13 keep loops: at T12 a point turn needs about 105 m3 against 33 for the loop.
+- **Spoil:** at T4 the soil pushed over the edge would lie up to about 0.7 m deep if spread 6.5 m down the slope. It needs holding or carrying away, above all near the creek.
+- One corner (T4, 22 m each side): about 76 m3, 28 of it by digger, then about 180 rover passes, 6 hours of driving and 2.4 battery charges. Could be out by a factor of two either way.
+- Creek distance was rechecked only against the mapped Jacob's Creek line (5.7 m at the closest), not the smaller gullies.
+
+Files: `scripts/track/turn_in_place.py`, [corners](../data/track_turn_in_place.csv), [centreline](../data/track_turn_in_place_centreline.csv), [clearances](../data/track_turn_clearance.csv). The map and route table above still show the loop version; the points moved only a few metres, so the survey boxes still fit.
+
 ## Creek crossings A, F and I
 
 The current rule (cross only at the ponds and the weir) can stay. In 17 matched searches:
@@ -61,7 +91,7 @@ Digging for one corner and 25 m of track each side:
 | 40% | 144 m3 | 85 m3 | 62 m3 |
 | 50% | 310 m3 | 160 m3 | 86 m3 |
 
-**Suggested: reversing corners.** Drive in forwards, back out down the next leg, as on a mountain railway zigzag. The Phenomobile drives and steers all four wheels, so it does not mind. For the buggy it means every second leg is driven backwards, or it is turned by hand on a flat spot, so keep a loop at the gentlest sites (T12 at 19%, T6 at 33%, T13 at 35%).
+**Replaced by turning on the spot, above.** Earlier suggestion: reversing corners. Drive in forwards, back out down the next leg, as on a mountain railway zigzag. The Phenomobile drives and steers all four wheels, so it does not mind. For the buggy it means every second leg is driven backwards, or it is turned by hand on a flat spot, so keep a loop at the gentlest sites (T12 at 19%, T6 at 33%, T13 at 35%).
 
 The route table above assumes tight loops. Reversing corners would lower its soil total; that has not been calculated.
 

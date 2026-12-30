@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Cutting the forest track</title>
+<meta name="claude:search" content="Interactive 3D time-lapse of a small solar rover cutting one hairpin corner of a forest track into a hillside: clearing, a digger opening a shelf, plowing, packing, then turning on the spot. Play, scrub, change the view. Red-earth and grassland look.">
+<meta name="description" content="Time-lapse of the Phenomobile cutting one corner of the new Avonside forest track, on 1 m ground.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1b100b);--ink:light-dark(#25130b,#f6ebe4);--soft:light-dark(#6b5145,#c9b1a4);--earth:#8a3216;--sky:light-dark(#d6ebf3,#1d3a46);--fl:light-dark(#d4123f,#ff5a7b);--line:light-dark(#e3d5cc,#47301f);--panel:light-dark(#f7efe9,#2a1a12)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0;font-weight:700}h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:23px;font-weight:600}
+p{margin:.6em 0;max-width:68ch}a{color:inherit;text-underline-offset:3px}.w{max-width:1240px;margin:auto;padding:0 20px}section.w{padding-top:48px;padding-bottom:48px}
+button,select{font:600 16px Barlow,sans-serif;color:inherit;cursor:pointer;min-height:44px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);padding:8px 14px}button[aria-pressed=true]{background:var(--earth);border-color:var(--earth);color:#fff}:focus-visible{outline:3px solid var(--fl);outline-offset:2px}
+.small{font-size:14.5px;color:var(--soft)}.two{display:grid;grid-template-columns:1fr 1fr;gap:30px 56px;margin-top:22px}@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+#top{padding:22px 0 14px;background:var(--sky)}#stage{position:relative;height:min(74vh,720px);min-height:440px;background:#c4dde6;overflow:hidden;touch-action:pan-y}#stage canvas{display:block;width:100%;height:100%;cursor:grab}
+#hud{position:absolute;left:14px;top:12px;right:14px;display:flex;flex-wrap:wrap;gap:6px;pointer-events:none}#hud div{background:rgba(48,18,8,.86);color:#fff;border-radius:8px;padding:6px 12px}#hud b{display:block;font:700 22px/1.1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}#hud span{font-size:13.5px}
+#cap{position:absolute;left:14px;bottom:12px;color:#fff;background:rgba(48,18,8,.86);border-radius:8px;padding:9px 14px;font-weight:500;max-width:min(620px,calc(100% - 28px))}
+#bar{display:flex;flex-wrap:wrap;gap:8px 18px;padding:14px 20px;background:var(--panel);border-bottom:1.5px solid var(--line)}#bar div{display:flex;flex-wrap:wrap;gap:6px}#pos{flex:1 1 260px;height:44px;margin:0;accent-color:var(--earth)}
+@media(max-width:700px){#hud b{font-size:18px}#hud div{padding:4px 9px}#cap{font-size:14.5px}}
+</style></head><body>
+<div id="top"><div class="w"><h1>Cutting the forest track</h1><p>One corner of the 13-turn line, T4, on the real 1 m ground. The Phenomobile drives in, turns on the spot and drives out. About 6 hours of rover driving plus the digger work, played in about 90 seconds.</p></div></div>
+<div id="stage"><div id="hud"></div><div id="cap" role="status">Loading the ground.</div></div>
+<div id="bar"><button id="play">Pause</button><input id="pos" type="range" min="0" max="1000" value="0" aria-label="Position in the time-lapse">
+<div id="steps" role="group" aria-label="Step"></div>
+<div id="views" role="group" aria-label="View"><button data-c="over" aria-pressed="true">Whole corner</button><button data-c="chase" aria-pressed="false">Follow</button><button data-c="top" aria-pressed="false">From above</button></div>
+<select id="speed" aria-label="Playback speed"><option value=".5">Half speed</option><option value="1" selected>Normal</option><option value="2">Double</option></select></div>
+<section class="w"><h2>Can they turn on the spot?</h2><div class="two">
+<div><h3>Phenomobile: yes</h3><p>Front and rear wheels swing about 50° until all four sit on one circle, then it spins about its own middle. The narrow frame needs about 63°. The frame sits above the tyres, so nothing is in the way.</p>
+<h3 style="margin-top:22px">Mountain Buggy: nearly</h3><p>Its tyres touch the frame posts at about 47°, and it needs 50°. Setting the posts 7 cm further in and shortening the front bumper by 10 cm each side leaves about 4 cm. The seats stay the same.</p></div>
+<div><h3>What it needs</h3><p>A firm, level pad about 3.2 m across, clear of rock, with 5 m of nearly level track each side. The tines and motors sweep wider than the wheels.</p><p>Steering has to swing the wheels while parked. The motor gives about 50 Nm, against an estimated 20 to 32 Nm. Test that on the first corner before relying on it.</p></div></div></section>
+<section class="w" style="padding-top:0"><h2>What it saves</h2><div class="two"><div><table><tr><th>13-turn line</th><th class="n">Loops</th><th class="n">Turn on the spot at T1 to T11</th></tr><tr><td>Length</td><td class="n">1,585 m</td><td class="n">1,519 m</td></tr><tr><td>Soil to cut</td><td class="n">2,440 m³</td><td class="n">2,250 m³</td></tr><tr><td>Fill to hold and pack</td><td class="n">610 m³</td><td class="n">100 m³</td></tr><tr><td>Average grade</td><td class="n">10.0%</td><td class="n">10.4%</td></tr><tr><td>Steeper than 12%</td><td class="n">about 300 m</td><td class="n">545 m</td></tr></table></div>
+<div><p>The gain is mostly in fill: far less has to be built up and held on the hillside. The saving in cutting is small, about 8%. T12 and T13 are on gentle ground, so they keep their loops. The price is a steeper track between corners, because both legs must run nearly level for 5 m at each point. Otherwise the lower leg undercuts the upper one. The steepest grade stays at 14%.</p><p class="small" id="note"></p><p class="small">Calculated on loose ground. The ground model cannot see rock, and bedrock stops the rover. Pass counts could be out by a factor of two either way. The rover is shown making 7 trips; each stands for many passes. Trees are from the 2018 survey; bushes are illustrative.</p><p><a href="../mountain-buggy/">Mountain Buggy viewer</a> · <a href="../phenomobile/">Phenomobile page</a></p></div></div></section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="../mountain-buggy/models.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,5 @@
+machine,wheel_angle_deg,circle_across_tyres_m,tightest_part,gap_cm
+"Mountain Buggy, posts 7 cm in, bumper 10 cm shorter each side",50,2.44,end bar,4.3
+"Phenomobile, standard",50,2.44,none: frame is above the tyres,
+"Phenomobile, narrow",63,2.11,none: frame is above the tyres,
+Mountain Buggy as drawn,50,2.44,end bar,0

@@ -10,7 +10,7 @@ Updated 29 Dec 2026. Read this after `README.md`.
 - Nothing is half done. Nothing physical has been built or ordered.
 
 ## Next
-**Forest track redesign: routes done, waiting for Justin's choices** (branch `new-forest-track`). See [docs/new_forest_track.md](docs/new_forest_track.md). A 13-turn, 10% line stays on the ridge south of Jacob's Creek without crossing it. Next: Justin picks a line, a corner type and a crossing type; walk and survey `data/track_sites_to_survey.csv`; then put the track and the cutting time-lapse in the viewer (not started). Brief: [docs/track_redesign_brief.md](docs/track_redesign_brief.md).
+**Forest track: 13-turn line chosen, cutting time-lapse built** (branch `new-forest-track`, `forest-track/`, not yet on main so not live). See [docs/new_forest_track.md](docs/new_forest_track.md). The machines turn on the spot at T1 to T11; T12 and T13 keep loops (assumed, Justin to confirm). Next: fly and walk F and T10 to T13 first (the December flights missed them), then the rest of `data/track_sites_to_survey.csv`; add the whole track as a route in the Mountain Buggy viewer (not started). Brief: [docs/track_redesign_brief.md](docs/track_redesign_brief.md).
 
 1. Order the first corner: `data/phenomobile_first_corner.csv`. Check the notes in its last column first.
 2. Fit the wheel in the fork, measure chain clearance, then make the bracket and second-stage shaft.
@@ -20,6 +20,8 @@ Updated 29 Dec 2026. Read this after `README.md`.
 6. Later: trial tines, blade and winch on the 220 m south trail.
 
 ## Decisions
+- **Forest track line** (Justin, 29 Dec): 13 turns. Turn in place if the machines can: checked, the Phenomobile can and the buggy needs its posts 7 cm further in.
+- **Assumed until Justin says otherwise:** crossing F starts as a low sill, raised to a drive-over weir after a wet season; buggy and track widths unchanged.
 - **Forest track** (Justin, 29 Dec): creek crossings come in stages, with trails reaching the candidate sites first. The creek bottom is bedrock; the ridge just south is the best ground.
 - **Mountain Buggy** (Justin): side by side seats, sliding steering wheel, lever and handle with locking bolts for height, roll cage with a 200 W solar roof. Go-kart tub and 4.5 km/h gearing confirmed 29 Dec.
 - **Four driven, steered wheels**, not AgriCruiser's two plus casters: better grip on slopes, no skidding in turns.
@@ -30,7 +32,9 @@ Updated 29 Dec 2026. Read this after `README.md`.
 - **Farm work by day, one slope pass on the stored charge**, spread over a year.
 
 ## Open questions for Justin
-- New track: 13 or 9 turns? Loops or reversing corners? Sill, drive-over weir or bridge at F?
+- New track: low sill first at F, or go straight to a weir or bridge?
+- New track: move the buggy's posts 7 cm in so it can turn on the spot?
+- New track: where should the spoil go? At T4 it would lie up to about 0.7 m deep below the track.
 - New track: which turn sites are bare rock?
 - New track: the buggy is about 1.95 m wide, so narrow the buggy or widen the 2 m track?
 - Mountain Buggy: who will engineer the roll cage and harness, and do SafeWork and the insurer accept under-16s in it?

@@ -85,11 +85,13 @@ function buggy(){const{L,B,H:HS,SEAT}=BUG,g=new T.Group(),wheels=[],b=new T.Grou
  api.update({});return api}
 
 /* ---------- Phenomobile Lite, tools up ---------- */
-function pheno(){const L=1.8,B=1.5,Y=.95,g=new T.Group(),wheels=[],a=PI/6,w=1.13,l=1.76,ew=w*Math.cos(a),eh=w*Math.sin(a),E=Y+.1;
+function pheno(o={}){const L=1.8,B=o.B||1.5,Y=.95,g=new T.Group(),wheels=[],a=PI/6,w=1.13,l=1.76,ew=w*Math.cos(a),eh=w*Math.sin(a),E=Y+.1;
  for(const s of[1,-1])box(L+.1,.05,.05,mat.al,g,0,Y,s*(B/2-.12));for(const x of[-L/2+.02,-.62,.62,L/2-.02])box(.05,.05,B-.2,mat.al,g,x,Y,0);
  for(const sx of[1,-1])for(const sz of[1,-1]){wheels.push(corner(g,sx,sz,L,B,0));box(.09,.12,.12,mat.al,g,sx*L/2,Y-.02,sz*(B/2-.08))}
- box(l,.045,.045,mat.al,g,0,E+eh-.03,0);for(const s of[1,-1]){const p=panel(l,w,g);p.position.set(0,E+eh/2,s*ew/2);p.rotation.x=s*a}for(const x of[-.62,.62])box(.04,eh+.08,.04,mat.al,g,x,Y+eh/2+.04,0);cyl(.012,.012,.16,mat.steel,g,.7,E+eh+.06,0);cyl(.06,.07,.035,mat.box,g,.7,E+eh+.15,0);
- box(.34,.16,.32,mat.box,g,-.6,Y+.105,.33);box(.34,.16,.3,mat.yel,g,-.6,Y+.105,-.32);
+ box(l,.045,.045,mat.al,g,0,E+eh-.03,0);if(o.track)panel(l,w,g).position.set(0,E+eh+.02,0);else for(const s of[1,-1]){const p=panel(l,w,g);p.position.set(0,E+eh/2,s*ew/2);p.rotation.x=s*a}for(const x of[-.62,.62])box(.04,eh+.08,.04,mat.al,g,x,Y+eh/2+.04,0);cyl(.012,.012,.16,mat.steel,g,.7,E+eh+.06,0);cyl(.06,.07,.035,mat.box,g,.7,E+eh+.15,0);
+ box(.34,.16,.32,mat.box,g,-.6,Y+.105,B*.22);box(.34,.16,.3,mat.yel,g,-.6,Y+.105,-B*.213);
+ /* track-cutting outfit: twin tines behind, a swinging plow in front. Each group lifts by its y */
+ if(o.track){const tn=new T.Group(),bl=new T.Group(),pl=new T.Group();g.add(tn,bl);for(const s of[1,-1]){box(.5,.04,.04,mat.al,g,-L/2-.2,Y,s*(B/2-.12));box(.05,.95,.03,mat.steel,tn,-L/2-.42,.42,s*B*.42);const t=box(.17,.035,.045,mat.red,tn,-L/2-.36,-.03,s*B*.42);t.rotation.z=.5;box(.36,.045,.045,mat.al,bl,L/2+.16,.62,s*.22);rod([L/2+.32,.62,s*.22],[L/2+.42,.2,s*.18],.02,mat.steel,bl)}box(.05,.05,B+.05,mat.al,g,-L/2-.42,Y,0);pl.position.set(L/2+.46,0,0);bl.add(pl);const bw=mesh(new T.CylinderGeometry(.3,.3,1.05,18,1,true,PI*1.18,PI*.5),mat.yel.clone(),pl,.27,.2,0);bw.material.side=T.DoubleSide;bw.rotation.x=PI/2;return{g,wheels,LEN:L,TR:B,name:'pheno',tn,bl,pl,update(){}}}
  cyl(.14,.14,.4,mat.steel,g,0,Y-.27,-.3,24);cyl(.145,.145,.09,mat.dk,g,0,Y-.03,-.3,24);rod([-.4,Y+.03,.04],[-.4,.34,0],.022,mat.green,g);cyl(.13,.04,.2,mat.green,g,-.4,Y+.12,.08,4);
  for(const s of[1,-1])box(.03,1,.03,mat.al,g,.52,.84,s*.09);box(.05,.04,.24,mat.al,g,.52,1.3,0);box(.05,.04,.24,mat.al,g,.52,.38,0);cyl(.055,.055,.17,mat.dk,g,.4,.95,0);cyl(.012,.012,.5,mat.steel,g,.4,.62,0);for(let i=0;i<6;i++){const f=cyl(.05,.05,.006,mat.steel,g,.4,.42+i*.07,0);f.rotation.z=.25}cyl(.09,.14,.18,mat.dk,g,0,.6,0,24);rod([0,.7,0],[0,Y,0],.014,mat.steel,g);
  box(.05,.05,B+.2,mat.al,g,-L/2-.42,Y,0);for(const s of[1,-1]){box(.5,.04,.04,mat.al,g,-L/2-.2,Y,s*(B/2-.12));box(.05,.62,.022,mat.steel,g,-L/2-.42,.78,s*B/2)}cz(.17,.18,mat.fork,g,-L/2+.17,.72,0);
@@ -107,4 +109,10 @@ function bike(){const g=new T.Group(),f=new T.Group();g.add(f);const R=.35,W=1.2
  const RW=.28,tw=[];for(const s of[1,-1]){const k=wheel(RW,.08,tr);k.position.set(-LT,RW,s*.4);tw.push(k)}box(.05,.05,.76,P,tr,-LT,.28,0);for(const s of[1,-1]){rod([-.68,.325,s*.31],[-2.14,.325,s*.31],.022,mat.fork,tr);rod([-.68,.325,s*.25],[-2.14,.325,s*.25],.02,mat.teal,tr)}for(let i=0;i<4;i++){const p=panel(1.48,.67,tr);p.position.set(-LT+.0,.375+i*.042,0)}box(.52,.3,.42,mat.ply,tr,-LT+.18,.68,0);box(.54,.03,.44,mat.dk,tr,-LT+.18,.84,0);box(.36,.2,.36,mat.box,tr,-LT-.42,.63,0);for(const x of[.05,.32])box(.03,.33,.46,mat.hose,tr,-LT+x,.69,0);
  const api={g,wheels:[{st,w:wf,R,x:x1,z:0},{st:null,w:wr,R,x:x0,z:0}],tr,tw,RW,LT,HX,f,LEN:W,TR:.4,name:'bike',ped:0,update(o={}){const s=st.rotation.y;cr.rotation.z=-api.ped;const c=Math.cos(api.ped),n=Math.sin(api.ped),bx=x1-.21*Math.cos(s),hd=[1,-1].map(k=>[bx+k*.33*Math.sin(s),1.075,k*.33*Math.cos(s)+.21*Math.sin(s)]);f.rotation.x=o.lean||0;ad.pose({hip:[-.31,.99,0],lean:.3,feet:[1,-1].map(k=>[-.12+k*.17*c-.05,.42-k*.17*n,k*.14]),hands:hd,belt:0})}};
  api.update();return api}
-return{buggy,pheno,bike}})();
+/* ---------- one-metre-wide mini digger, for the starter shelf. Boom, stick and bucket angles in radians ---------- */
+function digger(){const g=new T.Group(),top=new T.Group();for(const s of[1,-1]){const t=box(1.35,.3,.2,mat.hose,g,0,.17,s*.39);for(const x of[-.67,.67])cz(.15,.2,mat.hose,g,x,.17,s*.39);t.name='trk'}box(.7,.12,.62,mat.dk,g,0,.3,0);box(.05,.25,.98,mat.steel,g,.86,.17,0);top.position.y=.38;g.add(top);
+ box(1.0,.42,.9,mat.yel,top,-.12,.27,0);box(.38,.09,.4,mat.seat,top,-.02,.54,0);box(.08,.4,.4,mat.seat,top,-.24,.74,0);for(const s of[1,-1]){rod([-.5,.45,s*.4],[-.5,1.6,s*.4],.022,mat.dk,top);rod([.3,.45,s*.4],[.3,1.6,s*.4],.022,mat.dk,top)}box(1,.05,.95,mat.yel,top,-.1,1.62,0);
+ const dr=person(top,1.72,{skin:0xc98f68,shirt:0xf2b81c,pant:0x39424e,helmet:0xe9edf0});dr.pose({hip:[-.08,.63,0],lean:-.05,feet:[[.28,.52,.12],[.28,.52,-.12]],hands:[[.27,.85,.2],[.27,.85,-.2]],belt:1});
+ const boom=new T.Group(),stick=new T.Group(),bk=new T.Group();boom.position.set(.42,.3,0);top.add(boom);box(1.45,.15,.13,mat.yel,boom,.72,0,0);stick.position.set(1.45,0,0);boom.add(stick);box(.95,.11,.1,mat.yel,stick,.47,0,0);bk.position.set(.95,0,0);stick.add(bk);box(.34,.28,.4,mat.steel,bk,.16,-.05,0);for(const z of[-.14,0,.14])box(.1,.03,.04,mat.dk,bk,.36,-.16,z);
+ return{g,top,boom,stick,bk,wheels:[],LEN:1.35,TR:.78}}
+return{buggy,pheno,bike,digger,person}})();

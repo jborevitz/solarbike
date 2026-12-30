@@ -117,6 +117,8 @@ The third vehicle in the family. It keeps the Phenomobile's four wheels, forks, 
 
 Open them directly: [bike trail](https://jborevitz.github.io/solarbike/mountain-buggy/#bike-trail), [machine trail](https://jborevitz.github.io/solarbike/mountain-buggy/#machine-trail). They are drawn with a finished level bench. Today's hillside leans about 24° sideways, too much for kids, so the bench comes first.
 
+**New forest track:** a [time-lapse of the Phenomobile cutting one corner](forest-track/) and turning on the spot, on the 1 m ground. [Route, corners and crossings](docs/new_forest_track.md).
+
 ![Solar bike, Phenomobile and Mountain Buggy](figures/fig_mountain_buggy_family.png)
 
 *Concept only: nothing has been built or tested. The roll cage, seats and harness need an engineer, and safety agencies advise that farm vehicle drivers be 16 or over. Read [the safety section](docs/mountain_buggy_design_note.md#safety) first.*
