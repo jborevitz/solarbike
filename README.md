@@ -121,6 +121,20 @@ Open them directly: [bike trail](https://jborevitz.github.io/solarbike/mountain-
 
 *Concept only: nothing has been built or tested. The roll cage, seats and harness need an engineer, and safety agencies advise that farm vehicle drivers be 16 or over. Read [the safety section](docs/mountain_buggy_design_note.md#safety) first.*
 
+## New: Squeeze Digger, a rock digger that changes size
+
+A concept for digging and carrying rock on the forest track. One winch cable pulls the four corners in, from 2 m square to 1.5 m, and slanted arms lift the body about 30 cm as it shrinks. Letting the cable out presses a half-metre-deep bucket into the ground.
+
+![Squeeze Digger](figures/fig_squeeze_digger.png)
+
+**[Watch it dig in 3D](https://jborevitz.github.io/solarbike/squeeze-digger/)**
+
+- **Wide, 2 m square:** low and steady, tips at about 57° standing still.
+- **Squeezed, 1.5 m square:** fits a 2.0 m track instead of 2.5 m, tips at about 41°.
+- **Bucket:** 500 mm across and 500 mm deep, filled to about 100 kg.
+
+*Concept only: loads are estimates from the geometry and nothing has been built. The arms need steel locking pins; the cable must never be the only thing holding the body up.*
+
 ## Market size
 
 | Segment | Size | Source |

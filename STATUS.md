@@ -1,8 +1,9 @@
 # Status
 
-Updated 29 Dec 2026. Read this after `README.md`.
+Updated 30 Dec 2026. Read this after `README.md`.
 
 ## Done
+- **Squeeze Digger** (`squeeze-digger/`, [live page](https://jborevitz.github.io/solarbike/squeeze-digger/)): design 5 of the rock digger. One cable squeezes it from 2 m to 1.5 m square; the same stroke digs and lifts. Single self-contained page.
 - **Mountain Buggy** (`mountain-buggy/`, [live page](https://jborevitz.github.io/solarbike/mountain-buggy/)): two-child buggy on the Phenomobile's wheels, plus a viewer that drives the solar bike, Phenomobile or buggy round the Avonside paddock, the bike trail and the machine trails. Design note, tables and figures come with it; `scripts/export_buggy.py` rebuilds them.
 - **Phenomobile Lite 3D page** (`phenomobile/`): rover model, sliders, parts and cut list, and modelled field runs at Avonside (contour planting, rock moving, bench cutting, switchback drilling, winching). [Live page](https://jborevitz.github.io/solarbike/phenomobile/).
 - **Real parts** for the wheel corners, a slotted-strut frame with adjustable width and length, and a 24 V battery.
