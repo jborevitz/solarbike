@@ -3,13 +3,15 @@
 Updated 29 Dec 2026. Read this after `README.md`.
 
 ## Done
-- **Mountain Buggy** (`mountain-buggy/`, branch `mountain-buggy`): two-child buggy on the Phenomobile's wheels, plus a viewer that drives the solar bike, Phenomobile or buggy round the Avonside paddock, the bike trail and the machine trails. Design note, tables and figures come with it; `scripts/export_buggy.py` rebuilds them.
+- **Mountain Buggy** (`mountain-buggy/`, [live page](https://jborevitz.github.io/solarbike/mountain-buggy/)): two-child buggy on the Phenomobile's wheels, plus a viewer that drives the solar bike, Phenomobile or buggy round the Avonside paddock, the bike trail and the machine trails. Design note, tables and figures come with it; `scripts/export_buggy.py` rebuilds them.
 - **Phenomobile Lite 3D page** (`phenomobile/`): rover model, sliders, parts and cut list, and modelled field runs at Avonside (contour planting, rock moving, bench cutting, switchback drilling, winching). [Live page](https://jborevitz.github.io/solarbike/phenomobile/).
 - **Real parts** for the wheel corners, a slotted-strut frame with adjustable width and length, and a 24 V battery.
 - **Data and figures** rebuilt from the page by `scripts/export_phenomobile.py`.
-- The `mountain-buggy` branch waits for Justin to merge it. Nothing physical has been built or ordered.
+- Nothing is half done. Nothing physical has been built or ordered.
 
 ## Next
+**Next chat: redesign the forest track** for fewest turns, gentle grade and 2 m width, cut slowly by the Phenomobile. Brief: [docs/track_redesign_brief.md](docs/track_redesign_brief.md).
+
 1. Order the first corner: `data/phenomobile_first_corner.csv`. Check the notes in its last column first.
 2. Fit the wheel in the fork, measure chain clearance, then make the bracket and second-stage shaft.
 3. Bench test: push, motor heat at 2 km/h, steering force. Then try it in the paddock, not on concrete.
@@ -27,6 +29,7 @@ Updated 29 Dec 2026. Read this after `README.md`.
 - **Farm work by day, one slope pass on the stored charge**, spread over a year.
 
 ## Open questions for Justin
+- New track: the buggy is about 1.95 m wide, so narrow the buggy or widen the 2 m track?
 - Mountain Buggy: who will engineer the roll cage and harness, and do SafeWork and the insurer accept under-16s in it?
 - Mountain Buggy: what is the 60° bank about 85 m before the pump on the machine trail?
 - Mountain Buggy: does about 1.95 m overall width fit the gates and trails?
