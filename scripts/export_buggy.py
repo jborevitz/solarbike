@@ -32,11 +32,12 @@ with sync_playwright() as p:
     write('buggy_parts.csv', [['group','price_aud','price_basis']] + pg.evaluate('BUG.COST'))
     write('buggy_mass.csv', [['group','kg']] + pg.evaluate("[...BUG.MASS.map(m=>[m[0],Math.round(m[1]*10)/10]),...BUG.KIDS.map(k=>[k[0],k[1]])]"))
     write('buggy_cut_list.csv', [['part','qty','length_m']] + pg.evaluate('BUG.cuts'))
-    for r, n in enumerate(('paddock loop', 'south forest trail, out and back')):
-        print(n, pg.evaluate("r=>bug.probe('buggy',r)", r))
+    for r, n in enumerate(('paddock loop', 'bike trail', 'machine trail to Eva\'s pond', 'machine trail toward the pump')):
+        print(n, {k: round(v, 1) if v is not None else v for k, v in pg.evaluate('r=>bug.probe(r)', r).items()})
 
     for n, o in (('mountain_buggy', "{s:{cam:'close',hi:1},d:300,cam:{th:2.45,ph:.2,d:4.3}}"), ('mountain_buggy_lever', "{s:{cam:'close',hi:4},d:300,lift:1,cam:{th:1.75,ph:.16,d:5}}"),
                  ('mountain_buggy_family', "{s:{cam:'line',hi:1}}"), ('mountain_buggy_stones', "{s:{cam:'chase',hi:4},d:108,sec:1,cam:{th:.9,ph:.16,d:4.8}}"),
-                 ('mountain_buggy_seat', "{s:{cam:'seat',hi:1},d:318,sec:1}"), ('mountain_buggy_farm', "{s:{cam:'map',hi:1},d:60,sec:1}")):
+                 ('mountain_buggy_seat', "{s:{cam:'seat',hi:1},d:318,sec:1}"), ('mountain_buggy_farm', "{s:{cam:'map',hi:1},d:60,sec:1}"),
+                 ('mountain_buggy_bike_trail', "{s:{cam:'chase',hi:1,route:1},d:430,sec:1}"), ('mountain_buggy_machine_trail', "{s:{cam:'chase',hi:1,route:2},d:700,sec:1}")):
         pg.evaluate(f'bug.shot({o})')
         pg.locator('#stage').screenshot(path=f'{ROOT}/figures/fig_{n}.png')

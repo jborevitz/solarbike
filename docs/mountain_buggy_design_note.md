@@ -8,10 +8,7 @@ A four-wheel electric buggy for two children sitting side by side, built on the 
 - Steering wheel that shifts left, middle or right.
 - Seat below mid-wheel for stability, raised for clearance, by a lever and handle with bolts to lock it.
 - Roll cage with a small solar roof (sketch F).
-
-## Assumed, change freely
-- Go-kart tub with legs out front, the lowest way to seat two.
-- Phenomobile gearing: 4.5 km/h. The viewer also offers 6.5 and 8.5 km/h.
+- Go-kart tub with legs out front, and Phenomobile gearing at 4.5 km/h. The viewer also offers 6.5 and 8.5 km/h.
 
 ## How it goes together
 - **Frame:** 13.3 m of 41 x 41 x 2.5 mm slotted strut, from three 6 m lengths. Rails sit 0.46 m each side of centre so the tyres clear them at 28 degrees of steer.
@@ -40,7 +37,20 @@ Assumed: rolling drag 10% of weight, grip 0.5, drivetrain efficiency 55%, solar 
 
 ## On Avonside
 - **House paddock loop, about 490 m:** steepest climb 10°, most sideways lean 12°. Inside the limits.
-- **South forest trail, about 450 m out and back:** about 50 m leans past the 15° limit used for children, up to 22°, and one pinch climbs 18°. It needs a bench cut first. The Phenomobile page smooths its slopes and reports a typical 11° lean; these are the peaks on the 8 m terrain grid.
+- **Forest trails, top pond down.** All need a level bench cut first; the viewer draws one, and a button shows the hill as it is.
+
+| | Bike trail to Eva's pond | Machine trail to Eva's pond | Machine trail toward the pump |
+|---|---|---|---|
+| Length, m | 1,250 | 1,850 | 1,930 |
+| Drop, m | 157 | 158 | 164 |
+| Typical side lean today | 25° | 24° | 24° |
+| Metres leaning past 15° today | 1,100 | 1,460 | 1,720 |
+| Steepest grade down | 19° | 18° | 18° |
+| Metres too steep to climb home, both kids aboard | 21 | 14 | 7 |
+
+- Even with a 2.5 m bench, a few tight turns still lean past 15° in the model, so each needs its own level pad.
+- The pump run stops about 85 m short: from there the mapped line crosses a bank of about 60° on the 8 m grid. Check it on foot.
+- Lines are the mapped trails joined end to end, shifted slightly to clear mapped trunks by 1.5 m, with hairpins opened to a 2.1 m radius.
 - The row of 22 cm stones in the paddock is illustrative.
 
 ## Safety

@@ -111,6 +111,12 @@ The third vehicle in the family. It keeps the Phenomobile's four wheels, forks, 
 | **From the seat** | **The Avonside loop, 490 m** |
 | ![Seat view](figures/fig_mountain_buggy_seat.png) | ![Farm loop](figures/fig_mountain_buggy_farm.png) |
 
+| Mountain bike trail, 1.25 km down to Eva's pond | Machine trail, 1.85 km down past the weir |
+|---|---|
+| ![Bike trail](figures/fig_mountain_buggy_bike_trail.png) | ![Machine trail](figures/fig_mountain_buggy_machine_trail.png) |
+
+Open them directly: [bike trail](https://jborevitz.github.io/solarbike/mountain-buggy/#bike-trail), [machine trail](https://jborevitz.github.io/solarbike/mountain-buggy/#machine-trail). They are drawn with a finished level bench. Today's hillside leans about 24° sideways, too much for kids, so the bench comes first.
+
 ![Solar bike, Phenomobile and Mountain Buggy](figures/fig_mountain_buggy_family.png)
 
 *Concept only: nothing has been built or tested. The roll cage, seats and harness need an engineer, and safety agencies advise that farm vehicle drivers be 16 or over. Read [the safety section](docs/mountain_buggy_design_note.md#safety) first.*

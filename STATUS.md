@@ -3,7 +3,7 @@
 Updated 29 Dec 2026. Read this after `README.md`.
 
 ## Done
-- **Mountain Buggy** (`mountain-buggy/`, branch `mountain-buggy`): two-child buggy on the Phenomobile's wheels, plus a viewer that drives the solar bike, Phenomobile or buggy round Avonside. Design note, tables and figures come with it; `scripts/export_buggy.py` rebuilds them.
+- **Mountain Buggy** (`mountain-buggy/`, branch `mountain-buggy`): two-child buggy on the Phenomobile's wheels, plus a viewer that drives the solar bike, Phenomobile or buggy round the Avonside paddock, the bike trail and the machine trails. Design note, tables and figures come with it; `scripts/export_buggy.py` rebuilds them.
 - **Phenomobile Lite 3D page** (`phenomobile/`): rover model, sliders, parts and cut list, and modelled field runs at Avonside (contour planting, rock moving, bench cutting, switchback drilling, winching). [Live page](https://jborevitz.github.io/solarbike/phenomobile/).
 - **Real parts** for the wheel corners, a slotted-strut frame with adjustable width and length, and a 24 V battery.
 - **Data and figures** rebuilt from the page by `scripts/export_phenomobile.py`.
@@ -18,7 +18,7 @@ Updated 29 Dec 2026. Read this after `README.md`.
 6. Later: trial tines, blade and winch on the 220 m south trail.
 
 ## Decisions
-- **Mountain Buggy** (Justin): side by side seats, sliding steering wheel, lever and handle with locking bolts for height, roll cage with a 200 W solar roof. Assumed: go-kart tub, 4.5 km/h gearing.
+- **Mountain Buggy** (Justin): side by side seats, sliding steering wheel, lever and handle with locking bolts for height, roll cage with a 200 W solar roof. Go-kart tub and 4.5 km/h gearing confirmed 29 Dec.
 - **Four driven, steered wheels**, not AgriCruiser's two plus casters: better grip on slopes, no skidding in turns.
 - **Slotted strut bars, 2.0 m**, so width and length bolt to suit. Weighs more than aluminium and needs bracing.
 - **24 V 60 Ah battery**: suits the motors and the 34 V controllers. Same energy as before.
@@ -28,6 +28,7 @@ Updated 29 Dec 2026. Read this after `README.md`.
 
 ## Open questions for Justin
 - Mountain Buggy: who will engineer the roll cage and harness, and do SafeWork and the insurer accept under-16s in it?
+- Mountain Buggy: what is the 60° bank about 85 m before the pump on the machine trail?
 - Mountain Buggy: does about 1.95 m overall width fit the gates and trails?
 - Is about A$11,250 in parts acceptable, or should something come off to get back to A$10,000?
 - What is being planted? Plugs over 40 mm need a wider drop tube.
