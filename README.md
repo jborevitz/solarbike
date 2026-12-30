@@ -92,6 +92,29 @@ Five level rows, 787 m, take 394 plants, about two days and one refill of a 30 L
 
 Pass counts could be out by a factor of two either way: they rest on an assumed soil strength of 45 kPa.
 
+## New: Mountain Buggy, two kids side by side
+
+The third vehicle in the family. It keeps the Phenomobile's four wheels, forks, motors and battery, drops the farm tools, and hangs a low two-seat tub between the wheels under a roll cage and a 200 W solar roof.
+
+![Mountain Buggy](figures/fig_mountain_buggy.png)
+
+**[Drive all three in the 3D viewer](https://jborevitz.github.io/solarbike/mountain-buggy/)** | [design note](docs/mountain_buggy_design_note.md) | [parts and prices](data/buggy_parts.csv) | [weights](data/buggy_mass.csv) | [every height and gear](data/buggy_settings.csv) | [cut list](data/buggy_cut_list.csv)
+
+- **Lever and handle:** raises or lowers the frame through eight settings, 50 mm apart. Four bolts lock it.
+- **Low or high:** the seat goes from 28 cm, below the 37 cm axles, up to 63 cm. The floor clears 12 to 47 cm.
+- **Steering wheel:** slides to the left, middle or right.
+- **Estimates:** 187 kg empty, 279 kg with a 12- and a 14-year-old, 4.5 km/h, climbs 15°, about 8 km a charge, A$10,922 in parts.
+
+| The lever, kids out | Over 22 cm stones, frame up |
+|---|---|
+| ![Lever](figures/fig_mountain_buggy_lever.png) | ![Stones](figures/fig_mountain_buggy_stones.png) |
+| **From the seat** | **The Avonside loop, 490 m** |
+| ![Seat view](figures/fig_mountain_buggy_seat.png) | ![Farm loop](figures/fig_mountain_buggy_farm.png) |
+
+![Solar bike, Phenomobile and Mountain Buggy](figures/fig_mountain_buggy_family.png)
+
+*Concept only: nothing has been built or tested. The roll cage, seats and harness need an engineer, and safety agencies advise that farm vehicle drivers be 16 or over. Read [the safety section](docs/mountain_buggy_design_note.md#safety) first.*
+
 ## Market size
 
 | Segment | Size | Source |

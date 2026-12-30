@@ -1,12 +1,13 @@
 # Status
 
-Updated 24 Dec 2026. Read this after `README.md`.
+Updated 29 Dec 2026. Read this after `README.md`.
 
 ## Done
+- **Mountain Buggy** (`mountain-buggy/`, branch `mountain-buggy`): two-child buggy on the Phenomobile's wheels, plus a viewer that drives the solar bike, Phenomobile or buggy round Avonside. Design note, tables and figures come with it; `scripts/export_buggy.py` rebuilds them.
 - **Phenomobile Lite 3D page** (`phenomobile/`): rover model, sliders, parts and cut list, and modelled field runs at Avonside (contour planting, rock moving, bench cutting, switchback drilling, winching). [Live page](https://jborevitz.github.io/solarbike/phenomobile/).
 - **Real parts** for the wheel corners, a slotted-strut frame with adjustable width and length, and a 24 V battery.
 - **Data and figures** rebuilt from the page by `scripts/export_phenomobile.py`.
-- Nothing is half done and no branch is waiting. Nothing physical has been built or ordered.
+- The `mountain-buggy` branch waits for Justin to merge it. Nothing physical has been built or ordered.
 
 ## Next
 1. Order the first corner: `data/phenomobile_first_corner.csv`. Check the notes in its last column first.
@@ -17,6 +18,7 @@ Updated 24 Dec 2026. Read this after `README.md`.
 6. Later: trial tines, blade and winch on the 220 m south trail.
 
 ## Decisions
+- **Mountain Buggy** (Justin): side by side seats, sliding steering wheel, lever and handle with locking bolts for height, roll cage with a 200 W solar roof. Assumed: go-kart tub, 4.5 km/h gearing.
 - **Four driven, steered wheels**, not AgriCruiser's two plus casters: better grip on slopes, no skidding in turns.
 - **Slotted strut bars, 2.0 m**, so width and length bolt to suit. Weighs more than aluminium and needs bracing.
 - **24 V 60 Ah battery**: suits the motors and the 34 V controllers. Same energy as before.
@@ -25,6 +27,8 @@ Updated 24 Dec 2026. Read this after `README.md`.
 - **Farm work by day, one slope pass on the stored charge**, spread over a year.
 
 ## Open questions for Justin
+- Mountain Buggy: who will engineer the roll cage and harness, and do SafeWork and the insurer accept under-16s in it?
+- Mountain Buggy: does about 1.95 m overall width fit the gates and trails?
 - Is about A$11,250 in parts acceptable, or should something come off to get back to A$10,000?
 - What is being planted? Plugs over 40 mm need a wider drop tube.
 - How many rocks per square metre on the south trail, and are they loose or half-buried?
@@ -32,6 +36,7 @@ Updated 24 Dec 2026. Read this after `README.md`.
 - Can the saved 1178.5 m contour be pegged again? It is about 3 m out of level on the drone survey.
 
 ## Known limits
+- On the Phenomobile page the fork crown is drawn inside the wheel. The Mountain Buggy viewer has it above the tyre.
 - All rover results are calculated. Bench-cutting pass counts could be out by a factor of two either way.
 - Listing prices were read from web pages on 24 Dec 2026; live stock was not confirmed. The wheel listing is old.
 - Rocks drawn on the forest trails are illustrative.
