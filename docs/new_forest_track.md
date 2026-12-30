@@ -2,7 +2,26 @@
 
 29 December 2026. Calculated on the 1 m ground model in [pylidarterrain](https://github.com/jborevitz/pylidarterrain/tree/main/data/dem). **For choosing where to look, not for pegging or building.** Nothing here has been walked.
 
-**Rock changes everything below.** Justin (29 December): bedrock at the bottom of the creek, some loose rock that can be worked, and the ridge just south is the best ground but hard even to walk. The ground model cannot see rock, so every digging figure assumes loose ground.
+**Rock changes everything below.** Justin (30 December): most of the turns and the steep south-facing cuts are not soft soil but slabs of rock, about 10 to 20 cm, good for building. Earlier (29 December): bedrock at the bottom of the creek, and the ridge just south is the best ground but hard even to walk. The ground model cannot see rock, so read every volume as the size of the cut, not what is in it. The rover pass counts and hours below hold only where the bank is loose soil.
+
+## Building with the slabs
+
+![Stone edge at T4](../figures/fig_new_track_stone_edge.png)
+
+The [time-lapse](../forest-track/) now shows T4 built this way. People and a small digger lift the slabs from the top of the face down and lay a dry-stone edge. Away from the turning pad, that edge carries the outer 0.6 m of the track, so the hill is cut less.
+
+| T4, 22 m each side | All dug | Part cut, part built |
+|---|---|---|
+| Taken out of the hill | 76 m3 | about 53 m3 |
+| Slabs laid in the edge | 0 | about 1,950, or 18 t |
+
+If 60% of the bank is usable slab, about 25 m3 of solid rock is left over: 2.7 times what the 0.6 m sill at F needs. Moving that sill's rock takes about 280 buggy loads of nine slabs. **The 60% is a guess**; the page lets you change it.
+
+- **Assumed:** slabs of 20 x 15 x 12 cm and 2.6 t/m3, about 9 kg each; a wall a quarter gaps; cut face still 1.5 up to 1 across. Slab faces may stand steeper, or slide if they tilt out toward the track.
+- **Not a wall design.** An edge that carries machines on this slope needs someone who knows dry-stone work.
+- **Steep and southerly on the map:** T3 and T7 face just east of south on hillsides of about 52%; T5 and T9 face south-east at 47 to 49%.
+- Not worked out for the other corners or the whole track.
+- **At each site, look for:** the share of slab, rubble and soil; which way the slabs lean; and how long two people take to lay 2 m of edge.
 
 ## Route
 
@@ -53,7 +72,7 @@ The steering motor has to swing a parked wheel: about 50 Nm available, 20 to 32 
 - One corner (T4, 22 m each side): about 76 m3, 28 of it by digger, then about 180 rover passes, 6 hours of driving and 2.4 battery charges. Could be out by a factor of two either way.
 - Creek distance was rechecked only against the mapped Jacob's Creek line (5.7 m at the closest), not the smaller gullies.
 
-Files: `scripts/track/turn_in_place.py`, [corners](../data/track_turn_in_place.csv), [centreline](../data/track_turn_in_place_centreline.csv), [clearances](../data/track_turn_clearance.csv). The map and route table above still show the loop version; the points moved only a few metres, so the survey boxes still fit.
+Files: `scripts/track/turn_in_place.py`, [corners](../data/track_turn_in_place.csv), [centreline](../data/track_turn_in_place_centreline.csv), [clearances](../data/track_turn_clearance.csv). `scripts/track/viewer_track.py` writes the whole line, on 1 m ground, for the [Mountain Buggy viewer](../mountain-buggy/#forest-track). In it all three machines get down; the steepest grade is about 8 degrees and the buggy leans 3 degrees at most on the finished track. On the hill as it is today it would lean past 15 degrees almost everywhere. The map and route table above still show the loop version; the points moved only a few metres, so the survey boxes still fit.
 
 ## Creek crossings A, F and I
 
@@ -96,6 +115,8 @@ Digging for one corner and 25 m of track each side:
 The route table above assumes tight loops. Reversing corners would lower its soil total; that has not been calculated.
 
 ## How the machines cut a corner
+
+**For soil banks only.** Where the bank is slabs, see Building with the slabs, above.
 
 ![Digging steps](../figures/fig_new_track_corner_digging.png)
 
