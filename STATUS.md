@@ -63,3 +63,4 @@ Updated 30 Dec 2026. Read this after `README.md`.
 - Private working copy of the page on claude.ai: "Phenomobile Lite" (opens only for Justin).
 - Private working copy of the forest-track time-lapse: https://claude.ai/artifact/PbMXpy7DerU7cDk4rGNG6q (opens only for Justin).
 - Podcast episodes on this work: [Ground Truth](https://github.com/jborevitz/regenpodcast) 19 (buggy) and 20 (track), 30 Dec 2026.
+- Private working copy of the buggy viewer with the forest track: https://claude.ai/artifact/7VxRhoGzKeryij5hLKatBr (opens only for Justin).
