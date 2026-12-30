@@ -56,3 +56,4 @@ Updated 29 Dec 2026. Read this after `README.md`.
 - Terrain, trees and house shape come from [pylidarterrain's Avonside viewer](https://jborevitz.github.io/pylidarterrain/avonside-3d/). `scripts/prep_avonside.md` says how `phenomobile/avonside.json` was made.
 - Design note: `docs/phenomobile_lite_design_note.md`. AgriCruiser files: https://github.com/StructuresComp/agri-cruiser
 - Private working copy of the page on claude.ai: "Phenomobile Lite" (opens only for Justin).
+- Private working copy of the forest-track time-lapse: https://claude.ai/artifact/PbMXpy7DerU7cDk4rGNG6q (opens only for Justin).
