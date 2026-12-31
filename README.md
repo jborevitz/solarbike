@@ -135,6 +135,25 @@ A concept for digging and carrying rock on the forest track. One winch cable pul
 
 *Concept only: loads are estimates from the geometry and nothing has been built. The arms need steel locking pins; the cable must never be the only thing holding the body up.*
 
+## The rock digger family, versions 4 to 7
+
+Four ways to dig and carry rock on the forest track, all built from the Phenomobile's bike wheels, forks and motors.
+
+![Versions 4, 6 and 7, and the growing track](figures/fig_rock_digger_family.png)
+
+| Version | What it does | 3D page |
+|---|---|---|
+| 4, Mountain Rock Digger | 2 m square, drives in any direction, drills through its own rock box and drops rock through four floor plates | [open](https://jborevitz.github.io/solarbike/rock-digger/) |
+| 5, Squeeze Digger | One cable squeezes it from 2 m to 1.5 m; the same stroke digs and lifts | [open](https://jborevitz.github.io/solarbike/squeeze-digger/) |
+| 6, Grip Digger | Pointed plates hinged on 1.5 m corner masts dig, carry or swing clear, on a folding zigzag frame | [open](https://jborevitz.github.io/solarbike/grip-digger/) |
+| 7, Wedge Module | One corner module makes machines with 3, 4, 5 or 6 wheels, or a 2 by 3, around a hub with a sand auger | [open](https://jborevitz.github.io/solarbike/wedge-module/) |
+
+### Growing the track with water
+
+**[Growing the forest track](https://jborevitz.github.io/solarbike/growing-track/)** shows a small rock gully widening into a walking track, a bike track, then a 2 m bench, using tines, controlled flushes of water and re-laid stone. It has a to-scale cross-section and sliders for the water. Taking water from a creek may need approval in NSW, so check with the water department first.
+
+*Concepts only: loads and rates are estimates, and nothing has been built or tested.*
+
 ## Market size
 
 | Segment | Size | Source |
